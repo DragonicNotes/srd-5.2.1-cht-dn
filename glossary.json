@@ -10880,5 +10880,35 @@
     "status": "approved",
     "is_term": true,
     "notes": "怪物反應名。"
+  },
+  "Giant Seahorse": {
+    "zh": "巨型海馬",
+    "status": "approved",
+    "is_term": true,
+    "notes": "生物名。"
+  },
+  "Giant Venomous Snake": {
+    "zh": "巨型毒蛇",
+    "status": "approved",
+    "is_term": true,
+    "notes": "生物名。"
+  },
+  "Bubble Dash": {
+    "zh": "氣泡衝刺",
+    "status": "approved",
+    "is_term": true,
+    "notes": "巨型海馬附贈動作。"
+  },
+  "Neutral Evil": {
+    "zh": "中立邪惡",
+    "status": "approved",
+    "is_term": true,
+    "notes": "陣營。"
+  },
+  "Gouge": {
+    "zh": "啄擊",
+    "status": "approved",
+    "is_term": true,
+    "notes": "巨兀鷲的攻擊動作名。"
   }
 }
