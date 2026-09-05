@@ -2813,11 +2813,6 @@
     "status": "approved",
     "notes": "沿用自 5e-srd-v51-md-tc（已審）；匯入時未逐條複核 5.2 機制敘述是否變動，翻譯時如發現與 5.1 不同請更新本條。 分類：spells。"
   },
-  "Darkness": {
-    "zh": "黑暗術",
-    "status": "approved",
-    "notes": "沿用自 5e-srd-v51-md-tc（已審）；匯入時未逐條複核 5.2 機制敘述是否變動，翻譯時如發現與 5.1 不同請更新本條。 分類：spells。"
-  },
   "Darkvision": {
     "zh": "黑暗視覺",
     "status": "approved",
@@ -3349,9 +3344,10 @@
     "notes": "沿用自 5e-srd-v51-md-tc（已審）；匯入時未逐條複核 5.2 機制敘述是否變動，翻譯時如發現與 5.1 不同請更新本條。 分類：spells。"
   },
   "Light": {
-    "zh": "光亮術",
+    "zh": "輕型",
     "status": "approved",
-    "notes": "沿用自 5e-srd-v51-md-tc（已審）；匯入時未逐條複核 5.2 機制敘述是否變動，翻譯時如發現與 5.1 不同請更新本條。 分類：spells。"
+    "is_term": true,
+    "notes": "武器特性（Weapon Property），與 Light armor（輕甲）分開。"
   },
   "Lightning Bolt": {
     "zh": "閃電束",
@@ -3670,11 +3666,6 @@
   },
   "Resilient Sphere": {
     "zh": "堅韌球體",
-    "status": "approved",
-    "notes": "沿用自 5e-srd-v51-md-tc（已審）；匯入時未逐條複核 5.2 機制敘述是否變動，翻譯時如發現與 5.1 不同請更新本條。 分類：spells。"
-  },
-  "Resistance": {
-    "zh": "抗性術",
     "status": "approved",
     "notes": "沿用自 5e-srd-v51-md-tc（已審）；匯入時未逐條複核 5.2 機制敘述是否變動，翻譯時如發現與 5.1 不同請更新本條。 分類：spells。"
   },
@@ -7806,5 +7797,69 @@
     "status": "approved",
     "is_term": true,
     "notes": "SRD 5.2 核心規則術語，掃描全書高頻詞後決定譯名。"
+  },
+  "Resistance (spell)": {
+    "zh": "抗性術",
+    "status": "approved",
+    "notes": "沿用自 5e-srd-v51-md-tc（已審）；匯入時未逐條複核 5.2 機制敘述是否變動，翻譯時如發現與 5.1 不同請更新本條。 分類：spells。"
+  },
+  "Resistance": {
+    "zh": "抗性",
+    "status": "approved",
+    "is_term": true,
+    "notes": "SRD 5.2 核心規則術語：傷害抗性（damage Resistance）。與同名法術「抗性術」（Resistance (spell)）分開。"
+  },
+  "Piercing": {
+    "zh": "穿刺",
+    "status": "approved",
+    "is_term": true,
+    "notes": "傷害類型。"
+  },
+  "Slashing": {
+    "zh": "揮砍",
+    "status": "approved",
+    "is_term": true,
+    "notes": "傷害類型。"
+  },
+  "Darkness (spell)": {
+    "zh": "黑暗術",
+    "status": "approved",
+    "notes": "沿用自 5e-srd-v51-md-tc（已審）；匯入時未逐條複核 5.2 機制敘述是否變動，翻譯時如發現與 5.1 不同請更新本條。 分類：spells。"
+  },
+  "Darkness": {
+    "zh": "黑暗",
+    "status": "approved",
+    "is_term": true,
+    "notes": "SRD 5.2 核心規則術語：光線／地形狀況（如 Dim Light or Darkness）。與同名法術「黑暗術」（Darkness (spell)）分開。"
+  },
+  "Dim Light": {
+    "zh": "昏暗光線",
+    "status": "approved",
+    "is_term": true,
+    "notes": "光線狀況。"
+  },
+  "Invisible": {
+    "zh": "隱形",
+    "status": "approved",
+    "is_term": true,
+    "notes": "狀態（Condition）。"
+  },
+  "Psychic": {
+    "zh": "心靈",
+    "status": "approved",
+    "is_term": true,
+    "notes": "傷害類型。"
+  },
+  "Radiant": {
+    "zh": "光耀",
+    "status": "approved",
+    "is_term": true,
+    "notes": "傷害類型。"
+  },
+  "Ability Score": {
+    "zh": "屬性值",
+    "status": "approved",
+    "is_term": true,
+    "notes": "SRD 5.2 核心規則術語，如力量、敏捷等六項屬性值。"
   }
 }
