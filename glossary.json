@@ -459,9 +459,10 @@
     "notes": "沿用自 5e-srd-v51-md-tc（已審）；匯入時未逐條複核 5.2 機制敘述是否變動，翻譯時如發現與 5.1 不同請更新本條。"
   },
   "Draconic Ancestry": {
-    "zh": "龍族血脈",
+    "zh": "龍裔血統",
     "status": "approved",
-    "notes": "沿用自 5e-srd-v51-md-tc（已審）；匯入時未逐條複核 5.2 機制敘述是否變動，翻譯時如發現與 5.1 不同請更新本條。"
+    "is_term": true,
+    "notes": "龍裔（Dragonborn）特徵。"
   },
   "Breath Weapon": {
     "zh": "吐息武器",
@@ -3249,9 +3250,9 @@
     "notes": "沿用自 5e-srd-v51-md-tc（已審）；匯入時未逐條複核 5.2 機制敘述是否變動，翻譯時如發現與 5.1 不同請更新本條。 分類：spells。"
   },
   "Hold Person": {
-    "zh": "定身人類",
+    "zh": "定身術",
     "status": "approved",
-    "notes": "沿用自 5e-srd-v51-md-tc（已審）；匯入時未逐條複核 5.2 機制敘述是否變動，翻譯時如發現與 5.1 不同請更新本條。 分類：spells。"
+    "notes": "修正自 5e-srd-v51-md-tc 匯入值「定身人類」（誤譯，語意不通）；改用標準譯名「定身術」。"
   },
   "Holy Aura": {
     "zh": "神聖靈氣",
@@ -7861,5 +7862,164 @@
     "status": "approved",
     "is_term": true,
     "notes": "SRD 5.2 核心規則術語，如力量、敏捷等六項屬性值。"
+  },
+  "Goliath": {
+    "zh": "巨人裔",
+    "status": "approved",
+    "is_term": true,
+    "notes": "種族名。"
+  },
+  "Criminal": {
+    "zh": "罪犯",
+    "status": "approved",
+    "is_term": true,
+    "notes": "背景（Background）名。"
+  },
+  "Sage": {
+    "zh": "賢者",
+    "status": "approved",
+    "is_term": true,
+    "notes": "背景名。"
+  },
+  "Soldier": {
+    "zh": "士兵",
+    "status": "approved",
+    "is_term": true,
+    "notes": "背景名。"
+  },
+  "Background": {
+    "zh": "背景",
+    "status": "approved",
+    "is_term": true
+  },
+  "Species": {
+    "zh": "種族",
+    "status": "approved",
+    "is_term": true,
+    "notes": "2024 規則將 race 改稱 species，中文沿用「種族」。"
+  },
+  "Tremorsense": {
+    "zh": "震動感知",
+    "status": "approved",
+    "is_term": true
+  },
+  "Fly Speed": {
+    "zh": "飛行速度",
+    "status": "approved",
+    "is_term": true
+  },
+  "Hit Point": {
+    "zh": "生命值",
+    "status": "approved",
+    "is_term": true
+  },
+  "Heroic Inspiration": {
+    "zh": "英雄靈感",
+    "status": "approved",
+    "is_term": true
+  },
+  "Necrotic": {
+    "zh": "死靈",
+    "status": "approved",
+    "is_term": true,
+    "notes": "傷害類型。"
+  },
+  "Thunder": {
+    "zh": "雷鳴",
+    "status": "approved",
+    "is_term": true,
+    "notes": "傷害類型。"
+  },
+  "GP": {
+    "zh": "GP",
+    "status": "approved",
+    "is_term": true,
+    "keep_english": true,
+    "notes": "金幣（Gold Piece）縮寫，維持原文縮寫不譯。"
+  },
+  "Artisan's Tools": {
+    "zh": "工匠工具",
+    "status": "approved",
+    "is_term": true
+  },
+  "Wood Elf": {
+    "zh": "木精靈",
+    "status": "approved",
+    "is_term": true
+  },
+  "Forest Gnome": {
+    "zh": "森林侏儒",
+    "status": "approved",
+    "is_term": true
+  },
+  "Dash action": {
+    "zh": "疾走動作",
+    "status": "approved",
+    "is_term": true
+  },
+  "Hide action": {
+    "zh": "躲藏動作",
+    "status": "approved",
+    "is_term": true
+  },
+  "Large": {
+    "zh": "大型",
+    "status": "approved",
+    "is_term": true,
+    "notes": "生物體型。"
+  },
+  "Tiny": {
+    "zh": "微型",
+    "status": "approved",
+    "is_term": true,
+    "notes": "生物體型。"
+  },
+  "Fiendish Legacy": {
+    "zh": "邪魔傳承",
+    "status": "approved",
+    "is_term": true,
+    "notes": "提夫林（Tiefling）特徵。"
+  },
+  "Elven Lineage": {
+    "zh": "精靈血脈",
+    "status": "approved",
+    "is_term": true,
+    "notes": "精靈（Elf）特徵。"
+  },
+  "Giant Ancestry": {
+    "zh": "巨人血統",
+    "status": "approved",
+    "is_term": true,
+    "notes": "巨人裔（Goliath）特徵。"
+  },
+  "Gnomish Lineage": {
+    "zh": "侏儒血脈",
+    "status": "approved",
+    "is_term": true,
+    "notes": "侏儒（Gnome）特徵。"
+  },
+  "Abyssal": {
+    "zh": "深淵",
+    "status": "approved",
+    "is_term": true,
+    "notes": "此處為提夫林邪魔傳承分支名；作語言名時另指「深淵語」。"
+  },
+  "Chthonic": {
+    "zh": "冥界",
+    "status": "approved",
+    "is_term": true,
+    "notes": "提夫林邪魔傳承分支名。"
+  },
+  "Infernal": {
+    "zh": "煉獄",
+    "status": "approved",
+    "is_term": true,
+    "notes": "提夫林邪魔傳承分支名；作語言名時另指「煉獄語」。"
+  },
+  "Ray of Sickness": {
+    "zh": "染病射線",
+    "status": "approved",
+    "is_term": true,
+    "notes": "法術名，5.1 未匯入此條。"
   }
 }
