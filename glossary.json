@@ -10594,5 +10594,11 @@
     "status": "approved",
     "is_term": true,
     "notes": "Plant Growth 法術的效果選項之一。"
+  },
+  "Searing Smite": {
+    "zh": "灼熱斬",
+    "status": "approved",
+    "is_term": true,
+    "notes": "法術名，5.1 未匯入；比照聖騎士 Smite 系列法術命名模式（如 Divine Smite 神聖斬）。"
   }
 }
