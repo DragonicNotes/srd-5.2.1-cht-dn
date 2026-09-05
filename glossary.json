@@ -10493,5 +10493,11 @@
     "zh": "材料袋",
     "status": "approved",
     "is_term": true
+  },
+  "Slam": {
+    "zh": "猛擊",
+    "status": "approved",
+    "is_term": true,
+    "notes": "構裝生物等常見攻擊動作名稱。"
   }
 }
