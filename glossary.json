@@ -3785,11 +3785,6 @@
     "status": "approved",
     "notes": "沿用自 5e-srd-v51-md-tc（已審）；匯入時未逐條複核 5.2 機制敘述是否變動，翻譯時如發現與 5.1 不同請更新本條。 分類：spells。"
   },
-  "Slow": {
-    "zh": "緩慢術",
-    "status": "approved",
-    "notes": "沿用自 5e-srd-v51-md-tc（已審）；匯入時未逐條複核 5.2 機制敘述是否變動，翻譯時如發現與 5.1 不同請更新本條。 分類：spells。"
-  },
   "Spare the Dying": {
     "zh": "苟延殘喘",
     "status": "approved",
@@ -8313,5 +8308,204 @@
     "is_term": true,
     "keep_english": true,
     "notes": "縮寫維持原文不譯（Armor Class）。"
+  },
+  "Slow (spell)": {
+    "zh": "緩慢術",
+    "status": "approved",
+    "notes": "沿用自 5e-srd-v51-md-tc（已審）；匯入時未逐條複核 5.2 機制敘述是否變動，翻譯時如發現與 5.1 不同請更新本條。 分類：spells。"
+  },
+  "Slow": {
+    "zh": "緩慢",
+    "status": "approved",
+    "is_term": true,
+    "notes": "旅行步調（Travel Pace）用語，與同名法術「緩慢術」（Slow (spell)）分開。"
+  },
+  "Normal": {
+    "zh": "正常",
+    "status": "approved",
+    "is_term": true,
+    "notes": "旅行步調用語。"
+  },
+  "Fast": {
+    "zh": "快速",
+    "status": "approved",
+    "is_term": true,
+    "notes": "旅行步調用語。"
+  },
+  "Difficult Terrain": {
+    "zh": "困難地形",
+    "status": "approved",
+    "is_term": true
+  },
+  "Exhaustion": {
+    "zh": "力竭",
+    "status": "approved",
+    "is_term": true,
+    "notes": "狀態（Condition），以等級（Exhaustion level）累加。"
+  },
+  "Arctic": {
+    "zh": "極地",
+    "status": "approved",
+    "is_term": true,
+    "notes": "地形類別。"
+  },
+  "Coastal": {
+    "zh": "海岸",
+    "status": "approved",
+    "is_term": true,
+    "notes": "地形類別。"
+  },
+  "Desert": {
+    "zh": "沙漠",
+    "status": "approved",
+    "is_term": true,
+    "notes": "地形類別。"
+  },
+  "Forest": {
+    "zh": "森林",
+    "status": "approved",
+    "is_term": true,
+    "notes": "地形類別。"
+  },
+  "Grassland": {
+    "zh": "草原",
+    "status": "approved",
+    "is_term": true,
+    "notes": "地形類別。"
+  },
+  "Hill": {
+    "zh": "丘陵",
+    "status": "approved",
+    "is_term": true,
+    "notes": "地形類別。"
+  },
+  "Mountain": {
+    "zh": "山地",
+    "status": "approved",
+    "is_term": true,
+    "notes": "地形類別。"
+  },
+  "Swamp": {
+    "zh": "沼澤",
+    "status": "approved",
+    "is_term": true,
+    "notes": "地形類別。"
+  },
+  "Underdark": {
+    "zh": "幽暗地域",
+    "status": "approved",
+    "is_term": true,
+    "notes": "地形類別／地下世界名稱。"
+  },
+  "Urban": {
+    "zh": "都市",
+    "status": "approved",
+    "is_term": true,
+    "notes": "地形類別。"
+  },
+  "Waterborne": {
+    "zh": "水路",
+    "status": "approved",
+    "is_term": true,
+    "notes": "地形／旅行類別。"
+  },
+  "Martial": {
+    "zh": "軍用",
+    "status": "approved",
+    "is_term": true,
+    "notes": "武器類別，與 Simple（簡易）相對。"
+  },
+  "Werewolf": {
+    "zh": "狼人",
+    "status": "approved",
+    "is_term": true,
+    "notes": "怪物名。"
+  },
+  "Magic Items": {
+    "zh": "魔法物品",
+    "status": "approved",
+    "is_term": true,
+    "notes": "章節標題兼一般術語。"
+  },
+  "Herbalism Kit": {
+    "zh": "藥草工具",
+    "status": "approved",
+    "is_term": true
+  },
+  "Poisoner's Kit": {
+    "zh": "毒藥工具",
+    "status": "approved",
+    "is_term": true
+  },
+  "Blinded": {
+    "zh": "目盲",
+    "status": "approved",
+    "is_term": true,
+    "notes": "狀態（Condition）。"
+  },
+  "Stunned": {
+    "zh": "震懾",
+    "status": "approved",
+    "is_term": true,
+    "notes": "狀態（Condition）。"
+  },
+  "Paralyzed": {
+    "zh": "麻痺",
+    "status": "approved",
+    "is_term": true,
+    "notes": "狀態（Condition）。"
+  },
+  "Unconscious": {
+    "zh": "昏迷",
+    "status": "approved",
+    "is_term": true,
+    "notes": "狀態（Condition）。"
+  },
+  "Restrained": {
+    "zh": "束縛",
+    "status": "approved",
+    "is_term": true,
+    "notes": "狀態（Condition）。"
+  },
+  "Far Realm": {
+    "zh": "遠界",
+    "status": "approved",
+    "is_term": true,
+    "notes": "位面名。"
+  },
+  "Iron Spike": {
+    "zh": "鐵釘",
+    "status": "approved",
+    "is_term": true,
+    "notes": "冒險裝備品項。"
+  },
+  "Study action": {
+    "zh": "研究動作",
+    "status": "approved",
+    "is_term": true,
+    "notes": "2024 規則新增動作。"
+  },
+  "Search action": {
+    "zh": "搜索動作",
+    "status": "approved",
+    "is_term": true
+  },
+  "Damage Threshold": {
+    "zh": "傷害耐受度",
+    "status": "approved",
+    "is_term": true,
+    "notes": "物體／載具規則用語。"
+  },
+  "Abyss": {
+    "zh": "深淵",
+    "status": "approved",
+    "is_term": true,
+    "notes": "位面名，與 Abyssal（深淵，提夫林傳承分支名）同字根。"
+  },
+  "Poison (item)": {
+    "zh": "毒藥",
+    "status": "approved",
+    "is_term": true,
+    "notes": "指毒藥/毒物道具（如暗殺者用的毒），與傷害類型「Poison」（毒素）分開。"
   }
 }
