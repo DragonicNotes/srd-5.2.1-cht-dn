@@ -1,7 +1,7 @@
 {
   "_meta": {
     "description": "SRD 5.2（D&D 2024）術語表 - 英文遊戲術語對照繁體中文翻譯。已匯入 5e-srd-v51-md-tc 審過的 1374 筆術語（proper-nouns.json 987 筆 + glossary.json terms 387 筆），翻譯過程中如發現機制敘述隨 5.2 改版而變，逐條更新。",
-    "updated": "2026-09-05"
+    "updated": "2026-09-06"
   },
   "ability score": {
     "zh": "屬性值",
@@ -10649,5 +10649,102 @@
     "is_term": true,
     "keep_english": true,
     "notes": "銅幣（Copper Piece）縮寫，比照 GP 維持原文縮寫不譯。"
+  },
+  "Allosaurus": {
+    "zh": "異特龍",
+    "status": "approved",
+    "is_term": true,
+    "notes": "動物類生物名。"
+  },
+  "Ankylosaurus": {
+    "zh": "甲龍",
+    "status": "approved",
+    "is_term": true,
+    "notes": "動物類生物名。"
+  },
+  "Archelon": {
+    "zh": "古巨龜",
+    "status": "approved",
+    "is_term": true,
+    "notes": "動物類生物名。"
+  },
+  "Keen Hearing": {
+    "zh": "敏銳聽覺",
+    "status": "approved",
+    "is_term": true
+  },
+  "Beast of Burden": {
+    "zh": "馱獸",
+    "status": "approved",
+    "is_term": true
+  },
+  "Charge": {
+    "zh": "衝鋒",
+    "status": "approved",
+    "is_term": true,
+    "notes": "生物特徵。"
+  },
+  "Trampling Charge": {
+    "zh": "踐踏衝鋒",
+    "status": "approved",
+    "is_term": true
+  },
+  "Rampage": {
+    "zh": "狂暴衝殺",
+    "status": "approved",
+    "is_term": true
+  },
+  "Standing Leap": {
+    "zh": "立定跳躍",
+    "status": "approved",
+    "is_term": true
+  },
+  "Web Sense": {
+    "zh": "蛛網感知",
+    "status": "approved",
+    "is_term": true
+  },
+  "Web Walker": {
+    "zh": "蛛網行者",
+    "status": "approved",
+    "is_term": true
+  },
+  "Hold Breath": {
+    "zh": "閉氣",
+    "status": "approved",
+    "is_term": true
+  },
+  "Echolocation": {
+    "zh": "回聲定位",
+    "status": "approved",
+    "is_term": true
+  },
+  "Mimicry": {
+    "zh": "擬聲",
+    "status": "approved",
+    "is_term": true
+  },
+  "HP": {
+    "zh": "生命值",
+    "status": "approved",
+    "is_term": true,
+    "notes": "怪物數據欄縮寫；本專案多數檔案（equipment.md/magic-items.md/spells.md）採全形中文標籤，monsters.md 例外用英文縮寫，統一留待 Task #12。"
+  },
+  "Bonus Actions": {
+    "zh": "附贈動作",
+    "status": "approved",
+    "is_term": true,
+    "notes": "Bonus Action 複數形，數據欄小節標題。"
+  },
+  "Dinosaur": {
+    "zh": "恐龍",
+    "status": "approved",
+    "is_term": true,
+    "notes": "生物類別標籤，如 Beast (Dinosaur)。"
+  },
+  "Ranged Attack Roll": {
+    "zh": "遠程攻擊擲骰",
+    "status": "approved",
+    "is_term": true
   }
 }
