@@ -10528,5 +10528,35 @@
     "status": "approved",
     "is_term": true,
     "notes": "法術描述中常見的固定小標籤。"
+  },
+  "Dissonant Whispers": {
+    "zh": "不和諧低語",
+    "status": "approved",
+    "is_term": true,
+    "notes": "法術名，5.1 未匯入。"
+  },
+  "Dragon's Breath": {
+    "zh": "巨龍吐息術",
+    "status": "approved",
+    "is_term": true,
+    "notes": "法術名，5.1 未匯入。"
+  },
+  "Elementalism": {
+    "zh": "元素操控術",
+    "status": "approved",
+    "is_term": true,
+    "notes": "2024 新增戲法，5.1 未匯入。"
+  },
+  "Ensnaring Strike": {
+    "zh": "纏繞打擊",
+    "status": "approved",
+    "is_term": true,
+    "notes": "法術名，5.1 未匯入。"
+  },
+  "Cantrip Upgrade": {
+    "zh": "戲法升級",
+    "status": "approved",
+    "is_term": true,
+    "notes": "隨施法者等級增強的戲法常見小標籤。"
   }
 }
