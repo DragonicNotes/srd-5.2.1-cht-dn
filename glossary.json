@@ -10293,5 +10293,37 @@
     "status": "approved",
     "is_term": true,
     "notes": "寶石名。"
+  },
+  "Djinni": {
+    "zh": "鎮尼",
+    "status": "approved",
+    "is_term": true,
+    "notes": "風元素位面的精類生物。"
+  },
+  "Elemental Plane of Air": {
+    "zh": "風元素位面",
+    "status": "approved",
+    "is_term": true
+  },
+  "Elemental Plane of Earth": {
+    "zh": "土元素位面",
+    "status": "approved",
+    "is_term": true
+  },
+  "Elemental Plane of Fire": {
+    "zh": "火元素位面",
+    "status": "approved",
+    "is_term": true
+  },
+  "Elemental Plane of Water": {
+    "zh": "水元素位面",
+    "status": "approved",
+    "is_term": true
+  },
+  "Tsunami": {
+    "zh": "海嘯術",
+    "status": "approved",
+    "is_term": true,
+    "notes": "法術名。"
   }
 }
