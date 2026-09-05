@@ -6857,5 +6857,954 @@
     "zh": "強壯半身人",
     "status": "approved",
     "notes": "沿用自 5e-srd-v51-md-tc（已審）；匯入時未逐條複核 5.2 機制敘述是否變動，翻譯時如發現與 5.1 不同請更新本條。 分類：subraces。"
+  },
+  "spell": {
+    "zh": "法術",
+    "status": "approved",
+    "is_term": true,
+    "notes": "SRD 5.2 核心規則術語，掃描全書高頻詞後決定譯名。"
+  },
+  "creature": {
+    "zh": "生物",
+    "status": "approved",
+    "is_term": true,
+    "notes": "SRD 5.2 核心規則術語，掃描全書高頻詞後決定譯名。"
+  },
+  "damage": {
+    "zh": "傷害",
+    "status": "approved",
+    "is_term": true,
+    "notes": "SRD 5.2 核心規則術語，掃描全書高頻詞後決定譯名。"
+  },
+  "Level": {
+    "zh": "等級",
+    "status": "approved",
+    "is_term": true,
+    "notes": "SRD 5.2 核心規則術語，掃描全書高頻詞後決定譯名。"
+  },
+  "attack": {
+    "zh": "攻擊",
+    "status": "approved",
+    "is_term": true,
+    "notes": "SRD 5.2 核心規則術語，掃描全書高頻詞後決定譯名。"
+  },
+  "target": {
+    "zh": "目標",
+    "status": "approved",
+    "is_term": true,
+    "notes": "SRD 5.2 核心規則術語，掃描全書高頻詞後決定譯名。"
+  },
+  "Hit": {
+    "zh": "命中",
+    "status": "approved",
+    "is_term": true,
+    "notes": "SRD 5.2 核心規則術語，掃描全書高頻詞後決定譯名。 怪物數據欄「Hit:」與攻擊命中判定共用譯名。"
+  },
+  "Roll": {
+    "zh": "擲骰",
+    "status": "approved",
+    "is_term": true,
+    "notes": "SRD 5.2 核心規則術語，掃描全書高頻詞後決定譯名。"
+  },
+  "turn": {
+    "zh": "回合",
+    "status": "approved",
+    "is_term": true,
+    "notes": "SRD 5.2 核心規則術語，掃描全書高頻詞後決定譯名。"
+  },
+  "condition": {
+    "zh": "狀態",
+    "status": "approved",
+    "is_term": true,
+    "notes": "SRD 5.2 核心規則術語，掃描全書高頻詞後決定譯名。 指異常狀態（Condition），如中毒、倒地等。"
+  },
+  "ability": {
+    "zh": "屬性",
+    "status": "approved",
+    "is_term": true,
+    "notes": "SRD 5.2 核心規則術語，掃描全書高頻詞後決定譯名。 指 ability score（屬性值），與 feature／property 的「特性」區分。"
+  },
+  "effect": {
+    "zh": "效果",
+    "status": "approved",
+    "is_term": true,
+    "notes": "SRD 5.2 核心規則術語，掃描全書高頻詞後決定譯名。"
+  },
+  "saving": {
+    "zh": "豁免",
+    "status": "approved",
+    "is_term": true,
+    "notes": "SRD 5.2 核心規則術語，掃描全書高頻詞後決定譯名。 與 throw 合組為 saving throw（豁免檢定）。"
+  },
+  "Bonus": {
+    "zh": "加值",
+    "status": "approved",
+    "is_term": true,
+    "notes": "SRD 5.2 核心規則術語，掃描全書高頻詞後決定譯名。 獨立使用時指數值加值；Bonus Action 另見專條。"
+  },
+  "weapon": {
+    "zh": "武器",
+    "status": "approved",
+    "is_term": true,
+    "notes": "SRD 5.2 核心規則術語，掃描全書高頻詞後決定譯名。"
+  },
+  "Melee": {
+    "zh": "近戰",
+    "status": "approved",
+    "is_term": true,
+    "notes": "SRD 5.2 核心規則術語，掃描全書高頻詞後決定譯名。"
+  },
+  "item": {
+    "zh": "物品",
+    "status": "approved",
+    "is_term": true,
+    "notes": "SRD 5.2 核心規則術語，掃描全書高頻詞後決定譯名。"
+  },
+  "slot": {
+    "zh": "位",
+    "status": "approved",
+    "is_term": true,
+    "notes": "SRD 5.2 核心規則術語，掃描全書高頻詞後決定譯名。 多與 spell slot（法術位）連用。"
+  },
+  "object": {
+    "zh": "物體",
+    "status": "approved",
+    "is_term": true,
+    "notes": "SRD 5.2 核心規則術語，掃描全書高頻詞後決定譯名。"
+  },
+  "save": {
+    "zh": "豁免",
+    "status": "approved",
+    "is_term": true,
+    "notes": "SRD 5.2 核心規則術語，掃描全書高頻詞後決定譯名。 saving throw 的簡稱。"
+  },
+  "character": {
+    "zh": "角色",
+    "status": "approved",
+    "is_term": true,
+    "notes": "SRD 5.2 核心規則術語，掃描全書高頻詞後決定譯名。"
+  },
+  "Points": {
+    "zh": "點數",
+    "status": "approved",
+    "is_term": true,
+    "notes": "SRD 5.2 核心規則術語，掃描全書高頻詞後決定譯名。"
+  },
+  "dragon": {
+    "zh": "龍",
+    "status": "approved",
+    "is_term": true,
+    "notes": "SRD 5.2 核心規則術語，掃描全書高頻詞後決定譯名。"
+  },
+  "Senses": {
+    "zh": "感官",
+    "status": "approved",
+    "is_term": true,
+    "notes": "SRD 5.2 核心規則術語，掃描全書高頻詞後決定譯名。"
+  },
+  "Point": {
+    "zh": "點",
+    "status": "approved",
+    "is_term": true,
+    "notes": "SRD 5.2 核心規則術語，掃描全書高頻詞後決定譯名。"
+  },
+  "minute": {
+    "zh": "分鐘",
+    "status": "approved",
+    "is_term": true,
+    "notes": "SRD 5.2 核心規則術語，掃描全書高頻詞後決定譯名。"
+  },
+  "Passive": {
+    "zh": "被動",
+    "status": "approved",
+    "is_term": true,
+    "notes": "SRD 5.2 核心規則術語，掃描全書高頻詞後決定譯名。"
+  },
+  "check": {
+    "zh": "檢定",
+    "status": "approved",
+    "is_term": true,
+    "notes": "SRD 5.2 核心規則術語，掃描全書高頻詞後決定譯名。"
+  },
+  "hours": {
+    "zh": "小時",
+    "status": "approved",
+    "is_term": true,
+    "notes": "SRD 5.2 核心規則術語，掃描全書高頻詞後決定譯名。"
+  },
+  "Magic": {
+    "zh": "魔法",
+    "status": "approved",
+    "is_term": true,
+    "notes": "SRD 5.2 核心規則術語，掃描全書高頻詞後決定譯名。"
+  },
+  "Fire": {
+    "zh": "火焰",
+    "status": "approved",
+    "is_term": true,
+    "notes": "SRD 5.2 核心規則術語，掃描全書高頻詞後決定譯名。 傷害類型。"
+  },
+  "Day": {
+    "zh": "天",
+    "status": "approved",
+    "is_term": true,
+    "notes": "SRD 5.2 核心規則術語，掃描全書高頻詞後決定譯名。"
+  },
+  "feature": {
+    "zh": "特性",
+    "status": "approved",
+    "is_term": true,
+    "notes": "SRD 5.2 核心規則術語，掃描全書高頻詞後決定譯名。 職業／種族特性（Feature）。"
+  },
+  "Armor": {
+    "zh": "護甲",
+    "status": "approved",
+    "is_term": true,
+    "notes": "SRD 5.2 核心規則術語，掃描全書高頻詞後決定譯名。"
+  },
+  "Traits": {
+    "zh": "特徵",
+    "status": "approved",
+    "is_term": true,
+    "notes": "SRD 5.2 核心規則術語，掃描全書高頻詞後決定譯名。 怪物數據欄的 Traits 區塊。"
+  },
+  "space": {
+    "zh": "空間",
+    "status": "approved",
+    "is_term": true,
+    "notes": "SRD 5.2 核心規則術語，掃描全書高頻詞後決定譯名。"
+  },
+  "Poison": {
+    "zh": "毒素",
+    "status": "approved",
+    "is_term": true,
+    "notes": "SRD 5.2 核心規則術語，掃描全書高頻詞後決定譯名。 傷害類型；Poisoned 條件另見專條。"
+  },
+  "charges": {
+    "zh": "充能次數",
+    "status": "approved",
+    "is_term": true,
+    "notes": "SRD 5.2 核心規則術語，掃描全書高頻詞後決定譯名。 魔法物品的 charges。"
+  },
+  "Failure": {
+    "zh": "失敗",
+    "status": "approved",
+    "is_term": true,
+    "notes": "SRD 5.2 核心規則術語，掃描全書高頻詞後決定譯名。"
+  },
+  "area": {
+    "zh": "範圍",
+    "status": "approved",
+    "is_term": true,
+    "notes": "SRD 5.2 核心規則術語，掃描全書高頻詞後決定譯名。"
+  },
+  "class": {
+    "zh": "職業",
+    "status": "approved",
+    "is_term": true,
+    "notes": "SRD 5.2 核心規則術語，掃描全書高頻詞後決定譯名。"
+  },
+  "Proficiency": {
+    "zh": "熟練",
+    "status": "approved",
+    "is_term": true,
+    "notes": "SRD 5.2 核心規則術語，掃描全書高頻詞後決定譯名。"
+  },
+  "monster": {
+    "zh": "怪物",
+    "status": "approved",
+    "is_term": true,
+    "notes": "SRD 5.2 核心規則術語，掃描全書高頻詞後決定譯名。"
+  },
+  "Advantage": {
+    "zh": "優勢",
+    "status": "approved",
+    "is_term": true,
+    "notes": "SRD 5.2 核心規則術語，掃描全書高頻詞後決定譯名。"
+  },
+  "Concentration": {
+    "zh": "專注",
+    "status": "approved",
+    "is_term": true,
+    "notes": "SRD 5.2 核心規則術語，掃描全書高頻詞後決定譯名。"
+  },
+  "Rest": {
+    "zh": "休息",
+    "status": "approved",
+    "is_term": true,
+    "notes": "SRD 5.2 核心規則術語，掃描全書高頻詞後決定譯名。 與 Long/Short 連用。"
+  },
+  "type": {
+    "zh": "類型",
+    "status": "approved",
+    "is_term": true,
+    "notes": "SRD 5.2 核心規則術語，掃描全書高頻詞後決定譯名。"
+  },
+  "Immunities": {
+    "zh": "免疫",
+    "status": "approved",
+    "is_term": true,
+    "notes": "SRD 5.2 核心規則術語，掃描全書高頻詞後決定譯名。"
+  },
+  "Success": {
+    "zh": "成功",
+    "status": "approved",
+    "is_term": true,
+    "notes": "SRD 5.2 核心規則術語，掃描全書高頻詞後決定譯名。"
+  },
+  "modifier": {
+    "zh": "調整值",
+    "status": "approved",
+    "is_term": true,
+    "notes": "SRD 5.2 核心規則術語，掃描全書高頻詞後決定譯名。"
+  },
+  "Rare": {
+    "zh": "稀有",
+    "status": "approved",
+    "is_term": true,
+    "notes": "SRD 5.2 核心規則術語，掃描全書高頻詞後決定譯名。 魔法物品稀有度。"
+  },
+  "Plane": {
+    "zh": "位面",
+    "status": "approved",
+    "is_term": true,
+    "notes": "SRD 5.2 核心規則術語，掃描全書高頻詞後決定譯名。"
+  },
+  "Poisoned": {
+    "zh": "中毒",
+    "status": "approved",
+    "is_term": true,
+    "notes": "SRD 5.2 核心規則術語，掃描全書高頻詞後決定譯名。 狀態（Condition）。"
+  },
+  "Beast": {
+    "zh": "野獸",
+    "status": "approved",
+    "is_term": true,
+    "notes": "SRD 5.2 核心規則術語，掃描全書高頻詞後決定譯名。 生物類別。"
+  },
+  "Evil": {
+    "zh": "邪惡",
+    "status": "approved",
+    "is_term": true,
+    "notes": "SRD 5.2 核心規則術語，掃描全書高頻詞後決定譯名。 陣營。"
+  },
+  "Lightning": {
+    "zh": "閃電",
+    "status": "approved",
+    "is_term": true,
+    "notes": "SRD 5.2 核心規則術語，掃描全書高頻詞後決定譯名。 傷害類型。"
+  },
+  "Legendary": {
+    "zh": "傳奇",
+    "status": "approved",
+    "is_term": true,
+    "notes": "SRD 5.2 核心規則術語，掃描全書高頻詞後決定譯名。"
+  },
+  "Potion": {
+    "zh": "藥水",
+    "status": "approved",
+    "is_term": true,
+    "notes": "SRD 5.2 核心規則術語，掃描全書高頻詞後決定譯名。"
+  },
+  "components": {
+    "zh": "材料",
+    "status": "approved",
+    "is_term": true,
+    "notes": "SRD 5.2 核心規則術語，掃描全書高頻詞後決定譯名。 法術構成要素（Components）。"
+  },
+  "Medium": {
+    "zh": "中型",
+    "status": "approved",
+    "is_term": true,
+    "notes": "SRD 5.2 核心規則術語，掃描全書高頻詞後決定譯名。 生物體型；Medium armor 另見專條。"
+  },
+  "Giant": {
+    "zh": "巨人",
+    "status": "approved",
+    "is_term": true,
+    "notes": "SRD 5.2 核心規則術語，掃描全書高頻詞後決定譯名。 生物類別。"
+  },
+  "movement": {
+    "zh": "移動",
+    "status": "approved",
+    "is_term": true,
+    "notes": "SRD 5.2 核心規則術語，掃描全書高頻詞後決定譯名。"
+  },
+  "Wondrous": {
+    "zh": "奇物",
+    "status": "approved",
+    "is_term": true,
+    "notes": "SRD 5.2 核心規則術語，掃描全書高頻詞後決定譯名。 Wondrous Item（奇物）。"
+  },
+  "Disadvantage": {
+    "zh": "劣勢",
+    "status": "approved",
+    "is_term": true,
+    "notes": "SRD 5.2 核心規則術語，掃描全書高頻詞後決定譯名。"
+  },
+  "feat": {
+    "zh": "專長",
+    "status": "approved",
+    "is_term": true,
+    "notes": "SRD 5.2 核心規則術語，掃描全書高頻詞後決定譯名。"
+  },
+  "Sphere": {
+    "zh": "球體",
+    "status": "approved",
+    "is_term": true,
+    "notes": "SRD 5.2 核心規則術語，掃描全書高頻詞後決定譯名。 範圍形狀（Sphere）。"
+  },
+  "Prone": {
+    "zh": "倒地",
+    "status": "approved",
+    "is_term": true,
+    "notes": "SRD 5.2 核心規則術語，掃描全書高頻詞後決定譯名。 狀態（Condition）。"
+  },
+  "ring": {
+    "zh": "戒指",
+    "status": "approved",
+    "is_term": true,
+    "notes": "SRD 5.2 核心規則術語，掃描全書高頻詞後決定譯名。 魔法物品類型。"
+  },
+  "Breath": {
+    "zh": "吐息",
+    "status": "approved",
+    "is_term": true,
+    "notes": "SRD 5.2 核心規則術語，掃描全書高頻詞後決定譯名。 怪物吐息武器（Breath Weapon）。"
+  },
+  "property": {
+    "zh": "特性",
+    "status": "approved",
+    "is_term": true,
+    "notes": "SRD 5.2 核心規則術語，掃描全書高頻詞後決定譯名。 武器特性（Weapon Property），與 feature 共用中文譯名。"
+  },
+  "radius": {
+    "zh": "半徑",
+    "status": "approved",
+    "is_term": true,
+    "notes": "SRD 5.2 核心規則術語，掃描全書高頻詞後決定譯名。"
+  },
+  "Subclass": {
+    "zh": "子職業",
+    "status": "approved",
+    "is_term": true,
+    "notes": "SRD 5.2 核心規則術語，掃描全書高頻詞後決定譯名。"
+  },
+  "Acid": {
+    "zh": "酸蝕",
+    "status": "approved",
+    "is_term": true,
+    "notes": "SRD 5.2 核心規則術語，掃描全書高頻詞後決定譯名。 傷害類型。"
+  },
+  "allies": {
+    "zh": "盟友",
+    "status": "approved",
+    "is_term": true,
+    "notes": "SRD 5.2 核心規則術語，掃描全書高頻詞後決定譯名。"
+  },
+  "Equipment": {
+    "zh": "裝備",
+    "status": "approved",
+    "is_term": true,
+    "notes": "SRD 5.2 核心規則術語，掃描全書高頻詞後決定譯名。"
+  },
+  "staff": {
+    "zh": "法杖",
+    "status": "approved",
+    "is_term": true,
+    "notes": "SRD 5.2 核心規則術語，掃描全書高頻詞後決定譯名。 魔法物品類型。"
+  },
+  "Neutral": {
+    "zh": "中立",
+    "status": "approved",
+    "is_term": true,
+    "notes": "SRD 5.2 核心規則術語，掃描全書高頻詞後決定譯名。 陣營。"
+  },
+  "Force": {
+    "zh": "力場",
+    "status": "approved",
+    "is_term": true,
+    "notes": "SRD 5.2 核心規則術語，掃描全書高頻詞後決定譯名。 傷害類型。"
+  },
+  "Touch": {
+    "zh": "觸碰",
+    "status": "approved",
+    "is_term": true,
+    "notes": "SRD 5.2 核心規則術語，掃描全書高頻詞後決定譯名。 法術射程類型。"
+  },
+  "Bludgeoning": {
+    "zh": "鈍擊",
+    "status": "approved",
+    "is_term": true,
+    "notes": "SRD 5.2 核心規則術語，掃描全書高頻詞後決定譯名。 傷害類型。"
+  },
+  "Elemental": {
+    "zh": "元素",
+    "status": "approved",
+    "is_term": true,
+    "notes": "SRD 5.2 核心規則術語，掃描全書高頻詞後決定譯名。 生物類別。"
+  },
+  "Cone": {
+    "zh": "錐形",
+    "status": "approved",
+    "is_term": true,
+    "notes": "SRD 5.2 核心規則術語，掃描全書高頻詞後決定譯名。 範圍形狀。"
+  },
+  "Humanoid": {
+    "zh": "類人生物",
+    "status": "approved",
+    "is_term": true,
+    "notes": "SRD 5.2 核心規則術語，掃描全書高頻詞後決定譯名。 生物類別。"
+  },
+  "Climb": {
+    "zh": "攀爬",
+    "status": "approved",
+    "is_term": true,
+    "notes": "SRD 5.2 核心規則術語，掃描全書高頻詞後決定譯名。 速度類型。"
+  },
+  "Recharge": {
+    "zh": "再充能",
+    "status": "approved",
+    "is_term": true,
+    "notes": "SRD 5.2 核心規則術語，掃描全書高頻詞後決定譯名。 怪物特殊動作的 Recharge，與魔法物品 charges 區分。"
+  },
+  "Self": {
+    "zh": "自身",
+    "status": "approved",
+    "is_term": true,
+    "notes": "SRD 5.2 核心規則術語，掃描全書高頻詞後決定譯名。 法術射程類型。"
+  },
+  "combat": {
+    "zh": "戰鬥",
+    "status": "approved",
+    "is_term": true,
+    "notes": "SRD 5.2 核心規則術語，掃描全書高頻詞後決定譯名。"
+  },
+  "Emanation": {
+    "zh": "湧現場",
+    "status": "approved",
+    "is_term": true,
+    "notes": "SRD 5.2 核心規則術語，掃描全書高頻詞後決定譯名。 範圍形狀（Emanation）。"
+  },
+  "Swim": {
+    "zh": "游泳",
+    "status": "approved",
+    "is_term": true,
+    "notes": "SRD 5.2 核心規則術語，掃描全書高頻詞後決定譯名。 速度類型。"
+  },
+  "Cube": {
+    "zh": "立方體",
+    "status": "approved",
+    "is_term": true,
+    "notes": "SRD 5.2 核心規則術語，掃描全書高頻詞後決定譯名。 範圍形狀。"
+  },
+  "Terrain": {
+    "zh": "地形",
+    "status": "approved",
+    "is_term": true,
+    "notes": "SRD 5.2 核心規則術語，掃描全書高頻詞後決定譯名。"
+  },
+  "Ranged": {
+    "zh": "遠程",
+    "status": "approved",
+    "is_term": true,
+    "notes": "SRD 5.2 核心規則術語，掃描全書高頻詞後決定譯名。"
+  },
+  "wand": {
+    "zh": "魔杖",
+    "status": "approved",
+    "is_term": true,
+    "notes": "SRD 5.2 核心規則術語，掃描全書高頻詞後決定譯名。 魔法物品類型。"
+  },
+  "Incapacitated": {
+    "zh": "失能",
+    "status": "approved",
+    "is_term": true,
+    "notes": "SRD 5.2 核心規則術語，掃描全書高頻詞後決定譯名。 狀態（Condition）。"
+  },
+  "Material": {
+    "zh": "材料",
+    "status": "approved",
+    "is_term": true,
+    "notes": "SRD 5.2 核心規則術語，掃描全書高頻詞後決定譯名。 法術構成要素，與 components 共用中文。"
+  },
+  "Uncommon": {
+    "zh": "罕見",
+    "status": "approved",
+    "is_term": true,
+    "notes": "SRD 5.2 核心規則術語，掃描全書高頻詞後決定譯名。 魔法物品稀有度。"
+  },
+  "Lair": {
+    "zh": "巢穴",
+    "status": "approved",
+    "is_term": true,
+    "notes": "SRD 5.2 核心規則術語，掃描全書高頻詞後決定譯名。"
+  },
+  "Charmed": {
+    "zh": "魅惑",
+    "status": "approved",
+    "is_term": true,
+    "notes": "SRD 5.2 核心規則術語，掃描全書高頻詞後決定譯名。 狀態（Condition）。"
+  },
+  "D20": {
+    "zh": "D20",
+    "status": "approved",
+    "is_term": true,
+    "notes": "SRD 5.2 核心規則術語，掃描全書高頻詞後決定譯名。",
+    "keep_english": true
+  },
+  "Focus": {
+    "zh": "法器",
+    "status": "approved",
+    "is_term": true,
+    "notes": "SRD 5.2 核心規則術語，掃描全書高頻詞後決定譯名。 施法媒介（Spellcasting Focus）。"
+  },
+  "swarm": {
+    "zh": "群集",
+    "status": "approved",
+    "is_term": true,
+    "notes": "SRD 5.2 核心規則術語，掃描全書高頻詞後決定譯名。 生物類別（Swarm of ...）。"
+  },
+  "trap": {
+    "zh": "陷阱",
+    "status": "approved",
+    "is_term": true,
+    "notes": "SRD 5.2 核心規則術語，掃描全書高頻詞後決定譯名。"
+  },
+  "rod": {
+    "zh": "權杖",
+    "status": "approved",
+    "is_term": true,
+    "notes": "SRD 5.2 核心規則術語，掃描全書高頻詞後決定譯名。 魔法物品類型。"
+  },
+  "Temporary": {
+    "zh": "暫時",
+    "status": "approved",
+    "is_term": true,
+    "notes": "SRD 5.2 核心規則術語，掃描全書高頻詞後決定譯名。 暫時生命值（Temporary Hit Points）。"
+  },
+  "Undead": {
+    "zh": "不死生物",
+    "status": "approved",
+    "is_term": true,
+    "notes": "SRD 5.2 核心規則術語，掃描全書高頻詞後決定譯名。 生物類別。"
+  },
+  "curse": {
+    "zh": "詛咒",
+    "status": "approved",
+    "is_term": true,
+    "notes": "SRD 5.2 核心規則術語，掃描全書高頻詞後決定譯名。"
+  },
+  "Small": {
+    "zh": "小型",
+    "status": "approved",
+    "is_term": true,
+    "notes": "SRD 5.2 核心規則術語，掃描全書高頻詞後決定譯名。 生物體型。"
+  },
+  "Chaotic": {
+    "zh": "混亂",
+    "status": "approved",
+    "is_term": true,
+    "notes": "SRD 5.2 核心規則術語，掃描全書高頻詞後決定譯名。 陣營。"
+  },
+  "tool": {
+    "zh": "工具",
+    "status": "approved",
+    "is_term": true,
+    "notes": "SRD 5.2 核心規則術語，掃描全書高頻詞後決定譯名。"
+  },
+  "Utilize": {
+    "zh": "運用",
+    "status": "approved",
+    "is_term": true,
+    "notes": "SRD 5.2 核心規則術語，掃描全書高頻詞後決定譯名。 2024 規則新增的動作（Utilize）。"
+  },
+  "Line": {
+    "zh": "直線",
+    "status": "approved",
+    "is_term": true,
+    "notes": "SRD 5.2 核心規則術語，掃描全書高頻詞後決定譯名。 範圍形狀。"
+  },
+  "Trigger": {
+    "zh": "觸發條件",
+    "status": "approved",
+    "is_term": true,
+    "notes": "SRD 5.2 核心規則術語，掃描全書高頻詞後決定譯名。"
+  },
+  "Healing": {
+    "zh": "治療",
+    "status": "approved",
+    "is_term": true,
+    "notes": "SRD 5.2 核心規則術語，掃描全書高頻詞後決定譯名。"
+  },
+  "Fiend": {
+    "zh": "邪魔",
+    "status": "approved",
+    "is_term": true,
+    "notes": "SRD 5.2 核心規則術語，掃描全書高頻詞後決定譯名。 生物類別。"
+  },
+  "Gear": {
+    "zh": "裝備",
+    "status": "approved",
+    "is_term": true,
+    "notes": "SRD 5.2 核心規則術語，掃描全書高頻詞後決定譯名。 與 Equipment 共用中文。"
+  },
+  "aura": {
+    "zh": "光環",
+    "status": "approved",
+    "is_term": true,
+    "notes": "SRD 5.2 核心規則術語，掃描全書高頻詞後決定譯名。"
+  },
+  "Cold": {
+    "zh": "冷凍",
+    "status": "approved",
+    "is_term": true,
+    "notes": "SRD 5.2 核心規則術語，掃描全書高頻詞後決定譯名。 傷害類型。"
+  },
+  "scroll": {
+    "zh": "卷軸",
+    "status": "approved",
+    "is_term": true,
+    "notes": "SRD 5.2 核心規則術語，掃描全書高頻詞後決定譯名。 魔法物品類型。"
+  },
+  "Common": {
+    "zh": "普通",
+    "status": "approved",
+    "is_term": true,
+    "notes": "SRD 5.2 核心規則術語，掃描全書高頻詞後決定譯名。 魔法物品稀有度。"
+  },
+  "Dice": {
+    "zh": "骰",
+    "status": "approved",
+    "is_term": true,
+    "notes": "SRD 5.2 核心規則術語，掃描全書高頻詞後決定譯名。"
+  },
+  "Animal": {
+    "zh": "動物",
+    "status": "approved",
+    "is_term": true,
+    "notes": "SRD 5.2 核心規則術語，掃描全書高頻詞後決定譯名。 生物類別，與 Beast 區分。"
+  },
+  "devil": {
+    "zh": "魔鬼",
+    "status": "approved",
+    "is_term": true,
+    "notes": "SRD 5.2 核心規則術語，掃描全書高頻詞後決定譯名。 邪魔（Fiend）子類型。"
+  },
+  "Boon": {
+    "zh": "恩賜",
+    "status": "approved",
+    "is_term": true,
+    "notes": "SRD 5.2 核心規則術語，掃描全書高頻詞後決定譯名。 Epic Boon（史詩恩賜）。"
+  },
+  "Death": {
+    "zh": "死亡",
+    "status": "approved",
+    "is_term": true,
+    "notes": "SRD 5.2 核心規則術語，掃描全書高頻詞後決定譯名。"
+  },
+  "Frightened": {
+    "zh": "恐懼",
+    "status": "approved",
+    "is_term": true,
+    "notes": "SRD 5.2 核心規則術語，掃描全書高頻詞後決定譯名。 狀態（Condition）。"
+  },
+  "ammunition": {
+    "zh": "彈藥",
+    "status": "approved",
+    "is_term": true,
+    "notes": "SRD 5.2 核心規則術語，掃描全書高頻詞後決定譯名。"
+  },
+  "Glossary": {
+    "zh": "詞彙表",
+    "status": "approved",
+    "is_term": true,
+    "notes": "SRD 5.2 核心規則術語，掃描全書高頻詞後決定譯名。"
+  },
+  "Origin": {
+    "zh": "起源",
+    "status": "approved",
+    "is_term": true,
+    "notes": "SRD 5.2 核心規則術語，掃描全書高頻詞後決定譯名。 專長分類（Origin Feat）。"
+  },
+  "General": {
+    "zh": "一般",
+    "status": "approved",
+    "is_term": true,
+    "notes": "SRD 5.2 核心規則術語，掃描全書高頻詞後決定譯名。 專長分類（General Feat）。"
+  },
+  "Fighting Style": {
+    "zh": "戰鬥風格",
+    "status": "approved",
+    "is_term": true,
+    "notes": "SRD 5.2 核心規則術語，掃描全書高頻詞後決定譯名。 專長分類（Fighting Style Feat）。"
+  },
+  "Epic Boon": {
+    "zh": "史詩恩賜",
+    "status": "approved",
+    "is_term": true,
+    "notes": "SRD 5.2 核心規則術語，掃描全書高頻詞後決定譯名。 專長分類（Epic Boon Feat）。"
+  },
+  "Prerequisite": {
+    "zh": "先決條件",
+    "status": "approved",
+    "is_term": true,
+    "notes": "SRD 5.2 核心規則術語，掃描全書高頻詞後決定譯名。"
+  },
+  "Benefit": {
+    "zh": "益處",
+    "status": "approved",
+    "is_term": true,
+    "notes": "SRD 5.2 核心規則術語，掃描全書高頻詞後決定譯名。"
+  },
+  "Repeatable": {
+    "zh": "可重複選取",
+    "status": "approved",
+    "is_term": true,
+    "notes": "SRD 5.2 核心規則術語，掃描全書高頻詞後決定譯名。"
+  },
+  "Archery": {
+    "zh": "箭術",
+    "status": "approved",
+    "is_term": true,
+    "notes": "SRD 5.2 核心規則術語，掃描全書高頻詞後決定譯名。 戰鬥風格專長。"
+  },
+  "Defense": {
+    "zh": "防禦",
+    "status": "approved",
+    "is_term": true,
+    "notes": "SRD 5.2 核心規則術語，掃描全書高頻詞後決定譯名。 戰鬥風格專長。"
+  },
+  "Great Weapon Fighting": {
+    "zh": "巨兵搏鬥",
+    "status": "approved",
+    "is_term": true,
+    "notes": "SRD 5.2 核心規則術語，掃描全書高頻詞後決定譯名。 戰鬥風格專長。"
+  },
+  "Two-Weapon Fighting": {
+    "zh": "雙武器搏鬥",
+    "status": "approved",
+    "is_term": true,
+    "notes": "SRD 5.2 核心規則術語，掃描全書高頻詞後決定譯名。 戰鬥風格專長。"
+  },
+  "Alert": {
+    "zh": "警覺",
+    "status": "approved",
+    "is_term": true,
+    "notes": "SRD 5.2 核心規則術語，掃描全書高頻詞後決定譯名。 起源專長。"
+  },
+  "Magic Initiate": {
+    "zh": "初窺魔法",
+    "status": "approved",
+    "is_term": true,
+    "notes": "SRD 5.2 核心規則術語，掃描全書高頻詞後決定譯名。 起源專長。"
+  },
+  "Savage Attacker": {
+    "zh": "蠻力打擊",
+    "status": "approved",
+    "is_term": true,
+    "notes": "SRD 5.2 核心規則術語，掃描全書高頻詞後決定譯名。 起源專長。"
+  },
+  "Skilled": {
+    "zh": "多才多藝",
+    "status": "approved",
+    "is_term": true,
+    "notes": "SRD 5.2 核心規則術語，掃描全書高頻詞後決定譯名。 起源專長。"
+  },
+  "Proficiency Bonus": {
+    "zh": "熟練加值",
+    "status": "approved",
+    "is_term": true,
+    "notes": "SRD 5.2 核心規則術語，掃描全書高頻詞後決定譯名。"
+  },
+  "Cantrip": {
+    "zh": "戲法",
+    "status": "approved",
+    "is_term": true,
+    "notes": "SRD 5.2 核心規則術語，掃描全書高頻詞後決定譯名。"
+  },
+  "Spell Slot": {
+    "zh": "法術位",
+    "status": "approved",
+    "is_term": true,
+    "notes": "SRD 5.2 核心規則術語，掃描全書高頻詞後決定譯名。"
+  },
+  "Long Rest": {
+    "zh": "長休",
+    "status": "approved",
+    "is_term": true,
+    "notes": "SRD 5.2 核心規則術語，掃描全書高頻詞後決定譯名。"
+  },
+  "Short Rest": {
+    "zh": "短休",
+    "status": "approved",
+    "is_term": true,
+    "notes": "SRD 5.2 核心規則術語，掃描全書高頻詞後決定譯名。"
+  },
+  "Grappled": {
+    "zh": "擒抱",
+    "status": "approved",
+    "is_term": true,
+    "notes": "SRD 5.2 核心規則術語，掃描全書高頻詞後決定譯名。 狀態（Condition）。"
+  },
+  "Light armor": {
+    "zh": "輕甲",
+    "status": "approved",
+    "is_term": true,
+    "notes": "SRD 5.2 核心規則術語，掃描全書高頻詞後決定譯名。"
+  },
+  "Medium armor": {
+    "zh": "中甲",
+    "status": "approved",
+    "is_term": true,
+    "notes": "SRD 5.2 核心規則術語，掃描全書高頻詞後決定譯名。"
+  },
+  "Heavy armor": {
+    "zh": "重甲",
+    "status": "approved",
+    "is_term": true,
+    "notes": "SRD 5.2 核心規則術語，掃描全書高頻詞後決定譯名。"
+  },
+  "Two-Handed": {
+    "zh": "雙手",
+    "status": "approved",
+    "is_term": true,
+    "notes": "SRD 5.2 核心規則術語，掃描全書高頻詞後決定譯名。 武器特性。"
+  },
+  "Versatile": {
+    "zh": "多用",
+    "status": "approved",
+    "is_term": true,
+    "notes": "SRD 5.2 核心規則術語，掃描全書高頻詞後決定譯名。 武器特性。"
+  },
+  "Unarmed Strike": {
+    "zh": "徒手攻擊",
+    "status": "approved",
+    "is_term": true,
+    "notes": "SRD 5.2 核心規則術語，掃描全書高頻詞後決定譯名。"
+  },
+  "Magic action": {
+    "zh": "施法動作",
+    "status": "approved",
+    "is_term": true,
+    "notes": "SRD 5.2 核心規則術語，掃描全書高頻詞後決定譯名。"
+  },
+  "D20 Test": {
+    "zh": "D20 檢定",
+    "status": "approved",
+    "is_term": true,
+    "notes": "SRD 5.2 核心規則術語，掃描全書高頻詞後決定譯名。 泛指屬性檢定、攻擊擲骰、豁免擲骰。"
+  },
+  "Spellcasting": {
+    "zh": "施法",
+    "status": "approved",
+    "is_term": true,
+    "notes": "SRD 5.2 核心規則術語，掃描全書高頻詞後決定譯名。"
+  },
+  "Fighting Style Feature": {
+    "zh": "戰鬥風格特性",
+    "status": "approved",
+    "is_term": true,
+    "notes": "SRD 5.2 核心規則術語，掃描全書高頻詞後決定譯名。"
   }
 }
