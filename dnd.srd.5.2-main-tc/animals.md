@@ -2732,3 +2732,380 @@ _大型野獸，無陣營_
 <hr>
 
 **_狂暴衝殺（每天 1 次）。_** 在對一個已處於濺血狀態的生物造成傷害後，鬣狗可以立即移動最多其速度的一半，並進行一次咬擊攻擊。
+
+## 巨蜥（Giant Lizard）
+
+_大型野獸，無陣營_
+
+**護甲等級** 12 **先攻** +1 (11) <br>
+**生命值** 19 (3d10 + 3) <br>
+**速度** 40 呎，攀爬 40 呎 <br>
+
+<table>
+  <thead>
+    <tr>
+      <th></th>
+      <th></th>
+      <th>調整值</th>
+      <th>豁免</th>
+      <th></th>
+      <th></th>
+      <th>調整值</th>
+      <th>豁免</th>
+      <th></th>
+      <th></th>
+      <th>調整值</th>
+      <th>豁免</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>力量</strong></td>
+      <td>15</td>
+      <td>+2</td>
+      <td>+2</td>
+      <td><strong>敏捷</strong></td>
+      <td>12</td>
+      <td>+1</td>
+      <td>+3</td>
+      <td><strong>體質</strong></td>
+      <td>13</td>
+      <td>+1</td>
+      <td>+1</td>
+    </tr>
+    <tr>
+      <td><strong>智力</strong></td>
+      <td>2</td>
+      <td>−4</td>
+      <td>−4</td>
+      <td><strong>感知</strong></td>
+      <td>10</td>
+      <td>+0</td>
+      <td>+0</td>
+      <td><strong>魅力</strong></td>
+      <td>5</td>
+      <td>−3</td>
+      <td>−3</td>
+    </tr>
+  </tbody>
+</table>
+
+**感官** 黑暗視覺 60 呎；被動察覺 10<br>
+**語言** 無<br>
+**挑戰等級** 1/4（經驗值 50；熟練加值 +2）
+
+### 特徵
+
+<hr>
+
+**_蜘蛛攀爬。_** 蜥蜴可以攀爬困難地形表面，包括沿著天花板攀爬，且不需要進行屬性檢定。
+
+### 動作
+
+<hr>
+
+**_咬擊。_** _近戰攻擊擲骰：_ +4，觸及 5 呎。_命中：_ 6 (1d8 + 2) 點穿刺傷害。
+
+## 巨型章魚（Giant Octopus）
+
+_大型野獸，無陣營_
+
+**護甲等級** 11 **先攻** +1 (11) <br>
+**生命值** 45 (7d10 + 7) <br>
+**速度** 10 呎，游泳 60 呎 <br>
+
+<table>
+  <thead>
+    <tr>
+      <th></th>
+      <th></th>
+      <th>調整值</th>
+      <th>豁免</th>
+      <th></th>
+      <th></th>
+      <th>調整值</th>
+      <th>豁免</th>
+      <th></th>
+      <th></th>
+      <th>調整值</th>
+      <th>豁免</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>力量</strong></td>
+      <td>17</td>
+      <td>+3</td>
+      <td>+3</td>
+      <td><strong>敏捷</strong></td>
+      <td>13</td>
+      <td>+1</td>
+      <td>+1</td>
+      <td><strong>體質</strong></td>
+      <td>13</td>
+      <td>+1</td>
+      <td>+1</td>
+    </tr>
+    <tr>
+      <td><strong>智力</strong></td>
+      <td>5</td>
+      <td>−3</td>
+      <td>−3</td>
+      <td><strong>感知</strong></td>
+      <td>10</td>
+      <td>+0</td>
+      <td>+0</td>
+      <td><strong>魅力</strong></td>
+      <td>4</td>
+      <td>−3</td>
+      <td>−3</td>
+    </tr>
+  </tbody>
+</table>
+
+**技能** 察覺 +4，隱匿 +5<br>
+**感官** 黑暗視覺 60 呎；被動察覺 14<br>
+**語言** 無<br>
+**挑戰等級** 1（經驗值 200；熟練加值 +2）
+
+### 特徵
+
+<hr>
+
+**_水下呼吸。_** 章魚只能在水中呼吸。牠在水外可以閉氣 1 小時。
+
+### 動作
+
+<hr>
+
+**_觸手。_** _近戰攻擊擲骰：_ +5，觸及 10 呎。_命中：_ 10 (2d6 + 3) 點鈍擊傷害。如果目標是中型或更小的生物，牠會被八條觸手一同擒抱（脫離 DC 13）。被擒抱期間，目標會陷入束縛狀態。
+
+### 反應
+
+<hr>
+
+**_墨雲（每天 1 次）。_** _觸發：_ 章魚在水中受到傷害。_回應：_ 章魚釋放墨汁，填滿一個以自身為中心、邊長 10 呎的立方體，並移動最多其游泳速度的距離。該立方體在 1 分鐘內、或直到強力水流等效果驅散墨汁前，處於重度遮蔽狀態。
+
+## 巨鴞（Giant Owl）
+
+_大型天界生物（Celestial），中立_
+
+**護甲等級** 12 **先攻** +2 (12) <br>
+**生命值** 19 (3d10 + 3) <br>
+**速度** 5 呎，飛行 60 呎 <br>
+
+<table>
+  <thead>
+    <tr>
+      <th></th>
+      <th></th>
+      <th>調整值</th>
+      <th>豁免</th>
+      <th></th>
+      <th></th>
+      <th>調整值</th>
+      <th>豁免</th>
+      <th></th>
+      <th></th>
+      <th>調整值</th>
+      <th>豁免</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>力量</strong></td>
+      <td>13</td>
+      <td>+1</td>
+      <td>+1</td>
+      <td><strong>敏捷</strong></td>
+      <td>15</td>
+      <td>+2</td>
+      <td>+2</td>
+      <td><strong>體質</strong></td>
+      <td>12</td>
+      <td>+1</td>
+      <td>+1</td>
+    </tr>
+    <tr>
+      <td><strong>智力</strong></td>
+      <td>10</td>
+      <td>+0</td>
+      <td>+0</td>
+      <td><strong>感知</strong></td>
+      <td>14</td>
+      <td>+2</td>
+      <td>+4</td>
+      <td><strong>魅力</strong></td>
+      <td>10</td>
+      <td>+0</td>
+      <td>+0</td>
+    </tr>
+  </tbody>
+</table>
+
+**技能** 察覺 +6，隱匿 +6<br>
+**抗性** 死靈，光耀<br>
+**感官** 黑暗視覺 120 呎；被動察覺 16<br>
+**語言** 天界語（Celestial）；能理解通用語（Common）、精靈語（Elvish）與精類語（Sylvan），但無法說出<br>
+**挑戰等級** 1/4（經驗值 50；熟練加值 +2）
+
+### 特徵
+
+<hr>
+
+**_掠飛。_** 鴞飛出敵人的觸及範圍時，不會引發借機攻擊。
+
+### 動作
+
+<hr>
+
+**_爪擊。_** _近戰攻擊擲骰：_ +4，觸及 5 呎。_命中：_ 7 (1d10 + 2) 點揮砍傷害。
+
+**_施法。_** 鴞施放以下法術之一，不需要法術材料，並使用感知作為施法屬性：<br>
+&emsp;**隨意：** _探測善惡（Detect Evil and Good）_、_探測魔法（Detect Magic）_ <br>
+&emsp;**每天 1 次：** _千里眼（Clairvoyance）_
+
+## 巨鼠（Giant Rat）
+
+_小型野獸，無陣營_
+
+**護甲等級** 13 **先攻** +3 (13) <br>
+**生命值** 7 (2d6) <br>
+**速度** 30 呎，攀爬 30 呎 <br>
+
+<table>
+  <thead>
+    <tr>
+      <th></th>
+      <th></th>
+      <th>調整值</th>
+      <th>豁免</th>
+      <th></th>
+      <th></th>
+      <th>調整值</th>
+      <th>豁免</th>
+      <th></th>
+      <th></th>
+      <th>調整值</th>
+      <th>豁免</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>力量</strong></td>
+      <td>7</td>
+      <td>−2</td>
+      <td>−2</td>
+      <td><strong>敏捷</strong></td>
+      <td>16</td>
+      <td>+3</td>
+      <td>+5</td>
+      <td><strong>體質</strong></td>
+      <td>11</td>
+      <td>+0</td>
+      <td>+0</td>
+    </tr>
+    <tr>
+      <td><strong>智力</strong></td>
+      <td>2</td>
+      <td>−4</td>
+      <td>−4</td>
+      <td><strong>感知</strong></td>
+      <td>10</td>
+      <td>+0</td>
+      <td>+0</td>
+      <td><strong>魅力</strong></td>
+      <td>4</td>
+      <td>−3</td>
+      <td>−3</td>
+    </tr>
+  </tbody>
+</table>
+
+**技能** 察覺 +2<br>
+**感官** 黑暗視覺 60 呎；被動察覺 12<br>
+**語言** 無<br>
+**挑戰等級** 1/8（經驗值 25；熟練加值 +2）
+
+### 特徵
+
+<hr>
+
+**_群體戰術。_** 如果鼠的至少一名盟友在目標 5 呎範圍內，且該盟友沒有陷入失能狀態，鼠對該目標進行攻擊擲骰時具有優勢。
+
+### 動作
+
+<hr>
+
+**_咬擊。_** _近戰攻擊擲骰：_ +5，觸及 5 呎。_命中：_ 5 (1d4 + 3) 點穿刺傷害。
+
+## 巨型蠍子（Giant Scorpion）
+
+_大型野獸，無陣營_
+
+**護甲等級** 15 **先攻** +1 (11) <br>
+**生命值** 52 (7d10 + 14) <br>
+**速度** 40 呎 <br>
+
+<table>
+  <thead>
+    <tr>
+      <th></th>
+      <th></th>
+      <th>調整值</th>
+      <th>豁免</th>
+      <th></th>
+      <th></th>
+      <th>調整值</th>
+      <th>豁免</th>
+      <th></th>
+      <th></th>
+      <th>調整值</th>
+      <th>豁免</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>力量</strong></td>
+      <td>16</td>
+      <td>+3</td>
+      <td>+3</td>
+      <td><strong>敏捷</strong></td>
+      <td>13</td>
+      <td>+1</td>
+      <td>+1</td>
+      <td><strong>體質</strong></td>
+      <td>15</td>
+      <td>+2</td>
+      <td>+2</td>
+    </tr>
+    <tr>
+      <td><strong>智力</strong></td>
+      <td>1</td>
+      <td>−5</td>
+      <td>−5</td>
+      <td><strong>感知</strong></td>
+      <td>9</td>
+      <td>−1</td>
+      <td>−1</td>
+      <td><strong>魅力</strong></td>
+      <td>3</td>
+      <td>−4</td>
+      <td>−4</td>
+    </tr>
+  </tbody>
+</table>
+
+**感官** 盲視 60 呎；被動察覺 9<br>
+**語言** 無<br>
+**挑戰等級** 3（經驗值 700；熟練加值 +2）
+
+### 動作
+
+<hr>
+
+**_多重攻擊。_** 蠍子進行兩次爪擊攻擊和一次螫刺攻擊。
+
+**_爪擊。_** _近戰攻擊擲骰：_ +5，觸及 5 呎。_命中：_ 6 (1d6 + 3) 點鈍擊傷害。如果目標是大型或更小的生物，牠會被其中一隻爪子擒抱（脫離 DC 13）。
+
+**_螫刺。_** _近戰攻擊擲骰：_ +5，觸及 5 呎。_命中：_ 7 (1d8 + 3) 點穿刺傷害，另加 11 (2d10) 點毒素傷害。

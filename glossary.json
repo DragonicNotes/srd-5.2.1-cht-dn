@@ -10856,5 +10856,29 @@
     "status": "approved",
     "is_term": true,
     "notes": "怪物動作名。"
+  },
+  "Tentacles": {
+    "zh": "觸手",
+    "status": "approved",
+    "is_term": true,
+    "notes": "怪物動作名。"
+  },
+  "At Will": {
+    "zh": "隨意",
+    "status": "approved",
+    "is_term": true,
+    "notes": "怪物施法頻率標籤。"
+  },
+  "Sting": {
+    "zh": "螫刺",
+    "status": "approved",
+    "is_term": true,
+    "notes": "怪物動作名。"
+  },
+  "Ink Cloud": {
+    "zh": "墨雲",
+    "status": "approved",
+    "is_term": true,
+    "notes": "怪物反應名。"
   }
 }
