@@ -10746,5 +10746,25 @@
     "zh": "遠程攻擊擲骰",
     "status": "approved",
     "is_term": true
+  },
+  "Beak": {
+    "zh": "喙擊",
+    "status": "approved",
+    "is_term": true
+  },
+  "Gore": {
+    "zh": "頂撞",
+    "status": "approved",
+    "is_term": true
+  },
+  "Jumper": {
+    "zh": "跳躍好手",
+    "status": "approved",
+    "is_term": true
+  },
+  "Scratch": {
+    "zh": "抓擊",
+    "status": "approved",
+    "is_term": true
   }
 }
