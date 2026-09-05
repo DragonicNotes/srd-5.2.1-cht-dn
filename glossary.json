@@ -10910,5 +10910,11 @@
     "status": "approved",
     "is_term": true,
     "notes": "巨兀鷲的攻擊動作名。"
+  },
+  "Hippopotamus": {
+    "zh": "河馬",
+    "status": "approved",
+    "is_term": true,
+    "notes": "生物名。"
   }
 }
