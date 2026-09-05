@@ -10844,5 +10844,11 @@
     "status": "approved",
     "is_term": true,
     "notes": "怪物特徵名：濺血（Bloodied）時獲得優勢。"
+  },
+  "Tail": {
+    "zh": "尾擊",
+    "status": "approved",
+    "is_term": true,
+    "notes": "怪物動作名。"
   }
 }
