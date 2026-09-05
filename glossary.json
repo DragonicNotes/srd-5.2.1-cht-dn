@@ -10254,5 +10254,44 @@
     "status": "approved",
     "is_term": true,
     "notes": "怪物名（Mysterious Deck 魔法物品內嵌數據欄）。"
+  },
+  "Incorporeal Movement": {
+    "zh": "無形移動",
+    "status": "approved",
+    "is_term": true,
+    "notes": "怪物特徵名。"
+  },
+  "Melee Attack Roll": {
+    "zh": "近戰攻擊擲骰",
+    "status": "approved",
+    "is_term": true
+  },
+  "Wondrous Item": {
+    "zh": "奇物",
+    "status": "approved",
+    "is_term": true,
+    "notes": "與 Wondrous 共用中文。"
+  },
+  "Requires Attunement": {
+    "zh": "需要調諧",
+    "status": "approved",
+    "is_term": true
+  },
+  "Shining Smite": {
+    "zh": "光耀重擊",
+    "status": "approved",
+    "is_term": true,
+    "notes": "法術名。"
+  },
+  "Hit Point Die": {
+    "zh": "生命骰",
+    "status": "approved",
+    "is_term": true
+  },
+  "Aquamarine": {
+    "zh": "海藍寶",
+    "status": "approved",
+    "is_term": true,
+    "notes": "寶石名。"
   }
 }
