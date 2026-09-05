@@ -1,7 +1,7 @@
 {
   "_meta": {
     "description": "SRD 5.2（D&D 2024）術語表 - 英文遊戲術語對照繁體中文翻譯。已匯入 5e-srd-v51-md-tc 審過的 1374 筆術語（proper-nouns.json 987 筆 + glossary.json terms 387 筆），翻譯過程中如發現機制敘述隨 5.2 改版而變，逐條更新。",
-    "updated": "2026-09-05T22:10:00Z"
+    "updated": "2026-09-06"
   },
   "ability score": {
     "zh": "屬性值",
@@ -10206,5 +10206,35 @@
     "zh": "划艇",
     "status": "approved",
     "is_term": true
+  },
+  "Keelboat": {
+    "zh": "龍骨船",
+    "status": "approved",
+    "is_term": true,
+    "notes": "船隻類型，見「裝備」。"
+  },
+  "Phantasmal Force": {
+    "zh": "虛幻力場",
+    "status": "approved",
+    "is_term": true,
+    "notes": "法術名，5.1 未匯入。"
+  },
+  "Alchemist's Fire": {
+    "zh": "煉金師之火",
+    "status": "approved",
+    "is_term": true,
+    "notes": "裝備品項。"
+  },
+  "Grappling Hook": {
+    "zh": "抓鉤",
+    "status": "approved",
+    "is_term": true,
+    "notes": "裝備品項。"
+  },
+  "Adamantine": {
+    "zh": "精金",
+    "status": "approved",
+    "is_term": true,
+    "notes": "材質名（Adamantine）。"
   }
 }
