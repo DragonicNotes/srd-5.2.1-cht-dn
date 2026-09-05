@@ -10576,5 +10576,23 @@
     "status": "approved",
     "is_term": true,
     "notes": "法術射程類型（Range: Sight），指施法者視線所及範圍。"
+  },
+  "Power Word Heal": {
+    "zh": "律令治療",
+    "status": "approved",
+    "is_term": true,
+    "notes": "法術名，5.1 未匯入；比照既有 Power Word Kill（律令死亡）／Power Word Stun（律令震懾）命名模式。"
+  },
+  "Overgrowth": {
+    "zh": "過度生長",
+    "status": "approved",
+    "is_term": true,
+    "notes": "Plant Growth 法術的效果選項之一。"
+  },
+  "Enrichment": {
+    "zh": "豐產",
+    "status": "approved",
+    "is_term": true,
+    "notes": "Plant Growth 法術的效果選項之一。"
   }
 }
