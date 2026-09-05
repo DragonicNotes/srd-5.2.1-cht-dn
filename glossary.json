@@ -10504,5 +10504,17 @@
     "zh": "神祇",
     "status": "approved",
     "is_term": true
+  },
+  "Charm Monster": {
+    "zh": "魅惑怪物",
+    "status": "approved",
+    "is_term": true,
+    "notes": "法術名，5.1 未匯入此條。"
+  },
+  "Chromatic Orb": {
+    "zh": "七彩球",
+    "status": "approved",
+    "is_term": true,
+    "notes": "法術名，5.1 未匯入此條。"
   }
 }
