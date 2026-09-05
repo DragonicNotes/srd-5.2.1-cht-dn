@@ -10558,5 +10558,17 @@
     "status": "approved",
     "is_term": true,
     "notes": "隨施法者等級增強的戲法常見小標籤。"
+  },
+  "Otherworldly Steed": {
+    "zh": "異界坐騎",
+    "status": "approved",
+    "is_term": true,
+    "notes": "尋覓坐騎（Find Steed）法術召喚的怪物數據欄名稱。"
+  },
+  "Sickened": {
+    "zh": "病態",
+    "status": "approved",
+    "is_term": true,
+    "notes": "惡眼之視（Eyebite）法術效果選項名稱。"
   }
 }
