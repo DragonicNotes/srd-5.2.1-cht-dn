@@ -1,7 +1,7 @@
 {
   "_meta": {
     "description": "SRD 5.2（D&D 2024）術語表 - 英文遊戲術語對照繁體中文翻譯。已匯入 5e-srd-v51-md-tc 審過的 1374 筆術語（proper-nouns.json 987 筆 + glossary.json terms 387 筆），翻譯過程中如發現機制敘述隨 5.2 改版而變，逐條更新。",
-    "updated": "2026-09-06"
+    "updated": "2026-09-05"
   },
   "ability score": {
     "zh": "屬性值",
@@ -10476,6 +10476,21 @@
   },
   "Spellcaster": {
     "zh": "施法者",
+    "status": "approved",
+    "is_term": true
+  },
+  "Spell Level": {
+    "zh": "法術等級",
+    "status": "approved",
+    "is_term": true
+  },
+  "Class Spell Lists": {
+    "zh": "職業法術列表",
+    "status": "approved",
+    "is_term": true
+  },
+  "Component Pouch": {
+    "zh": "材料袋",
     "status": "approved",
     "is_term": true
   }
