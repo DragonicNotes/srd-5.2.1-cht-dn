@@ -6889,10 +6889,10 @@
     "notes": "SRD 5.2 核心規則術語，掃描全書高頻詞後決定譯名。"
   },
   "turn": {
-    "zh": "回合",
+    "zh": "輪次",
     "status": "approved",
     "is_term": true,
-    "notes": "SRD 5.2 核心規則術語，掃描全書高頻詞後決定譯名。"
+    "notes": "修正與 Round（回合）撞名：Round=回合（約 6 秒的完整循環），turn=輪次（其中每位參與者各自的行動）。"
   },
   "condition": {
     "zh": "狀態",
@@ -8507,5 +8507,222 @@
     "status": "approved",
     "is_term": true,
     "notes": "指毒藥/毒物道具（如暗殺者用的毒），與傷害類型「Poison」（毒素）分開。"
+  },
+  "Game Master": {
+    "zh": "地下城主",
+    "status": "approved",
+    "is_term": true,
+    "notes": "與 GM 同義，全書統一用「地下城主」，不用「遊戲主持人」。"
+  },
+  "DC": {
+    "zh": "DC",
+    "status": "approved",
+    "is_term": true,
+    "keep_english": true,
+    "notes": "Difficulty Class（難度等級）縮寫，維持原文縮寫不譯。"
+  },
+  "Bloodied": {
+    "zh": "濺血",
+    "status": "approved",
+    "is_term": true,
+    "notes": "生命值剩一半以下的狀態（無獨立規則效果，僅供其他規則參照）。"
+  },
+  "Stable": {
+    "zh": "穩定",
+    "status": "approved",
+    "is_term": true,
+    "notes": "瀕死角色停止死亡豁免的狀態。"
+  },
+  "Lightly Obscured": {
+    "zh": "輕度遮蔽",
+    "status": "approved",
+    "is_term": true
+  },
+  "Heavily Obscured": {
+    "zh": "重度遮蔽",
+    "status": "approved",
+    "is_term": true
+  },
+  "Bright Light": {
+    "zh": "明亮光線",
+    "status": "approved",
+    "is_term": true
+  },
+  "Friendly": {
+    "zh": "友善",
+    "status": "approved",
+    "is_term": true,
+    "notes": "NPC 態度（Attitude）。"
+  },
+  "Indifferent": {
+    "zh": "冷漠",
+    "status": "approved",
+    "is_term": true,
+    "notes": "NPC 態度。"
+  },
+  "Hostile": {
+    "zh": "敵對",
+    "status": "approved",
+    "is_term": true,
+    "notes": "NPC 態度。"
+  },
+  "NPC": {
+    "zh": "NPC",
+    "status": "approved",
+    "is_term": true,
+    "keep_english": true,
+    "notes": "非玩家角色，維持原文縮寫不譯。"
+  },
+  "Climb Speed": {
+    "zh": "攀爬速度",
+    "status": "approved",
+    "is_term": true
+  },
+  "Swim Speed": {
+    "zh": "游泳速度",
+    "status": "approved",
+    "is_term": true
+  },
+  "Longbow": {
+    "zh": "長弓",
+    "status": "approved",
+    "is_term": true
+  },
+  "Blowgun": {
+    "zh": "吹箭筒",
+    "status": "approved",
+    "is_term": true
+  },
+  "Quarterstaff": {
+    "zh": "長棍",
+    "status": "approved",
+    "is_term": true
+  },
+  "Dagger": {
+    "zh": "匕首",
+    "status": "approved",
+    "is_term": true
+  },
+  "Ladder": {
+    "zh": "梯子",
+    "status": "approved",
+    "is_term": true
+  },
+  "Torch": {
+    "zh": "火把",
+    "status": "approved",
+    "is_term": true
+  },
+  "Caltrops": {
+    "zh": "蒺藜",
+    "status": "approved",
+    "is_term": true
+  },
+  "Thieves' Tools": {
+    "zh": "盜賊工具",
+    "status": "approved",
+    "is_term": true
+  },
+  "Encounter": {
+    "zh": "遭遇",
+    "status": "approved",
+    "is_term": true
+  },
+  "Combatant": {
+    "zh": "戰鬥參與者",
+    "status": "approved",
+    "is_term": true
+  },
+  "Attitude": {
+    "zh": "態度",
+    "status": "approved",
+    "is_term": true,
+    "notes": "NPC 對角色的態度分類。"
+  },
+  "Marching Order": {
+    "zh": "行進順序",
+    "status": "approved",
+    "is_term": true
+  },
+  "Vehicle": {
+    "zh": "載具",
+    "status": "approved",
+    "is_term": true
+  },
+  "Mount": {
+    "zh": "坐騎",
+    "status": "approved",
+    "is_term": true
+  },
+  "Dodge action": {
+    "zh": "閃避動作",
+    "status": "approved",
+    "is_term": true
+  },
+  "Ready action": {
+    "zh": "預備動作",
+    "status": "approved",
+    "is_term": true
+  },
+  "Utilize action": {
+    "zh": "運用動作",
+    "status": "approved",
+    "is_term": true
+  },
+  "Disengage action": {
+    "zh": "脫離動作",
+    "status": "approved",
+    "is_term": true
+  },
+  "Help action": {
+    "zh": "幫助動作",
+    "status": "approved",
+    "is_term": true
+  },
+  "Influence action": {
+    "zh": "影響動作",
+    "status": "approved",
+    "is_term": true
+  },
+  "Ability Check": {
+    "zh": "屬性檢定",
+    "status": "approved",
+    "is_term": true
+  },
+  "Saving Throw": {
+    "zh": "豁免",
+    "status": "approved",
+    "is_term": true
+  },
+  "Attack Roll": {
+    "zh": "攻擊擲骰",
+    "status": "approved",
+    "is_term": true
+  },
+  "Skill": {
+    "zh": "技能",
+    "status": "approved",
+    "is_term": true
+  },
+  "Round Down": {
+    "zh": "無條件捨去",
+    "status": "approved",
+    "is_term": true
+  },
+  "Grid": {
+    "zh": "方格網",
+    "status": "approved",
+    "is_term": true
+  },
+  "Square": {
+    "zh": "方格",
+    "status": "approved",
+    "is_term": true,
+    "notes": "方格網上的一格。"
+  },
+  "Miniature": {
+    "zh": "模型",
+    "status": "approved",
+    "is_term": true
   }
 }
