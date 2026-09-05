@@ -10820,5 +10820,29 @@
     "status": "approved",
     "is_term": true,
     "notes": "怪物特徵名：飛離時不引發借機攻擊。"
+  },
+  "Fist": {
+    "zh": "拳擊",
+    "status": "approved",
+    "is_term": true,
+    "notes": "怪物動作名。"
+  },
+  "Boulder Toss": {
+    "zh": "投石",
+    "status": "approved",
+    "is_term": true,
+    "notes": "怪物動作名。"
+  },
+  "Leap": {
+    "zh": "跳躍",
+    "status": "approved",
+    "is_term": true,
+    "notes": "怪物附贈動作名。"
+  },
+  "Bloodied Fury": {
+    "zh": "濺血狂怒",
+    "status": "approved",
+    "is_term": true,
+    "notes": "怪物特徵名：濺血（Bloodied）時獲得優勢。"
   }
 }

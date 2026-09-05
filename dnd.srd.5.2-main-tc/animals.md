@@ -1719,3 +1719,429 @@ _微型野獸，無陣營_
 <hr>
 
 **_咬擊。_** _近戰攻擊擲骰：_ +3，觸及 5 呎。_命中：_ 1 點穿刺傷害。
+
+## 巨猿（Giant Ape）
+
+_巨型野獸，無陣營_
+
+**護甲等級** 12 **先攻** +5 (15) <br>
+**生命值** 168 (16d12 + 64) <br>
+**速度** 40 呎，攀爬 40 呎 <br>
+
+<table>
+  <thead>
+    <tr>
+      <th></th>
+      <th></th>
+      <th>調整值</th>
+      <th>豁免</th>
+      <th></th>
+      <th></th>
+      <th>調整值</th>
+      <th>豁免</th>
+      <th></th>
+      <th></th>
+      <th>調整值</th>
+      <th>豁免</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>力量</strong></td>
+      <td>23</td>
+      <td>+6</td>
+      <td>+6</td>
+      <td><strong>敏捷</strong></td>
+      <td>14</td>
+      <td>+2</td>
+      <td>+2</td>
+      <td><strong>體質</strong></td>
+      <td>18</td>
+      <td>+4</td>
+      <td>+4</td>
+    </tr>
+    <tr>
+      <td><strong>智力</strong></td>
+      <td>5</td>
+      <td>−3</td>
+      <td>−3</td>
+      <td><strong>感知</strong></td>
+      <td>12</td>
+      <td>+1</td>
+      <td>+1</td>
+      <td><strong>魅力</strong></td>
+      <td>7</td>
+      <td>−2</td>
+      <td>−2</td>
+    </tr>
+  </tbody>
+</table>
+
+**技能** 運動 +9，察覺 +4，生存 +4<br>
+**感官** 被動察覺 14<br>
+**語言** 無<br>
+**挑戰等級** 7（經驗值 2,900；熟練加值 +3）
+
+### 動作
+
+<hr>
+
+**_多重攻擊。_** 巨猿進行兩次拳擊（Fist）攻擊。
+
+**_拳擊。_** _近戰攻擊擲骰：_ +9，觸及 10 呎。_命中：_ 22 (3d10 + 6) 點鈍擊傷害。
+
+**_投石（Boulder Toss）（再充能 6）。_** 巨猿朝 90 呎內一個牠能看見的點投擲巨石。_敏捷豁免：_ DC 17，對象為以該點為中心、半徑 5 呎球形範圍內的每個生物。_失敗：_ 24 (7d6) 點鈍擊傷害。如果目標是大型或更小型的生物，牠會陷入倒地狀態。_成功：_ 僅受到一半傷害。
+
+### 附贈動作
+
+<hr>
+
+**_跳躍（Leap）。_** 巨猿花費 10 呎移動即可跳躍最多 30 呎。
+
+## 巨獾（Giant Badger）
+
+_中型野獸，無陣營_
+
+**護甲等級** 13 **先攻** +0 (10) <br>
+**生命值** 15 (2d8 + 6) <br>
+**速度** 30 呎，掘地 10 呎 <br>
+
+<table>
+  <thead>
+    <tr>
+      <th></th>
+      <th></th>
+      <th>調整值</th>
+      <th>豁免</th>
+      <th></th>
+      <th></th>
+      <th>調整值</th>
+      <th>豁免</th>
+      <th></th>
+      <th></th>
+      <th>調整值</th>
+      <th>豁免</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>力量</strong></td>
+      <td>13</td>
+      <td>+1</td>
+      <td>+1</td>
+      <td><strong>敏捷</strong></td>
+      <td>10</td>
+      <td>+0</td>
+      <td>+0</td>
+      <td><strong>體質</strong></td>
+      <td>17</td>
+      <td>+3</td>
+      <td>+3</td>
+    </tr>
+    <tr>
+      <td><strong>智力</strong></td>
+      <td>2</td>
+      <td>−4</td>
+      <td>−4</td>
+      <td><strong>感知</strong></td>
+      <td>12</td>
+      <td>+1</td>
+      <td>+1</td>
+      <td><strong>魅力</strong></td>
+      <td>5</td>
+      <td>−3</td>
+      <td>−3</td>
+    </tr>
+  </tbody>
+</table>
+
+**技能** 察覺 +3<br>
+**抗性** 毒素<br>
+**感官** 黑暗視覺 60 呎；被動察覺 13<br>
+**語言** 無<br>
+**挑戰等級** 1/4（經驗值 50；熟練加值 +2）
+
+### 動作
+
+<hr>
+
+**_咬擊。_** _近戰攻擊擲骰：_ +3，觸及 5 呎。_命中：_ 6 (2d4 + 1) 點穿刺傷害。
+
+## 巨蝙蝠（Giant Bat）
+
+_大型野獸，無陣營_
+
+**護甲等級** 13 **先攻** +3 (13) <br>
+**生命值** 22 (4d10) <br>
+**速度** 10 呎，飛行 60 呎 <br>
+
+<table>
+  <thead>
+    <tr>
+      <th></th>
+      <th></th>
+      <th>調整值</th>
+      <th>豁免</th>
+      <th></th>
+      <th></th>
+      <th>調整值</th>
+      <th>豁免</th>
+      <th></th>
+      <th></th>
+      <th>調整值</th>
+      <th>豁免</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>力量</strong></td>
+      <td>15</td>
+      <td>+2</td>
+      <td>+2</td>
+      <td><strong>敏捷</strong></td>
+      <td>16</td>
+      <td>+3</td>
+      <td>+3</td>
+      <td><strong>體質</strong></td>
+      <td>11</td>
+      <td>+0</td>
+      <td>+0</td>
+    </tr>
+    <tr>
+      <td><strong>智力</strong></td>
+      <td>2</td>
+      <td>−4</td>
+      <td>−4</td>
+      <td><strong>感知</strong></td>
+      <td>12</td>
+      <td>+1</td>
+      <td>+1</td>
+      <td><strong>魅力</strong></td>
+      <td>6</td>
+      <td>−2</td>
+      <td>−2</td>
+    </tr>
+  </tbody>
+</table>
+
+**感官** 盲視 120 呎；被動察覺 11<br>
+**語言** 無<br>
+**挑戰等級** 1/4（經驗值 50；熟練加值 +2）
+
+### 動作
+
+<hr>
+
+**_咬擊。_** _近戰攻擊擲骰：_ +5，觸及 5 呎。_命中：_ 6 (1d6 + 3) 點穿刺傷害。
+
+## 巨野豬（Giant Boar）
+
+_大型野獸，無陣營_
+
+**護甲等級** 13 **先攻** +0 (10) <br>
+**生命值** 42 (5d10 + 15) <br>
+**速度** 40 呎 <br>
+
+<table>
+  <thead>
+    <tr>
+      <th></th>
+      <th></th>
+      <th>調整值</th>
+      <th>豁免</th>
+      <th></th>
+      <th></th>
+      <th>調整值</th>
+      <th>豁免</th>
+      <th></th>
+      <th></th>
+      <th>調整值</th>
+      <th>豁免</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>力量</strong></td>
+      <td>17</td>
+      <td>+3</td>
+      <td>+5</td>
+      <td><strong>敏捷</strong></td>
+      <td>10</td>
+      <td>+0</td>
+      <td>+0</td>
+      <td><strong>體質</strong></td>
+      <td>16</td>
+      <td>+3</td>
+      <td>+3</td>
+    </tr>
+    <tr>
+      <td><strong>智力</strong></td>
+      <td>2</td>
+      <td>−4</td>
+      <td>−4</td>
+      <td><strong>感知</strong></td>
+      <td>7</td>
+      <td>−2</td>
+      <td>−2</td>
+      <td><strong>魅力</strong></td>
+      <td>5</td>
+      <td>−3</td>
+      <td>−3</td>
+    </tr>
+  </tbody>
+</table>
+
+**感官** 被動察覺 8<br>
+**語言** 無<br>
+**挑戰等級** 2（經驗值 450；熟練加值 +2）
+
+### 特徵
+
+<hr>
+
+**_濺血狂怒（Bloodied Fury）。_** 野豬處於濺血狀態時，其近戰攻擊擲骰具有優勢。
+
+### 動作
+
+<hr>
+
+**_頂撞。_** _近戰攻擊擲骰：_ +5，觸及 5 呎。_命中：_ 10 (2d6 + 3) 點穿刺傷害。如果目標是大型或更小型的生物，且野豬在命中前緊接著朝其直線移動了 20 呎以上，目標會額外受到 7 (2d6) 點穿刺傷害，並陷入倒地狀態。
+
+## 巨蜈蚣（Giant Centipede）
+
+_小型野獸，無陣營_
+
+**護甲等級** 14 **先攻** +2 (12) <br>
+**生命值** 9 (2d6 + 2) <br>
+**速度** 30 呎，攀爬 30 呎 <br>
+
+<table>
+  <thead>
+    <tr>
+      <th></th>
+      <th></th>
+      <th>調整值</th>
+      <th>豁免</th>
+      <th></th>
+      <th></th>
+      <th>調整值</th>
+      <th>豁免</th>
+      <th></th>
+      <th></th>
+      <th>調整值</th>
+      <th>豁免</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>力量</strong></td>
+      <td>5</td>
+      <td>−3</td>
+      <td>−3</td>
+      <td><strong>敏捷</strong></td>
+      <td>14</td>
+      <td>+2</td>
+      <td>+2</td>
+      <td><strong>體質</strong></td>
+      <td>12</td>
+      <td>+1</td>
+      <td>+1</td>
+    </tr>
+    <tr>
+      <td><strong>智力</strong></td>
+      <td>1</td>
+      <td>−5</td>
+      <td>−5</td>
+      <td><strong>感知</strong></td>
+      <td>7</td>
+      <td>−2</td>
+      <td>−2</td>
+      <td><strong>魅力</strong></td>
+      <td>3</td>
+      <td>−4</td>
+      <td>−4</td>
+    </tr>
+  </tbody>
+</table>
+
+**感官** 盲視 30 呎；被動察覺 8<br>
+**語言** 無<br>
+**挑戰等級** 1/4（經驗值 50；熟練加值 +2）
+
+### 動作
+
+<hr>
+
+**_咬擊。_** _近戰攻擊擲骰：_ +4，觸及 5 呎。_命中：_ 4 (1d4 + 2) 點穿刺傷害，且目標陷入中毒狀態，直到蜈蚣下一回合開始為止。
+
+## 巨蟒蛇（Giant Constrictor Snake）
+
+_巨型野獸，無陣營_
+
+**護甲等級** 12 **先攻** +2 (12) <br>
+**生命值** 60 (8d12 + 8) <br>
+**速度** 30 呎，游泳 30 呎 <br>
+
+<table>
+  <thead>
+    <tr>
+      <th></th>
+      <th></th>
+      <th>調整值</th>
+      <th>豁免</th>
+      <th></th>
+      <th></th>
+      <th>調整值</th>
+      <th>豁免</th>
+      <th></th>
+      <th></th>
+      <th>調整值</th>
+      <th>豁免</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>力量</strong></td>
+      <td>19</td>
+      <td>+4</td>
+      <td>+4</td>
+      <td><strong>敏捷</strong></td>
+      <td>14</td>
+      <td>+2</td>
+      <td>+2</td>
+      <td><strong>體質</strong></td>
+      <td>12</td>
+      <td>+1</td>
+      <td>+1</td>
+    </tr>
+    <tr>
+      <td><strong>智力</strong></td>
+      <td>1</td>
+      <td>−5</td>
+      <td>−5</td>
+      <td><strong>感知</strong></td>
+      <td>10</td>
+      <td>+0</td>
+      <td>+0</td>
+      <td><strong>魅力</strong></td>
+      <td>3</td>
+      <td>−4</td>
+      <td>−4</td>
+    </tr>
+  </tbody>
+</table>
+
+**技能** 察覺 +2<br>
+**感官** 盲視 10 呎；被動察覺 12<br>
+**語言** 無<br>
+**挑戰等級** 2（經驗值 450；熟練加值 +2）
+
+### 動作
+
+<hr>
+
+**_多重攻擊。_** 蛇進行一次咬擊攻擊，並使用纏繞。
+
+**_咬擊。_** _近戰攻擊擲骰：_ +6，觸及 10 呎。_命中：_ 11 (2d6 + 4) 點穿刺傷害。
+
+**_纏繞。_** _力量豁免：_ DC 14，對象為蛇能看見、且在 10 呎範圍內的一個大型或更小型生物。_失敗：_ 13 (2d8 + 4) 點鈍擊傷害，且目標陷入擒抱狀態（脫離 DC 14）。
