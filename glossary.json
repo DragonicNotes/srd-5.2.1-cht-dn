@@ -8435,12 +8435,12 @@
     "notes": "章節標題兼一般術語。"
   },
   "Herbalism Kit": {
-    "zh": "藥草工具",
+    "zh": "草藥工具組",
     "status": "approved",
     "is_term": true
   },
   "Poisoner's Kit": {
-    "zh": "毒藥工具",
+    "zh": "下毒工具組",
     "status": "approved",
     "is_term": true
   },
@@ -9183,10 +9183,9 @@
     "notes": "SRD 5.2 規則詞彙表（Rules Glossary）條目。"
   },
   "Club": {
-    "zh": "棍棒",
+    "zh": "木棍",
     "status": "approved",
-    "is_term": true,
-    "notes": "SRD 5.2 規則詞彙表（Rules Glossary）條目。"
+    "is_term": true
   },
   "Sheath": {
     "zh": "鞘",
@@ -9390,5 +9389,547 @@
     "status": "approved",
     "is_term": true,
     "notes": "契術師（Warlock）特徵。"
+  },
+  "Finesse": {
+    "zh": "巧妙",
+    "status": "approved",
+    "is_term": true,
+    "notes": "武器特性。"
+  },
+  "Heavy": {
+    "zh": "沉重",
+    "status": "approved",
+    "is_term": true,
+    "notes": "武器特性，與 Heavy armor（重甲）分開。"
+  },
+  "Loading": {
+    "zh": "裝填",
+    "status": "approved",
+    "is_term": true,
+    "notes": "武器特性。"
+  },
+  "Cleave": {
+    "zh": "順劈",
+    "status": "approved",
+    "is_term": true,
+    "notes": "武器精通特性。"
+  },
+  "Graze": {
+    "zh": "擦傷",
+    "status": "approved",
+    "is_term": true,
+    "notes": "武器精通特性。"
+  },
+  "Nick": {
+    "zh": "巧取",
+    "status": "approved",
+    "is_term": true,
+    "notes": "武器精通特性。"
+  },
+  "Push": {
+    "zh": "擊退",
+    "status": "approved",
+    "is_term": true,
+    "notes": "武器精通特性。"
+  },
+  "Sap": {
+    "zh": "耗力",
+    "status": "approved",
+    "is_term": true,
+    "notes": "武器精通特性。"
+  },
+  "Topple": {
+    "zh": "掀翻",
+    "status": "approved",
+    "is_term": true,
+    "notes": "武器精通特性。"
+  },
+  "Vex": {
+    "zh": "惱擾",
+    "status": "approved",
+    "is_term": true,
+    "notes": "武器精通特性。"
+  },
+  "Simple": {
+    "zh": "簡易",
+    "status": "approved",
+    "is_term": true,
+    "notes": "武器類別，與 Martial（軍用）相對。"
+  },
+  "Weapon Mastery": {
+    "zh": "武器精通",
+    "status": "approved",
+    "is_term": true
+  },
+  "Category": {
+    "zh": "類別",
+    "status": "approved",
+    "is_term": true
+  },
+  "Weight": {
+    "zh": "重量",
+    "status": "approved",
+    "is_term": true
+  },
+  "Cost": {
+    "zh": "價格",
+    "status": "approved",
+    "is_term": true
+  },
+  "Don": {
+    "zh": "穿戴",
+    "status": "approved",
+    "is_term": true,
+    "notes": "穿上護甲。"
+  },
+  "Doff": {
+    "zh": "卸下",
+    "status": "approved",
+    "is_term": true,
+    "notes": "脫下護甲。"
+  },
+  "Saddle": {
+    "zh": "鞍具",
+    "status": "approved",
+    "is_term": true
+  },
+  "Component": {
+    "zh": "構成要素",
+    "status": "approved",
+    "is_term": true,
+    "notes": "法術構成要素總稱。"
+  },
+  "Hireling": {
+    "zh": "傭工",
+    "status": "approved",
+    "is_term": true
+  },
+  "Lifestyle": {
+    "zh": "生活水準",
+    "status": "approved",
+    "is_term": true
+  },
+  "Gold Piece": {
+    "zh": "金幣",
+    "status": "approved",
+    "is_term": true,
+    "notes": "完整拼寫；縮寫維持 GP。"
+  },
+  "Coin": {
+    "zh": "硬幣",
+    "status": "approved",
+    "is_term": true
+  },
+  "Weapons": {
+    "zh": "武器",
+    "status": "approved",
+    "is_term": true,
+    "notes": "equipment.md 章節標題。"
+  },
+  "Tools": {
+    "zh": "工具",
+    "status": "approved",
+    "is_term": true,
+    "notes": "equipment.md 章節標題。"
+  },
+  "Adventuring Gear": {
+    "zh": "冒險裝備",
+    "status": "approved",
+    "is_term": true
+  },
+  "Mounts and Vehicles": {
+    "zh": "坐騎與載具",
+    "status": "approved",
+    "is_term": true
+  },
+  "Crafting": {
+    "zh": "打造",
+    "status": "approved",
+    "is_term": true
+  },
+  "Calligrapher's Supplies": {
+    "zh": "書法家工具",
+    "status": "approved",
+    "is_term": true
+  },
+  "Holy Symbol": {
+    "zh": "聖徽",
+    "status": "approved",
+    "is_term": true
+  },
+  "Parchment": {
+    "zh": "羊皮紙",
+    "status": "approved",
+    "is_term": true
+  },
+  "Robe": {
+    "zh": "長袍",
+    "status": "approved",
+    "is_term": true
+  },
+  "Crowbar": {
+    "zh": "撬棍",
+    "status": "approved",
+    "is_term": true
+  },
+  "Pouch": {
+    "zh": "小袋",
+    "status": "approved",
+    "is_term": true
+  },
+  "Traveler's Clothes": {
+    "zh": "旅行者服裝",
+    "status": "approved",
+    "is_term": true
+  },
+  "Spear": {
+    "zh": "長矛",
+    "status": "approved",
+    "is_term": true
+  },
+  "Shortbow": {
+    "zh": "短弓",
+    "status": "approved",
+    "is_term": true
+  },
+  "Gaming Set": {
+    "zh": "遊戲用具組",
+    "status": "approved",
+    "is_term": true
+  },
+  "Healer's Kit": {
+    "zh": "醫療包",
+    "status": "approved",
+    "is_term": true
+  },
+  "Quiver": {
+    "zh": "箭袋",
+    "status": "approved",
+    "is_term": true
+  },
+  "Book": {
+    "zh": "書籍",
+    "status": "approved",
+    "is_term": true
+  },
+  "Greatclub": {
+    "zh": "巨棒",
+    "status": "approved",
+    "is_term": true
+  },
+  "Handaxe": {
+    "zh": "手斧",
+    "status": "approved",
+    "is_term": true
+  },
+  "Javelin": {
+    "zh": "標槍",
+    "status": "approved",
+    "is_term": true
+  },
+  "Light Hammer": {
+    "zh": "輕錘",
+    "status": "approved",
+    "is_term": true
+  },
+  "Mace": {
+    "zh": "釘頭錘",
+    "status": "approved",
+    "is_term": true
+  },
+  "Sickle": {
+    "zh": "鐮刀",
+    "status": "approved",
+    "is_term": true
+  },
+  "Dart": {
+    "zh": "飛鏢",
+    "status": "approved",
+    "is_term": true
+  },
+  "Light Crossbow": {
+    "zh": "輕弩",
+    "status": "approved",
+    "is_term": true
+  },
+  "Sling": {
+    "zh": "投石索",
+    "status": "approved",
+    "is_term": true
+  },
+  "Battleaxe": {
+    "zh": "戰斧",
+    "status": "approved",
+    "is_term": true
+  },
+  "Flail": {
+    "zh": "連枷",
+    "status": "approved",
+    "is_term": true
+  },
+  "Glaive": {
+    "zh": "長柄大刀",
+    "status": "approved",
+    "is_term": true
+  },
+  "Greataxe": {
+    "zh": "巨斧",
+    "status": "approved",
+    "is_term": true
+  },
+  "Greatsword": {
+    "zh": "巨劍",
+    "status": "approved",
+    "is_term": true
+  },
+  "Halberd": {
+    "zh": "戟",
+    "status": "approved",
+    "is_term": true
+  },
+  "Lance": {
+    "zh": "騎槍",
+    "status": "approved",
+    "is_term": true
+  },
+  "Longsword": {
+    "zh": "長劍",
+    "status": "approved",
+    "is_term": true
+  },
+  "Maul": {
+    "zh": "大槌",
+    "status": "approved",
+    "is_term": true
+  },
+  "Morningstar": {
+    "zh": "晨星錘",
+    "status": "approved",
+    "is_term": true
+  },
+  "Pike": {
+    "zh": "長槍",
+    "status": "approved",
+    "is_term": true
+  },
+  "Rapier": {
+    "zh": "細劍",
+    "status": "approved",
+    "is_term": true
+  },
+  "Scimitar": {
+    "zh": "彎刀",
+    "status": "approved",
+    "is_term": true
+  },
+  "Shortsword": {
+    "zh": "短劍",
+    "status": "approved",
+    "is_term": true
+  },
+  "Trident": {
+    "zh": "三叉戟",
+    "status": "approved",
+    "is_term": true
+  },
+  "Warhammer": {
+    "zh": "戰錘",
+    "status": "approved",
+    "is_term": true
+  },
+  "War Pick": {
+    "zh": "戰鎬",
+    "status": "approved",
+    "is_term": true
+  },
+  "Whip": {
+    "zh": "鞭",
+    "status": "approved",
+    "is_term": true
+  },
+  "Hand Crossbow": {
+    "zh": "手弩",
+    "status": "approved",
+    "is_term": true
+  },
+  "Heavy Crossbow": {
+    "zh": "重弩",
+    "status": "approved",
+    "is_term": true
+  },
+  "Musket": {
+    "zh": "火槍",
+    "status": "approved",
+    "is_term": true
+  },
+  "Pistol": {
+    "zh": "手槍",
+    "status": "approved",
+    "is_term": true
+  },
+  "Padded Armor": {
+    "zh": "布甲",
+    "status": "approved",
+    "is_term": true
+  },
+  "Leather Armor": {
+    "zh": "皮甲",
+    "status": "approved",
+    "is_term": true
+  },
+  "Studded Leather Armor": {
+    "zh": "鉚釘皮甲",
+    "status": "approved",
+    "is_term": true
+  },
+  "Hide Armor": {
+    "zh": "獸皮甲",
+    "status": "approved",
+    "is_term": true
+  },
+  "Chain Shirt": {
+    "zh": "鎖甲衫",
+    "status": "approved",
+    "is_term": true
+  },
+  "Scale Mail": {
+    "zh": "鱗甲",
+    "status": "approved",
+    "is_term": true
+  },
+  "Breastplate": {
+    "zh": "胸甲",
+    "status": "approved",
+    "is_term": true
+  },
+  "Half Plate Armor": {
+    "zh": "半身板甲",
+    "status": "approved",
+    "is_term": true
+  },
+  "Ring Mail": {
+    "zh": "環甲",
+    "status": "approved",
+    "is_term": true
+  },
+  "Chain Mail": {
+    "zh": "鎖子甲",
+    "status": "approved",
+    "is_term": true
+  },
+  "Splint Armor": {
+    "zh": "條板甲",
+    "status": "approved",
+    "is_term": true
+  },
+  "Plate Armor": {
+    "zh": "板甲",
+    "status": "approved",
+    "is_term": true
+  },
+  "Alchemist's Supplies": {
+    "zh": "煉金術士工具",
+    "status": "approved",
+    "is_term": true
+  },
+  "Brewer's Supplies": {
+    "zh": "釀酒師工具",
+    "status": "approved",
+    "is_term": true
+  },
+  "Carpenter's Tools": {
+    "zh": "木匠工具",
+    "status": "approved",
+    "is_term": true
+  },
+  "Cartographer's Tools": {
+    "zh": "製圖師工具",
+    "status": "approved",
+    "is_term": true
+  },
+  "Cobbler's Tools": {
+    "zh": "鞋匠工具",
+    "status": "approved",
+    "is_term": true
+  },
+  "Cook's Utensils": {
+    "zh": "廚具",
+    "status": "approved",
+    "is_term": true
+  },
+  "Glassblower's Tools": {
+    "zh": "玻璃工匠工具",
+    "status": "approved",
+    "is_term": true
+  },
+  "Jeweler's Tools": {
+    "zh": "珠寶匠工具",
+    "status": "approved",
+    "is_term": true
+  },
+  "Leatherworker's Tools": {
+    "zh": "皮匠工具",
+    "status": "approved",
+    "is_term": true
+  },
+  "Mason's Tools": {
+    "zh": "石匠工具",
+    "status": "approved",
+    "is_term": true
+  },
+  "Painter's Supplies": {
+    "zh": "畫家工具",
+    "status": "approved",
+    "is_term": true
+  },
+  "Potter's Tools": {
+    "zh": "陶匠工具",
+    "status": "approved",
+    "is_term": true
+  },
+  "Smith's Tools": {
+    "zh": "鐵匠工具",
+    "status": "approved",
+    "is_term": true
+  },
+  "Tinker's Tools": {
+    "zh": "修補匠工具",
+    "status": "approved",
+    "is_term": true
+  },
+  "Weaver's Tools": {
+    "zh": "織工工具",
+    "status": "approved",
+    "is_term": true
+  },
+  "Woodcarver's Tools": {
+    "zh": "木雕工具",
+    "status": "approved",
+    "is_term": true
+  },
+  "Disguise Kit": {
+    "zh": "偽裝工具組",
+    "status": "approved",
+    "is_term": true
+  },
+  "Forgery Kit": {
+    "zh": "偽造工具組",
+    "status": "approved",
+    "is_term": true
+  },
+  "Musical Instrument": {
+    "zh": "樂器",
+    "status": "approved",
+    "is_term": true
+  },
+  "Navigator's Tools": {
+    "zh": "領航工具",
+    "status": "approved",
+    "is_term": true
+  },
+  "Fine Clothes": {
+    "zh": "華服",
+    "status": "approved",
+    "is_term": true
   }
 }
