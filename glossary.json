@@ -10236,5 +10236,23 @@
     "status": "approved",
     "is_term": true,
     "notes": "材質名（Adamantine）。"
+  },
+  "Golem": {
+    "zh": "巨像",
+    "status": "approved",
+    "is_term": true,
+    "notes": "構裝生物類別，字尾用法如「鐵巨像」。"
+  },
+  "Mithral": {
+    "zh": "祕銀",
+    "status": "approved",
+    "is_term": true,
+    "notes": "材質名（Mithral）。"
+  },
+  "Avatar of Death": {
+    "zh": "死亡化身",
+    "status": "approved",
+    "is_term": true,
+    "notes": "怪物名（Mysterious Deck 魔法物品內嵌數據欄）。"
   }
 }
