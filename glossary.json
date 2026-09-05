@@ -10516,5 +10516,17 @@
     "status": "approved",
     "is_term": true,
     "notes": "法術名，5.1 未匯入此條。"
+  },
+  "Ghast": {
+    "zh": "尸鬼",
+    "status": "approved",
+    "is_term": true,
+    "notes": "不死生物，比食屍鬼（Ghoul）更強的變種。"
+  },
+  "Using a Higher-Level Spell Slot": {
+    "zh": "使用更高等級法術位",
+    "status": "approved",
+    "is_term": true,
+    "notes": "法術描述中常見的固定小標籤。"
   }
 }
