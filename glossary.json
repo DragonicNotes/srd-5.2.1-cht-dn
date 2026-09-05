@@ -1,7 +1,7 @@
 {
   "_meta": {
     "description": "SRD 5.2（D&D 2024）術語表 - 英文遊戲術語對照繁體中文翻譯。已匯入 5e-srd-v51-md-tc 審過的 1374 筆術語（proper-nouns.json 987 筆 + glossary.json terms 387 筆），翻譯過程中如發現機制敘述隨 5.2 改版而變，逐條更新。",
-    "updated": "2026-09-06"
+    "updated": "2026-09-05"
   },
   "ability score": {
     "zh": "屬性值",
@@ -10766,5 +10766,35 @@
     "zh": "抓擊",
     "status": "approved",
     "is_term": true
+  },
+  "Bite": {
+    "zh": "咬擊",
+    "status": "approved",
+    "is_term": true,
+    "notes": "怪物動作名，已在 animals.md 前段沿用。"
+  },
+  "Claw": {
+    "zh": "爪擊",
+    "status": "approved",
+    "is_term": true,
+    "notes": "怪物動作名，已在 animals.md 前段沿用。"
+  },
+  "Ram": {
+    "zh": "頂撞",
+    "status": "approved",
+    "is_term": true,
+    "notes": "怪物動作名。"
+  },
+  "Constrict": {
+    "zh": "纏繞",
+    "status": "approved",
+    "is_term": true,
+    "notes": "怪物動作名。"
+  },
+  "Agile": {
+    "zh": "靈巧",
+    "status": "approved",
+    "is_term": true,
+    "notes": "怪物特徵名。"
   }
 }

@@ -926,3 +926,369 @@ _微型野獸，無陣營_
 
 **_抓擊。_** _近戰攻擊擲骰：_ +4，觸及 5 呎。_命中：_ 1 點揮砍傷害。
 
+## 蟒蛇（Constrictor Snake）
+
+_大型野獸，無陣營_
+
+**護甲等級** 13　**先攻** +2（12） <br>
+**生命值** 13（2d10 + 2） <br>
+**速度** 30 呎，游泳速度 30 呎 <br>
+
+<table>
+  <thead>
+    <tr>
+      <th></th>
+      <th></th>
+      <th>調整值</th>
+      <th>豁免</th>
+      <th></th>
+      <th></th>
+      <th>調整值</th>
+      <th>豁免</th>
+      <th></th>
+      <th></th>
+      <th>調整值</th>
+      <th>豁免</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>力量</strong></td>
+      <td>15</td>
+      <td>+2</td>
+      <td>+2</td>
+      <td><strong>敏捷</strong></td>
+      <td>14</td>
+      <td>+2</td>
+      <td>+2</td>
+      <td><strong>體質</strong></td>
+      <td>12</td>
+      <td>+1</td>
+      <td>+1</td>
+    </tr>
+    <tr>
+      <td><strong>智力</strong></td>
+      <td>1</td>
+      <td>−5</td>
+      <td>−5</td>
+      <td><strong>感知</strong></td>
+      <td>10</td>
+      <td>+0</td>
+      <td>+0</td>
+      <td><strong>魅力</strong></td>
+      <td>3</td>
+      <td>−4</td>
+      <td>−4</td>
+    </tr>
+  </tbody>
+</table>
+
+**技能** 察覺 +2，隱匿 +4<br>
+**感官** 盲視 10 呎；被動察覺 12<br>
+**語言** 無<br>
+**挑戰等級** 1/4（經驗值 50；熟練加值 +2）
+
+### 動作
+
+<hr>
+
+**_咬擊。_** _近戰攻擊擲骰：_ +4，觸及 5 呎。_命中：_ 6 (1d8 + 2) 點穿刺傷害。
+
+**_纏繞。_** _力量豁免：_ DC 12，對象為蛇能看見、且在 5 呎範圍內的一個中型或更小型生物。_失敗：_ 7 (3d4) 點鈍擊傷害，且目標陷入擒抱狀態（脫離 DC 12）。
+
+## 螃蟹（Crab）
+
+_微型野獸，無陣營_
+
+**護甲等級** 11　**先攻** +0（10） <br>
+**生命值** 3（1d4 + 1） <br>
+**速度** 20 呎，游泳速度 20 呎 <br>
+
+<table>
+  <thead>
+    <tr>
+      <th></th>
+      <th></th>
+      <th>調整值</th>
+      <th>豁免</th>
+      <th></th>
+      <th></th>
+      <th>調整值</th>
+      <th>豁免</th>
+      <th></th>
+      <th></th>
+      <th>調整值</th>
+      <th>豁免</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>力量</strong></td>
+      <td>6</td>
+      <td>−2</td>
+      <td>−2</td>
+      <td><strong>敏捷</strong></td>
+      <td>11</td>
+      <td>+0</td>
+      <td>+0</td>
+      <td><strong>體質</strong></td>
+      <td>12</td>
+      <td>+1</td>
+      <td>+1</td>
+    </tr>
+    <tr>
+      <td><strong>智力</strong></td>
+      <td>1</td>
+      <td>−5</td>
+      <td>−5</td>
+      <td><strong>感知</strong></td>
+      <td>8</td>
+      <td>−1</td>
+      <td>−1</td>
+      <td><strong>魅力</strong></td>
+      <td>2</td>
+      <td>−4</td>
+      <td>−4</td>
+    </tr>
+  </tbody>
+</table>
+
+**技能** 隱匿 +2<br>
+**感官** 盲視 30 呎；被動察覺 9<br>
+**語言** 無<br>
+**挑戰等級** 0（經驗值 10；熟練加值 +2）
+
+### 特徵
+
+<hr>
+
+**_兩棲。_** 螃蟹可以在空氣中和水中呼吸。
+
+### 動作
+
+<hr>
+
+**_爪擊。_** _近戰攻擊擲骰：_ +2，觸及 5 呎。_命中：_ 1 點鈍擊傷害。
+
+## 鱷魚（Crocodile）
+
+_大型野獸，無陣營_
+
+**護甲等級** 12　**先攻** +0（10） <br>
+**生命值** 13（2d10 + 2） <br>
+**速度** 20 呎，游泳速度 30 呎 <br>
+
+<table>
+  <thead>
+    <tr>
+      <th></th>
+      <th></th>
+      <th>調整值</th>
+      <th>豁免</th>
+      <th></th>
+      <th></th>
+      <th>調整值</th>
+      <th>豁免</th>
+      <th></th>
+      <th></th>
+      <th>調整值</th>
+      <th>豁免</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>力量</strong></td>
+      <td>15</td>
+      <td>+2</td>
+      <td>+2</td>
+      <td><strong>敏捷</strong></td>
+      <td>10</td>
+      <td>+0</td>
+      <td>+0</td>
+      <td><strong>體質</strong></td>
+      <td>13</td>
+      <td>+1</td>
+      <td>+3</td>
+    </tr>
+    <tr>
+      <td><strong>智力</strong></td>
+      <td>2</td>
+      <td>−4</td>
+      <td>−4</td>
+      <td><strong>感知</strong></td>
+      <td>10</td>
+      <td>+0</td>
+      <td>+0</td>
+      <td><strong>魅力</strong></td>
+      <td>5</td>
+      <td>−3</td>
+      <td>−3</td>
+    </tr>
+  </tbody>
+</table>
+
+**技能** 隱匿 +2<br>
+**感官** 被動察覺 10<br>
+**語言** 無<br>
+**挑戰等級** 1/2（經驗值 100；熟練加值 +2）
+
+### 特徵
+
+<hr>
+
+**_閉氣。_** 鱷魚可以閉氣 1 小時。
+
+### 動作
+
+<hr>
+
+**_咬擊。_** _近戰攻擊擲骰：_ +4，觸及 5 呎。_命中：_ 6 (1d8 + 2) 點穿刺傷害。如果目標是中型或更小型的生物，牠會陷入擒抱狀態（脫離 DC 12）。處於擒抱狀態期間，目標會陷入束縛狀態。
+
+## 鹿（Deer）
+
+_中型野獸，無陣營_
+
+**護甲等級** 13　**先攻** +3（13） <br>
+**生命值** 4（1d8） <br>
+**速度** 50 呎 <br>
+
+<table>
+  <thead>
+    <tr>
+      <th></th>
+      <th></th>
+      <th>調整值</th>
+      <th>豁免</th>
+      <th></th>
+      <th></th>
+      <th>調整值</th>
+      <th>豁免</th>
+      <th></th>
+      <th></th>
+      <th>調整值</th>
+      <th>豁免</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>力量</strong></td>
+      <td>11</td>
+      <td>+0</td>
+      <td>+0</td>
+      <td><strong>敏捷</strong></td>
+      <td>16</td>
+      <td>+3</td>
+      <td>+3</td>
+      <td><strong>體質</strong></td>
+      <td>11</td>
+      <td>+0</td>
+      <td>+0</td>
+    </tr>
+    <tr>
+      <td><strong>智力</strong></td>
+      <td>2</td>
+      <td>−4</td>
+      <td>−4</td>
+      <td><strong>感知</strong></td>
+      <td>14</td>
+      <td>+2</td>
+      <td>+2</td>
+      <td><strong>魅力</strong></td>
+      <td>5</td>
+      <td>−3</td>
+      <td>−3</td>
+    </tr>
+  </tbody>
+</table>
+
+**技能** 察覺 +4<br>
+**感官** 黑暗視覺 60 呎；被動察覺 14<br>
+**語言** 無<br>
+**挑戰等級** 0（經驗值 10；熟練加值 +2）
+
+### 特徵
+
+<hr>
+
+**_靈巧。_** 鹿在移動離開敵人的觸及範圍時，不會引發借機攻擊（Opportunity Attack）。
+
+### 動作
+
+<hr>
+
+**_頂撞。_** _近戰攻擊擲骰：_ +2，觸及 5 呎。_命中：_ 2 (1d4) 點鈍擊傷害。
+
+## 巨狼（Dire Wolf）
+
+_大型野獸，無陣營_
+
+**護甲等級** 14　**先攻** +2（12） <br>
+**生命值** 22（3d10 + 6） <br>
+**速度** 50 呎 <br>
+
+<table>
+  <thead>
+    <tr>
+      <th></th>
+      <th></th>
+      <th>調整值</th>
+      <th>豁免</th>
+      <th></th>
+      <th></th>
+      <th>調整值</th>
+      <th>豁免</th>
+      <th></th>
+      <th></th>
+      <th>調整值</th>
+      <th>豁免</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>力量</strong></td>
+      <td>17</td>
+      <td>+3</td>
+      <td>+3</td>
+      <td><strong>敏捷</strong></td>
+      <td>15</td>
+      <td>+2</td>
+      <td>+2</td>
+      <td><strong>體質</strong></td>
+      <td>15</td>
+      <td>+2</td>
+      <td>+2</td>
+    </tr>
+    <tr>
+      <td><strong>智力</strong></td>
+      <td>3</td>
+      <td>−4</td>
+      <td>−4</td>
+      <td><strong>感知</strong></td>
+      <td>12</td>
+      <td>+1</td>
+      <td>+1</td>
+      <td><strong>魅力</strong></td>
+      <td>7</td>
+      <td>−2</td>
+      <td>−2</td>
+    </tr>
+  </tbody>
+</table>
+
+**技能** 察覺 +5，隱匿 +4<br>
+**感官** 黑暗視覺 60 呎；被動察覺 15<br>
+**語言** 無<br>
+**挑戰等級** 1（經驗值 200；熟練加值 +2）
+
+### 特徵
+
+<hr>
+
+**_群體戰術（Pack Tactics）。_** 如果狼的至少一個盟友在目標 5 呎範圍內，且該盟友沒有失能狀態，狼對該生物的攻擊擲骰具有優勢。
+
+### 動作
+
+<hr>
+
+**_咬擊。_** _近戰攻擊擲骰：_ +5，觸及 5 呎。_命中：_ 8 (1d10 + 3) 點穿刺傷害。如果目標是大型或更小型的生物，牠會陷入倒地狀態。
+
