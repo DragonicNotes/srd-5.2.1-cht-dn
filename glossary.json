@@ -3069,11 +3069,6 @@
     "status": "approved",
     "notes": "沿用自 5e-srd-v51-md-tc（已審）；匯入時未逐條複核 5.2 機制敘述是否變動，翻譯時如發現與 5.1 不同請更新本條。 分類：spells。"
   },
-  "Fly": {
-    "zh": "飛行術",
-    "status": "approved",
-    "notes": "沿用自 5e-srd-v51-md-tc（已審）；匯入時未逐條複核 5.2 機制敘述是否變動，翻譯時如發現與 5.1 不同請更新本條。 分類：spells。"
-  },
   "Fog Cloud": {
     "zh": "迷霧術",
     "status": "approved",
@@ -8021,5 +8016,302 @@
     "status": "approved",
     "is_term": true,
     "notes": "法術名，5.1 未匯入此條。"
+  },
+  "Fly (spell)": {
+    "zh": "飛行術",
+    "status": "approved",
+    "notes": "沿用自 5e-srd-v51-md-tc（已審）；匯入時未逐條複核 5.2 機制敘述是否變動，翻譯時如發現與 5.1 不同請更新本條。 分類：spells。"
+  },
+  "Fly": {
+    "zh": "飛行",
+    "status": "approved",
+    "is_term": true,
+    "notes": "SRD 5.2 核心規則術語：速度類型（Fly Speed）。與同名法術「飛行術」（Fly (spell)）分開。"
+  },
+  "Stat Block": {
+    "zh": "數據欄",
+    "status": "approved",
+    "is_term": true,
+    "notes": "SRD 5.2 核心規則術語，monsters.md 翻譯時新增。"
+  },
+  "Aberration": {
+    "zh": "異怪",
+    "status": "approved",
+    "is_term": true,
+    "notes": "SRD 5.2 核心規則術語，monsters.md 翻譯時新增。"
+  },
+  "Celestial": {
+    "zh": "天界生物",
+    "status": "approved",
+    "is_term": true,
+    "notes": "SRD 5.2 核心規則術語，monsters.md 翻譯時新增。"
+  },
+  "Construct": {
+    "zh": "構裝生物",
+    "status": "approved",
+    "is_term": true,
+    "notes": "SRD 5.2 核心規則術語，monsters.md 翻譯時新增。"
+  },
+  "Dragon": {
+    "zh": "龍類",
+    "status": "approved",
+    "is_term": true,
+    "notes": "SRD 5.2 核心規則術語，monsters.md 翻譯時新增。"
+  },
+  "Fey": {
+    "zh": "精類",
+    "status": "approved",
+    "is_term": true,
+    "notes": "SRD 5.2 核心規則術語，monsters.md 翻譯時新增。"
+  },
+  "Monstrosity": {
+    "zh": "異獸",
+    "status": "approved",
+    "is_term": true,
+    "notes": "SRD 5.2 核心規則術語，monsters.md 翻譯時新增。"
+  },
+  "Ooze": {
+    "zh": "泥怪",
+    "status": "approved",
+    "is_term": true,
+    "notes": "SRD 5.2 核心規則術語，monsters.md 翻譯時新增。"
+  },
+  "Plant": {
+    "zh": "植物生物",
+    "status": "approved",
+    "is_term": true,
+    "notes": "SRD 5.2 核心規則術語，monsters.md 翻譯時新增。"
+  },
+  "Burrow": {
+    "zh": "掘地",
+    "status": "approved",
+    "is_term": true,
+    "notes": "SRD 5.2 核心規則術語，monsters.md 翻譯時新增。"
+  },
+  "Ability Scores": {
+    "zh": "屬性值",
+    "status": "approved",
+    "is_term": true,
+    "notes": "SRD 5.2 核心規則術語，monsters.md 翻譯時新增。"
+  },
+  "Skills": {
+    "zh": "技能",
+    "status": "approved",
+    "is_term": true,
+    "notes": "SRD 5.2 核心規則術語，monsters.md 翻譯時新增。"
+  },
+  "Resistances": {
+    "zh": "抗性",
+    "status": "approved",
+    "is_term": true,
+    "notes": "SRD 5.2 核心規則術語，monsters.md 翻譯時新增。"
+  },
+  "Vulnerabilities": {
+    "zh": "易傷",
+    "status": "approved",
+    "is_term": true,
+    "notes": "SRD 5.2 核心規則術語，monsters.md 翻譯時新增。"
+  },
+  "Vulnerable": {
+    "zh": "易傷",
+    "status": "approved",
+    "is_term": true,
+    "notes": "SRD 5.2 核心規則術語，monsters.md 翻譯時新增。"
+  },
+  "Vulnerability": {
+    "zh": "易傷",
+    "status": "approved",
+    "is_term": true,
+    "notes": "SRD 5.2 核心規則術語，monsters.md 翻譯時新增。"
+  },
+  "Ammunition": {
+    "zh": "彈藥",
+    "status": "approved",
+    "is_term": true,
+    "notes": "SRD 5.2 核心規則術語，monsters.md 翻譯時新增。"
+  },
+  "Attunement": {
+    "zh": "調諧",
+    "status": "approved",
+    "is_term": true,
+    "notes": "SRD 5.2 核心規則術語，monsters.md 翻譯時新增。"
+  },
+  "Telepathy": {
+    "zh": "心電感應",
+    "status": "approved",
+    "is_term": true,
+    "notes": "SRD 5.2 核心規則術語，monsters.md 翻譯時新增。"
+  },
+  "Challenge Rating": {
+    "zh": "挑戰等級",
+    "status": "approved",
+    "is_term": true,
+    "notes": "SRD 5.2 核心規則術語，monsters.md 翻譯時新增。"
+  },
+  "Experience Points": {
+    "zh": "經驗值",
+    "status": "approved",
+    "is_term": true,
+    "notes": "SRD 5.2 核心規則術語，monsters.md 翻譯時新增。"
+  },
+  "Actions": {
+    "zh": "動作",
+    "status": "approved",
+    "is_term": true,
+    "notes": "SRD 5.2 核心規則術語，monsters.md 翻譯時新增。"
+  },
+  "Verbal": {
+    "zh": "言語",
+    "status": "approved",
+    "is_term": true,
+    "notes": "SRD 5.2 核心規則術語，monsters.md 翻譯時新增。"
+  },
+  "Somatic": {
+    "zh": "姿勢",
+    "status": "approved",
+    "is_term": true,
+    "notes": "SRD 5.2 核心規則術語，monsters.md 翻譯時新增。"
+  },
+  "Reactions": {
+    "zh": "反應",
+    "status": "approved",
+    "is_term": true,
+    "notes": "SRD 5.2 核心規則術語，monsters.md 翻譯時新增。"
+  },
+  "Rules Glossary": {
+    "zh": "規則詞彙表",
+    "status": "approved",
+    "is_term": true,
+    "notes": "SRD 5.2 核心規則術語，monsters.md 翻譯時新增。"
+  },
+  "Playing the Game": {
+    "zh": "遊戲進行",
+    "status": "approved",
+    "is_term": true,
+    "notes": "SRD 5.2 核心規則術語，monsters.md 翻譯時新增。"
+  },
+  "Character Creation": {
+    "zh": "角色創建",
+    "status": "approved",
+    "is_term": true,
+    "notes": "SRD 5.2 核心規則術語，monsters.md 翻譯時新增。"
+  },
+  "Spells": {
+    "zh": "法術",
+    "status": "approved",
+    "is_term": true,
+    "notes": "SRD 5.2 核心規則術語，monsters.md 翻譯時新增。"
+  },
+  "Gameplay Toolbox": {
+    "zh": "遊戲工具箱",
+    "status": "approved",
+    "is_term": true,
+    "notes": "SRD 5.2 核心規則術語，monsters.md 翻譯時新增。"
+  },
+  "Unaligned": {
+    "zh": "無陣營",
+    "status": "approved",
+    "is_term": true,
+    "notes": "SRD 5.2 核心規則術語，monsters.md 翻譯時新增。"
+  },
+  "CR": {
+    "zh": "CR",
+    "status": "approved",
+    "is_term": true,
+    "keep_english": true,
+    "notes": "縮寫維持原文不譯（Challenge Rating／Experience Points／Proficiency Bonus）。"
+  },
+  "XP": {
+    "zh": "XP",
+    "status": "approved",
+    "is_term": true,
+    "keep_english": true,
+    "notes": "縮寫維持原文不譯（Challenge Rating／Experience Points／Proficiency Bonus）。"
+  },
+  "PB": {
+    "zh": "PB",
+    "status": "approved",
+    "is_term": true,
+    "keep_english": true,
+    "notes": "縮寫維持原文不譯（Challenge Rating／Experience Points／Proficiency Bonus）。"
+  },
+  "Horse": {
+    "zh": "馬",
+    "status": "approved",
+    "is_term": true,
+    "notes": "monsters.md 翻譯時新增。5.1 未匯入此條。"
+  },
+  "Angel": {
+    "zh": "天使",
+    "status": "approved",
+    "is_term": true,
+    "notes": "monsters.md 翻譯時新增。5.1 未匯入此條。"
+  },
+  "Red Dragon": {
+    "zh": "紅龍",
+    "status": "approved",
+    "is_term": true,
+    "notes": "monsters.md 翻譯時新增。5.1 未匯入此條。"
+  },
+  "Efreet": {
+    "zh": "炎精靈",
+    "status": "approved",
+    "is_term": true,
+    "notes": "monsters.md 翻譯時新增。5.1 未匯入此條。"
+  },
+  "Balor": {
+    "zh": "巴羅",
+    "status": "approved",
+    "is_term": true,
+    "notes": "monsters.md 翻譯時新增。5.1 未匯入此條。"
+  },
+  "Pirate": {
+    "zh": "海盜",
+    "status": "approved",
+    "is_term": true,
+    "notes": "monsters.md 翻譯時新增。5.1 未匯入此條。"
+  },
+  "Warrior": {
+    "zh": "戰士",
+    "status": "approved",
+    "is_term": true,
+    "notes": "monsters.md 翻譯時新增。5.1 未匯入此條。"
+  },
+  "Black Pudding": {
+    "zh": "黑布丁",
+    "status": "approved",
+    "is_term": true,
+    "notes": "monsters.md 翻譯時新增。5.1 未匯入此條。"
+  },
+  "Gelatinous Cube": {
+    "zh": "膠質立方怪",
+    "status": "approved",
+    "is_term": true,
+    "notes": "monsters.md 翻譯時新增。5.1 未匯入此條。"
+  },
+  "Huge": {
+    "zh": "巨型",
+    "status": "approved",
+    "is_term": true,
+    "notes": "monsters.md 翻譯時新增。5.1 未匯入此條。"
+  },
+  "Gargantuan": {
+    "zh": "超巨型",
+    "status": "approved",
+    "is_term": true,
+    "notes": "monsters.md 翻譯時新增。5.1 未匯入此條。"
+  },
+  "Feywild": {
+    "zh": "費伊野地",
+    "status": "approved",
+    "is_term": true,
+    "notes": "monsters.md 翻譯時新增。5.1 未匯入此條。"
+  },
+  "AC": {
+    "zh": "AC",
+    "status": "approved",
+    "is_term": true,
+    "keep_english": true,
+    "notes": "縮寫維持原文不譯（Armor Class）。"
   }
 }
