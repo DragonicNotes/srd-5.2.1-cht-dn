@@ -10457,5 +10457,10 @@
     "zh": "窗戶",
     "status": "approved",
     "is_term": true
+  },
+  "Spellbook": {
+    "zh": "法術書",
+    "status": "approved",
+    "is_term": true
   }
 }
