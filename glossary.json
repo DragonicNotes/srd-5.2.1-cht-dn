@@ -1,7 +1,7 @@
 {
   "_meta": {
     "description": "SRD 5.2（D&D 2024）術語表 - 英文遊戲術語對照繁體中文翻譯。已匯入 5e-srd-v51-md-tc 審過的 1374 筆術語（proper-nouns.json 987 筆 + glossary.json terms 387 筆），翻譯過程中如發現機制敘述隨 5.2 改版而變，逐條更新。",
-    "updated": "2026-09-05T21:05:00Z"
+    "updated": "2026-09-05T21:21:00Z"
   },
   "ability score": {
     "zh": "屬性值",
@@ -9967,5 +9967,119 @@
     "status": "approved",
     "is_term": true,
     "notes": "生物種類，蛇形類人生物。"
+  },
+  "Ammunition of Slaying": {
+    "zh": "殺戮彈藥",
+    "status": "approved",
+    "is_term": true,
+    "notes": "魔法物品名。"
+  },
+  "Amulet of Proof against Detection and Location": {
+    "zh": "防偵測定位護符",
+    "status": "approved",
+    "is_term": true,
+    "notes": "魔法物品名。"
+  },
+  "Arborea": {
+    "zh": "阿伯利亞",
+    "status": "approved",
+    "is_term": true,
+    "notes": "外層位面名。"
+  },
+  "Arcadia": {
+    "zh": "阿卡迪亞",
+    "status": "approved",
+    "is_term": true,
+    "notes": "外層位面名。"
+  },
+  "Beastlands": {
+    "zh": "獸域",
+    "status": "approved",
+    "is_term": true,
+    "notes": "外層位面名。"
+  },
+  "Bytopia": {
+    "zh": "拜托匹亞",
+    "status": "approved",
+    "is_term": true,
+    "notes": "外層位面名。"
+  },
+  "Mechanus": {
+    "zh": "機械界",
+    "status": "approved",
+    "is_term": true,
+    "notes": "外層位面名。"
+  },
+  "Mount Celestia": {
+    "zh": "天界聖山",
+    "status": "approved",
+    "is_term": true,
+    "notes": "外層位面名。"
+  },
+  "Ysgard": {
+    "zh": "伊斯迦德",
+    "status": "approved",
+    "is_term": true,
+    "notes": "外層位面名。"
+  },
+  "Acheron": {
+    "zh": "阿刻戎",
+    "status": "approved",
+    "is_term": true,
+    "notes": "外層位面名。"
+  },
+  "Carceri": {
+    "zh": "卡爾克里",
+    "status": "approved",
+    "is_term": true,
+    "notes": "外層位面名。"
+  },
+  "Gehenna": {
+    "zh": "欣嫩谷",
+    "status": "approved",
+    "is_term": true,
+    "notes": "外層位面名。"
+  },
+  "Limbo": {
+    "zh": "混沌域",
+    "status": "approved",
+    "is_term": true,
+    "notes": "外層位面名，避免與 Abyss「深淵」用字重複。"
+  },
+  "Pandemonium": {
+    "zh": "萬魔殿",
+    "status": "approved",
+    "is_term": true,
+    "notes": "外層位面名。"
+  },
+  "Plane of Air": {
+    "zh": "風之位面",
+    "status": "approved",
+    "is_term": true,
+    "notes": "內層位面名。"
+  },
+  "Plane of Earth": {
+    "zh": "土之位面",
+    "status": "approved",
+    "is_term": true,
+    "notes": "內層位面名。"
+  },
+  "Plane of Fire": {
+    "zh": "火之位面",
+    "status": "approved",
+    "is_term": true,
+    "notes": "內層位面名。"
+  },
+  "Plane of Water": {
+    "zh": "水之位面",
+    "status": "approved",
+    "is_term": true,
+    "notes": "內層位面名。"
+  },
+  "Shrieker": {
+    "zh": "尖叫菇",
+    "status": "approved",
+    "is_term": true,
+    "notes": "生物名（真菌）。"
   }
 }
