@@ -1,7 +1,7 @@
 {
   "_meta": {
     "description": "SRD 5.2（D&D 2024）術語表 - 英文遊戲術語對照繁體中文翻譯。已匯入 5e-srd-v51-md-tc 審過的 1374 筆術語（proper-nouns.json 987 筆 + glossary.json terms 387 筆），翻譯過程中如發現機制敘述隨 5.2 改版而變，逐條更新。",
-    "updated": "2026-09-05T21:50:00Z"
+    "updated": "2026-09-05T22:10:00Z"
   },
   "ability score": {
     "zh": "屬性值",
@@ -10141,5 +10141,70 @@
     "status": "approved",
     "is_term": true,
     "notes": "邪惡龍神。"
+  },
+  "Efreeti": {
+    "zh": "炎魔精",
+    "status": "approved",
+    "is_term": true,
+    "notes": "元素生物（Genie 精類）。"
+  },
+  "Elixir of Health": {
+    "zh": "健康仙丹",
+    "status": "approved",
+    "is_term": true,
+    "notes": "魔法物品名。"
+  },
+  "Energy Bow": {
+    "zh": "能量弓",
+    "status": "approved",
+    "is_term": true,
+    "notes": "魔法物品名。"
+  },
+  "Giant Fly": {
+    "zh": "巨蠅",
+    "status": "approved",
+    "is_term": true,
+    "notes": "生物名。"
+  },
+  "Ivory Goats": {
+    "zh": "象牙山羊",
+    "status": "approved",
+    "is_term": true,
+    "notes": "奇物雕像名。"
+  },
+  "Marble Elephant": {
+    "zh": "大理石象",
+    "status": "approved",
+    "is_term": true,
+    "notes": "奇物雕像名。"
+  },
+  "Obsidian Steed": {
+    "zh": "黑曜岩駿馬",
+    "status": "approved",
+    "is_term": true,
+    "notes": "奇物雕像名。"
+  },
+  "Onyx Dog": {
+    "zh": "縞瑪瑙犬",
+    "status": "approved",
+    "is_term": true,
+    "notes": "奇物雕像名。"
+  },
+  "Serpentine Owl": {
+    "zh": "蛇紋石貓頭鷹",
+    "status": "approved",
+    "is_term": true,
+    "notes": "奇物雕像名。"
+  },
+  "Silver Raven": {
+    "zh": "銀渡鴉",
+    "status": "approved",
+    "is_term": true,
+    "notes": "奇物雕像名。"
+  },
+  "Rowboat": {
+    "zh": "划艇",
+    "status": "approved",
+    "is_term": true
   }
 }
