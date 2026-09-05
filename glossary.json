@@ -10600,5 +10600,17 @@
     "status": "approved",
     "is_term": true,
     "notes": "法術名，5.1 未匯入；比照聖騎士 Smite 系列法術命名模式（如 Divine Smite 神聖斬）。"
+  },
+  "Sorcerous Burst": {
+    "zh": "術能爆發",
+    "status": "approved",
+    "is_term": true,
+    "notes": "2024 規則新增的術士戲法，5.1 未匯入。"
+  },
+  "Starry Wisp": {
+    "zh": "星芒微光",
+    "status": "approved",
+    "is_term": true,
+    "notes": "2024 規則新增的戲法，5.1 未匯入。"
   }
 }
