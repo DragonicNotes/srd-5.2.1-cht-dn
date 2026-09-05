@@ -1,0 +1,14 @@
+{
+  "_meta": {
+    "description": "風格決定記錄 - 翻譯用語選擇與原因",
+    "updated": ""
+  },
+  "translation_mode": {
+    "mode": "full",
+    "reason": "來源是第三方已整理好的 markdown（非 PDF），採逐檔案 1 比 1 完整翻譯，不做摘要、不做雙語對照。"
+  },
+  "proper_nouns": {
+    "mode": "chinese_with_english_gloss",
+    "reason": "沿用 5e-srd-v51-md-tc 專案慣例：法術名、怪物名、魔法物品名、種族名、職業名一律翻譯成中文，首次出現時以「中文（英文原文）」呈現，第二次以後只用中文。"
+  }
+}
