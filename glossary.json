@@ -10612,5 +10612,29 @@
     "status": "approved",
     "is_term": true,
     "notes": "2024 規則新增的戲法，5.1 未匯入。"
+  },
+  "Summon Dragon": {
+    "zh": "召喚龍靈",
+    "status": "approved",
+    "is_term": true,
+    "notes": "2024 規則新增法術，5.1 未匯入。"
+  },
+  "Draconic Spirit": {
+    "zh": "龍之靈體",
+    "status": "approved",
+    "is_term": true,
+    "notes": "Summon Dragon 法術召喚出的生物數據欄名稱。"
+  },
+  "Rend": {
+    "zh": "撕裂",
+    "status": "approved",
+    "is_term": true,
+    "notes": "怪物/召喚物常見攻擊動作名。"
+  },
+  "Discord": {
+    "zh": "不和",
+    "status": "approved",
+    "is_term": true,
+    "notes": "Symbol 法術的效果選項之一。"
   }
 }
