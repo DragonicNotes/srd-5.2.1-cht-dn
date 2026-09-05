@@ -10636,5 +10636,18 @@
     "status": "approved",
     "is_term": true,
     "notes": "Symbol 法術的效果選項之一。"
+  },
+  "Vitriolic Sphere": {
+    "zh": "蝕酸球",
+    "status": "approved",
+    "is_term": true,
+    "notes": "法術名，5.1 未匯入。"
+  },
+  "CP": {
+    "zh": "CP",
+    "status": "approved",
+    "is_term": true,
+    "keep_english": true,
+    "notes": "銅幣（Copper Piece）縮寫，比照 GP 維持原文縮寫不譯。"
   }
 }
