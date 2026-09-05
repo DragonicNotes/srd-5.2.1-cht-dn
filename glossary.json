@@ -10499,5 +10499,10 @@
     "status": "approved",
     "is_term": true,
     "notes": "構裝生物等常見攻擊動作名稱。"
+  },
+  "Deity": {
+    "zh": "神祇",
+    "status": "approved",
+    "is_term": true
   }
 }
