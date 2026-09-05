@@ -10462,5 +10462,21 @@
     "zh": "法術書",
     "status": "approved",
     "is_term": true
+  },
+  "ethereal": {
+    "zh": "以太",
+    "status": "approved",
+    "is_term": true,
+    "notes": "與 Ethereal Plane（以太位面）用字一致。"
+  },
+  "Legendary Resistance": {
+    "zh": "傳奇抗性",
+    "status": "approved",
+    "is_term": true
+  },
+  "Spellcaster": {
+    "zh": "施法者",
+    "status": "approved",
+    "is_term": true
   }
 }
