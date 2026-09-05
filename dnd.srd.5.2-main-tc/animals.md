@@ -1292,3 +1292,430 @@ _大型野獸，無陣營_
 
 **_咬擊。_** _近戰攻擊擲骰：_ +5，觸及 5 呎。_命中：_ 8 (1d10 + 3) 點穿刺傷害。如果目標是大型或更小型的生物，牠會陷入倒地狀態。
 
+
+## 挽馬（Draft Horse）
+
+_大型野獸，無陣營_
+
+**護甲等級** 10 **先攻** +0 (10) <br>
+**生命值** 15 (2d10 + 4) <br>
+**速度** 40 呎 <br>
+
+<table>
+  <thead>
+    <tr>
+      <th></th>
+      <th></th>
+      <th>調整值</th>
+      <th>豁免</th>
+      <th></th>
+      <th></th>
+      <th>調整值</th>
+      <th>豁免</th>
+      <th></th>
+      <th></th>
+      <th>調整值</th>
+      <th>豁免</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>力量</strong></td>
+      <td>18</td>
+      <td>+4</td>
+      <td>+4</td>
+      <td><strong>敏捷</strong></td>
+      <td>10</td>
+      <td>+0</td>
+      <td>+0</td>
+      <td><strong>體質</strong></td>
+      <td>15</td>
+      <td>+2</td>
+      <td>+2</td>
+    </tr>
+    <tr>
+      <td><strong>智力</strong></td>
+      <td>2</td>
+      <td>−4</td>
+      <td>−4</td>
+      <td><strong>感知</strong></td>
+      <td>11</td>
+      <td>+0</td>
+      <td>+0</td>
+      <td><strong>魅力</strong></td>
+      <td>7</td>
+      <td>−2</td>
+      <td>−2</td>
+    </tr>
+  </tbody>
+</table>
+
+**感官** 被動察覺 10<br>
+**語言** 無<br>
+**挑戰等級** 1/4（經驗值 50；熟練加值 +2）
+
+### 動作
+
+<hr>
+
+**_蹄擊。_** _近戰攻擊擲骰：_ +6，觸及 5 呎。_命中：_ 6 (1d4 + 4) 點鈍擊傷害。
+
+## 鷹（Eagle）
+
+_小型野獸，無陣營_
+
+**護甲等級** 12 **先攻** +2 (12) <br>
+**生命值** 4 (1d6 + 1) <br>
+**速度** 10 呎，飛行 60 呎 <br>
+
+<table>
+  <thead>
+    <tr>
+      <th></th>
+      <th></th>
+      <th>調整值</th>
+      <th>豁免</th>
+      <th></th>
+      <th></th>
+      <th>調整值</th>
+      <th>豁免</th>
+      <th></th>
+      <th></th>
+      <th>調整值</th>
+      <th>豁免</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>力量</strong></td>
+      <td>6</td>
+      <td>−2</td>
+      <td>−2</td>
+      <td><strong>敏捷</strong></td>
+      <td>15</td>
+      <td>+2</td>
+      <td>+2</td>
+      <td><strong>體質</strong></td>
+      <td>12</td>
+      <td>+1</td>
+      <td>+1</td>
+    </tr>
+    <tr>
+      <td><strong>智力</strong></td>
+      <td>2</td>
+      <td>−4</td>
+      <td>−4</td>
+      <td><strong>感知</strong></td>
+      <td>14</td>
+      <td>+2</td>
+      <td>+2</td>
+      <td><strong>魅力</strong></td>
+      <td>7</td>
+      <td>−2</td>
+      <td>−2</td>
+    </tr>
+  </tbody>
+</table>
+
+**技能** 察覺 +6<br>
+**感官** 被動察覺 16<br>
+**語言** 無<br>
+**挑戰等級** 0（經驗值 10；熟練加值 +2）
+
+### 動作
+
+<hr>
+
+**_爪擊（Talons）。_** _近戰攻擊擲骰：_ +4，觸及 5 呎。_命中：_ 4 (1d4 + 2) 點揮砍傷害。
+
+## 大象（Elephant）
+
+_巨型野獸，無陣營_
+
+**護甲等級** 12 **先攻** −1 (9) <br>
+**生命值** 76 (8d12 + 24) <br>
+**速度** 40 呎 <br>
+
+<table>
+  <thead>
+    <tr>
+      <th></th>
+      <th></th>
+      <th>調整值</th>
+      <th>豁免</th>
+      <th></th>
+      <th></th>
+      <th>調整值</th>
+      <th>豁免</th>
+      <th></th>
+      <th></th>
+      <th>調整值</th>
+      <th>豁免</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>力量</strong></td>
+      <td>22</td>
+      <td>+6</td>
+      <td>+6</td>
+      <td><strong>敏捷</strong></td>
+      <td>9</td>
+      <td>−1</td>
+      <td>−1</td>
+      <td><strong>體質</strong></td>
+      <td>17</td>
+      <td>+3</td>
+      <td>+3</td>
+    </tr>
+    <tr>
+      <td><strong>智力</strong></td>
+      <td>3</td>
+      <td>−4</td>
+      <td>−4</td>
+      <td><strong>感知</strong></td>
+      <td>11</td>
+      <td>+0</td>
+      <td>+0</td>
+      <td><strong>魅力</strong></td>
+      <td>6</td>
+      <td>−2</td>
+      <td>−2</td>
+    </tr>
+  </tbody>
+</table>
+
+**感官** 被動察覺 10<br>
+**語言** 無<br>
+**挑戰等級** 4（經驗值 1,100；熟練加值 +2）
+
+### 動作
+
+<hr>
+
+**_多重攻擊。_** 大象進行兩次頂撞（Gore）攻擊。
+
+**_頂撞。_** _近戰攻擊擲骰：_ +8，觸及 5 呎。_命中：_ 15 (2d8 + 6) 點穿刺傷害。如果目標是巨型或更小型的生物，且大象在命中前緊接著朝其直線移動了 20 呎以上，目標會陷入倒地狀態。
+
+### 附贈動作
+
+<hr>
+
+**_踐踏（Trample）。_** _敏捷豁免：_ DC 16，對象為 5 呎範圍內一個具有倒地狀態的生物。_失敗：_ 17 (2d10 + 6) 點鈍擊傷害。_成功：_ 傷害減半。
+
+## 麋鹿（Elk）
+
+_大型野獸，無陣營_
+
+**護甲等級** 10 **先攻** +0 (10) <br>
+**生命值** 11 (2d10) <br>
+**速度** 50 呎 <br>
+
+<table>
+  <thead>
+    <tr>
+      <th></th>
+      <th></th>
+      <th>調整值</th>
+      <th>豁免</th>
+      <th></th>
+      <th></th>
+      <th>調整值</th>
+      <th>豁免</th>
+      <th></th>
+      <th></th>
+      <th>調整值</th>
+      <th>豁免</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>力量</strong></td>
+      <td>16</td>
+      <td>+3</td>
+      <td>+3</td>
+      <td><strong>敏捷</strong></td>
+      <td>10</td>
+      <td>+0</td>
+      <td>+0</td>
+      <td><strong>體質</strong></td>
+      <td>11</td>
+      <td>+0</td>
+      <td>+0</td>
+    </tr>
+    <tr>
+      <td><strong>智力</strong></td>
+      <td>2</td>
+      <td>−4</td>
+      <td>−4</td>
+      <td><strong>感知</strong></td>
+      <td>10</td>
+      <td>+0</td>
+      <td>+0</td>
+      <td><strong>魅力</strong></td>
+      <td>6</td>
+      <td>−2</td>
+      <td>−2</td>
+    </tr>
+  </tbody>
+</table>
+
+**技能** 察覺 +2<br>
+**感官** 黑暗視覺 60 呎；被動察覺 12<br>
+**語言** 無<br>
+**挑戰等級** 1/4（經驗值 50；熟練加值 +2）
+
+### 動作
+
+<hr>
+
+**_頂撞（Ram）。_** _近戰攻擊擲骰：_ +5，觸及 5 呎。_命中：_ 6 (1d6 + 3) 點鈍擊傷害。如果目標是大型或更小型的生物，且麋鹿在命中前緊接著朝其直線移動了 20 呎以上，目標會額外受到 3 (1d6) 點鈍擊傷害，並陷入倒地狀態。
+
+## 飛蛇（Flying Snake）
+
+_微型異獸，無陣營_
+
+**護甲等級** 14 **先攻** +2 (12) <br>
+**生命值** 5 (2d4) <br>
+**速度** 30 呎，飛行 60 呎，游泳 30 呎 <br>
+
+<table>
+  <thead>
+    <tr>
+      <th></th>
+      <th></th>
+      <th>調整值</th>
+      <th>豁免</th>
+      <th></th>
+      <th></th>
+      <th>調整值</th>
+      <th>豁免</th>
+      <th></th>
+      <th></th>
+      <th>調整值</th>
+      <th>豁免</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>力量</strong></td>
+      <td>4</td>
+      <td>−3</td>
+      <td>−3</td>
+      <td><strong>敏捷</strong></td>
+      <td>15</td>
+      <td>+2</td>
+      <td>+2</td>
+      <td><strong>體質</strong></td>
+      <td>11</td>
+      <td>+0</td>
+      <td>+0</td>
+    </tr>
+    <tr>
+      <td><strong>智力</strong></td>
+      <td>2</td>
+      <td>−4</td>
+      <td>−4</td>
+      <td><strong>感知</strong></td>
+      <td>12</td>
+      <td>+1</td>
+      <td>+1</td>
+      <td><strong>魅力</strong></td>
+      <td>5</td>
+      <td>−3</td>
+      <td>−3</td>
+    </tr>
+  </tbody>
+</table>
+
+**感官** 盲視 10 呎；被動察覺 11<br>
+**語言** 無<br>
+**挑戰等級** 1/8（經驗值 25；熟練加值 +2）
+
+### 特徵
+
+<hr>
+
+**_掠飛（Flyby）。_** 飛蛇飛離敵人觸及範圍時，不會引發借機攻擊（Opportunity Attack）。
+
+### 動作
+
+<hr>
+
+**_咬擊。_** _近戰攻擊擲骰：_ +4，觸及 5 呎。_命中：_ 1 點穿刺傷害，另加 5 (2d4) 點毒素傷害。
+
+## 青蛙（Frog）
+
+_微型野獸，無陣營_
+
+**護甲等級** 11 **先攻** +1 (11) <br>
+**生命值** 1 (1d4 − 1) <br>
+**速度** 20 呎，游泳 20 呎 <br>
+
+<table>
+  <thead>
+    <tr>
+      <th></th>
+      <th></th>
+      <th>調整值</th>
+      <th>豁免</th>
+      <th></th>
+      <th></th>
+      <th>調整值</th>
+      <th>豁免</th>
+      <th></th>
+      <th></th>
+      <th>調整值</th>
+      <th>豁免</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>力量</strong></td>
+      <td>1</td>
+      <td>−5</td>
+      <td>−5</td>
+      <td><strong>敏捷</strong></td>
+      <td>13</td>
+      <td>+1</td>
+      <td>+1</td>
+      <td><strong>體質</strong></td>
+      <td>8</td>
+      <td>−1</td>
+      <td>−1</td>
+    </tr>
+    <tr>
+      <td><strong>智力</strong></td>
+      <td>1</td>
+      <td>−5</td>
+      <td>−5</td>
+      <td><strong>感知</strong></td>
+      <td>8</td>
+      <td>−1</td>
+      <td>−1</td>
+      <td><strong>魅力</strong></td>
+      <td>3</td>
+      <td>−4</td>
+      <td>−4</td>
+    </tr>
+  </tbody>
+</table>
+
+**技能** 察覺 +1，隱匿 +3<br>
+**感官** 黑暗視覺 30 呎；被動察覺 11<br>
+**語言** 無<br>
+**挑戰等級** 0（經驗值 10；熟練加值 +2）
+
+### 特徵
+
+<hr>
+
+**_兩棲。_** 青蛙可以在空氣中和水中呼吸。
+
+**_立定跳躍。_** 青蛙的遠跳距離最多 10 呎，高跳距離最多 5 呎，無論是否有助跑皆可。
+
+### 動作
+
+<hr>
+
+**_咬擊。_** _近戰攻擊擲骰：_ +3，觸及 5 呎。_命中：_ 1 點穿刺傷害。
