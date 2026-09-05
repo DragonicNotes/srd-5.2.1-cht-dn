@@ -10570,5 +10570,11 @@
     "status": "approved",
     "is_term": true,
     "notes": "惡眼之視（Eyebite）法術效果選項名稱。"
+  },
+  "Sight": {
+    "zh": "視距",
+    "status": "approved",
+    "is_term": true,
+    "notes": "法術射程類型（Range: Sight），指施法者視線所及範圍。"
   }
 }
