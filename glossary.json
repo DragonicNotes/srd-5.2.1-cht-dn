@@ -10850,5 +10850,11 @@
     "status": "approved",
     "is_term": true,
     "notes": "怪物動作名。"
+  },
+  "Swallow": {
+    "zh": "吞噬",
+    "status": "approved",
+    "is_term": true,
+    "notes": "怪物動作名。"
   }
 }
