@@ -10325,5 +10325,71 @@
     "status": "approved",
     "is_term": true,
     "notes": "法術名。"
+  },
+  "Light (spell)": {
+    "zh": "光亮術",
+    "status": "approved",
+    "is_term": true,
+    "notes": "法術名，與武器特性「Light」（輕型）及「Light armor」（輕甲）分開。"
+  },
+  "Pearl": {
+    "zh": "珍珠",
+    "status": "approved",
+    "is_term": true,
+    "notes": "寶石名。"
+  },
+  "Tourmaline": {
+    "zh": "碧璽",
+    "status": "approved",
+    "is_term": true,
+    "notes": "寶石名。"
+  },
+  "Garnet": {
+    "zh": "石榴石",
+    "status": "approved",
+    "is_term": true,
+    "notes": "寶石名。"
+  },
+  "Sapphire": {
+    "zh": "藍寶石",
+    "status": "approved",
+    "is_term": true,
+    "notes": "寶石名。"
+  },
+  "Citrine": {
+    "zh": "黃水晶",
+    "status": "approved",
+    "is_term": true,
+    "notes": "寶石名。"
+  },
+  "Jet": {
+    "zh": "煤玉",
+    "status": "approved",
+    "is_term": true,
+    "notes": "寶石名。"
+  },
+  "Amethyst": {
+    "zh": "紫水晶",
+    "status": "approved",
+    "is_term": true,
+    "notes": "寶石名。"
+  },
+  "Jade": {
+    "zh": "玉",
+    "status": "approved",
+    "is_term": true,
+    "notes": "寶石名。"
+  },
+  "Topaz": {
+    "zh": "黃玉",
+    "status": "approved",
+    "is_term": true,
+    "notes": "寶石名。"
+  },
+  "Spinel": {
+    "zh": "尖晶石",
+    "status": "approved",
+    "is_term": true,
+    "notes": "寶石名。"
   }
 }
