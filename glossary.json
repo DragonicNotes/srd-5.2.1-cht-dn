@@ -336,7 +336,8 @@
   "Common (language)": {
     "zh": "通用語",
     "status": "approved",
-    "notes": "沿用自 5e-srd-v51-md-tc（已審）；匯入時未逐條複核 5.2 機制敘述是否變動，翻譯時如發現與 5.1 不同請更新本條。"
+    "is_term": true,
+    "notes": "語言名；與魔法物品稀有度「普通」（Common）分開。"
   },
   "Alignment": {
     "zh": "陣營",
@@ -456,7 +457,8 @@
   "Infernal (language)": {
     "zh": "煉獄語",
     "status": "approved",
-    "notes": "沿用自 5e-srd-v51-md-tc（已審）；匯入時未逐條複核 5.2 機制敘述是否變動，翻譯時如發現與 5.1 不同請更新本條。"
+    "is_term": true,
+    "notes": "語言名；與提夫林邪魔傳承「煉獄」（Infernal）分開。"
   },
   "Draconic Ancestry": {
     "zh": "龍裔血統",
@@ -972,7 +974,8 @@
   "Giant (language)": {
     "zh": "巨人語",
     "status": "approved",
-    "notes": "沿用自 5e-srd-v51-md-tc（已審）；匯入時未逐條複核 5.2 機制敘述是否變動，翻譯時如發現與 5.1 不同請更新本條。"
+    "is_term": true,
+    "notes": "語言名；與生物類別「巨人」（Giant）分開。"
   },
   "Gnomish (language)": {
     "zh": "侏儒語",
@@ -982,7 +985,8 @@
   "Goblin (language)": {
     "zh": "哥布林語",
     "status": "approved",
-    "notes": "沿用自 5e-srd-v51-md-tc（已審）；匯入時未逐條複核 5.2 機制敘述是否變動，翻譯時如發現與 5.1 不同請更新本條。"
+    "is_term": true,
+    "notes": "語言名；與怪物「哥布林」（Goblin）分開。"
   },
   "Halfling (language)": {
     "zh": "半身人語",
@@ -992,17 +996,20 @@
   "Orc (language)": {
     "zh": "獸人語",
     "status": "approved",
-    "notes": "沿用自 5e-srd-v51-md-tc（已審）；匯入時未逐條複核 5.2 機制敘述是否變動，翻譯時如發現與 5.1 不同請更新本條。"
+    "is_term": true,
+    "notes": "語言名；與種族「獸人」（Orc）分開。"
   },
   "Abyssal (language)": {
     "zh": "深淵語",
     "status": "approved",
-    "notes": "沿用自 5e-srd-v51-md-tc（已審）；匯入時未逐條複核 5.2 機制敘述是否變動，翻譯時如發現與 5.1 不同請更新本條。"
+    "is_term": true,
+    "notes": "語言名；與提夫林邪魔傳承「深淵」（Abyssal）分開。"
   },
   "Celestial (language)": {
     "zh": "天界語",
     "status": "approved",
-    "notes": "沿用自 5e-srd-v51-md-tc（已審）；匯入時未逐條複核 5.2 機制敘述是否變動，翻譯時如發現與 5.1 不同請更新本條。"
+    "is_term": true,
+    "notes": "語言名；與生物類別「天界生物」（Celestial）分開。"
   },
   "Deep Speech (language)": {
     "zh": "深語",
@@ -9214,5 +9221,174 @@
     "is_term": true,
     "keep_english": true,
     "notes": "貨幣縮寫，比照 GP 維持原文縮寫不譯。"
+  },
+  "Common Sign Language": {
+    "zh": "通用手語",
+    "status": "approved",
+    "is_term": true
+  },
+  "Draconic": {
+    "zh": "龍語",
+    "status": "approved",
+    "is_term": true,
+    "notes": "語言名。"
+  },
+  "Dwarvish": {
+    "zh": "矮人語",
+    "status": "approved",
+    "is_term": true
+  },
+  "Elvish": {
+    "zh": "精靈語",
+    "status": "approved",
+    "is_term": true
+  },
+  "Gnomish": {
+    "zh": "侏儒語",
+    "status": "approved",
+    "is_term": true
+  },
+  "Deep Speech": {
+    "zh": "深語",
+    "status": "approved",
+    "is_term": true
+  },
+  "Druidic": {
+    "zh": "德魯伊語",
+    "status": "approved",
+    "is_term": true
+  },
+  "Primordial": {
+    "zh": "原初語",
+    "status": "approved",
+    "is_term": true
+  },
+  "Sylvan": {
+    "zh": "精類語",
+    "status": "approved",
+    "is_term": true
+  },
+  "Undercommon": {
+    "zh": "地底通用語",
+    "status": "approved",
+    "is_term": true
+  },
+  "Aquan": {
+    "zh": "水語",
+    "status": "approved",
+    "is_term": true,
+    "notes": "原初語方言。"
+  },
+  "Auran": {
+    "zh": "風語",
+    "status": "approved",
+    "is_term": true,
+    "notes": "原初語方言。"
+  },
+  "Ignan": {
+    "zh": "火語",
+    "status": "approved",
+    "is_term": true,
+    "notes": "原初語方言。"
+  },
+  "Terran": {
+    "zh": "土語",
+    "status": "approved",
+    "is_term": true,
+    "notes": "原初語方言。"
+  },
+  "Lawful": {
+    "zh": "守序",
+    "status": "approved",
+    "is_term": true
+  },
+  "Good": {
+    "zh": "善良",
+    "status": "approved",
+    "is_term": true
+  },
+  "Multiclassing": {
+    "zh": "多重職業",
+    "status": "approved",
+    "is_term": true
+  },
+  "Hit Die": {
+    "zh": "生命骰",
+    "status": "approved",
+    "is_term": true
+  },
+  "Unarmored Defense": {
+    "zh": "無甲防禦",
+    "status": "approved",
+    "is_term": true
+  },
+  "Pact Magic": {
+    "zh": "契約魔法",
+    "status": "approved",
+    "is_term": true
+  },
+  "Draconic Resilience": {
+    "zh": "龍裔韌性",
+    "status": "approved",
+    "is_term": true,
+    "notes": "術士（Sorcerer）子職業特徵。"
+  },
+  "Two Extra Attacks": {
+    "zh": "兩次額外攻擊",
+    "status": "approved",
+    "is_term": true,
+    "notes": "戰士（Fighter）特徵。"
+  },
+  "Thirsting Blade": {
+    "zh": "嗜血之刃",
+    "status": "approved",
+    "is_term": true,
+    "notes": "契術師（Warlock）秘法引導。"
+  },
+  "Tier": {
+    "zh": "位階",
+    "status": "approved",
+    "is_term": true,
+    "notes": "Tiers of Play（遊玩位階）。"
+  },
+  "Trinket": {
+    "zh": "小玩意",
+    "status": "approved",
+    "is_term": true
+  },
+  "Spellcasting ability": {
+    "zh": "施法屬性",
+    "status": "approved",
+    "is_term": true
+  },
+  "Standard Array": {
+    "zh": "標準陣列",
+    "status": "approved",
+    "is_term": true,
+    "notes": "屬性值產生法。"
+  },
+  "Point Cost": {
+    "zh": "點數購買",
+    "status": "approved",
+    "is_term": true,
+    "notes": "屬性值產生法。"
+  },
+  "Random Generation": {
+    "zh": "隨機生成",
+    "status": "approved",
+    "is_term": true,
+    "notes": "屬性值產生法。"
+  },
+  "Very Rare": {
+    "zh": "非常稀有",
+    "status": "approved",
+    "is_term": true,
+    "notes": "魔法物品稀有度。"
+  },
+  "Eldritch Invocation": {
+    "zh": "秘法引導",
+    "status": "approved",
+    "is_term": true,
+    "notes": "契術師（Warlock）特徵。"
   }
 }
