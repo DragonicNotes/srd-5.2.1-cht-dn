@@ -1,7 +1,7 @@
 {
   "_meta": {
     "description": "SRD 5.2（D&D 2024）術語表 - 英文遊戲術語對照繁體中文翻譯。已匯入 5e-srd-v51-md-tc 審過的 1374 筆術語（proper-nouns.json 987 筆 + glossary.json terms 387 筆），翻譯過程中如發現機制敘述隨 5.2 改版而變，逐條更新。",
-    "updated": "2026-09-06"
+    "updated": "2026-09-05T21:05:00Z"
   },
   "ability score": {
     "zh": "屬性值",
@@ -9931,5 +9931,41 @@
     "zh": "華服",
     "status": "approved",
     "is_term": true
+  },
+  "Artifact": {
+    "zh": "神器",
+    "status": "approved",
+    "is_term": true,
+    "notes": "魔法物品稀有度最高等級。"
+  },
+  "Constructs": {
+    "zh": "構裝生物",
+    "status": "approved",
+    "is_term": true,
+    "notes": "生物類別（Construct）複數形。"
+  },
+  "Fiends": {
+    "zh": "邪魔",
+    "status": "approved",
+    "is_term": true,
+    "notes": "生物類別（Fiend）複數形。"
+  },
+  "Consumable": {
+    "zh": "消耗性",
+    "status": "approved",
+    "is_term": true,
+    "notes": "消耗性物品（Consumable Item）。"
+  },
+  "Dragon Orb": {
+    "zh": "龍珠",
+    "status": "approved",
+    "is_term": true,
+    "notes": "神器（Artifact）等級魔法物品。"
+  },
+  "Yuan-ti": {
+    "zh": "蛇裔",
+    "status": "approved",
+    "is_term": true,
+    "notes": "生物種類，蛇形類人生物。"
   }
 }
