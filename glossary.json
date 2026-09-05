@@ -8724,5 +8724,495 @@
     "zh": "模型",
     "status": "approved",
     "is_term": true
+  },
+  "Ability Score and Modifier": {
+    "zh": "屬性值與調整值",
+    "status": "approved",
+    "is_term": true,
+    "notes": "SRD 5.2 規則詞彙表（Rules Glossary）條目。"
+  },
+  "Adventure": {
+    "zh": "冒險",
+    "status": "approved",
+    "is_term": true,
+    "notes": "SRD 5.2 規則詞彙表（Rules Glossary）條目。"
+  },
+  "Ally": {
+    "zh": "盟友",
+    "status": "approved",
+    "is_term": true,
+    "notes": "SRD 5.2 規則詞彙表（Rules Glossary）條目。"
+  },
+  "Area of Effect": {
+    "zh": "範圍效果",
+    "status": "approved",
+    "is_term": true,
+    "notes": "SRD 5.2 規則詞彙表（Rules Glossary）條目。"
+  },
+  "Armor Training": {
+    "zh": "護甲訓練",
+    "status": "approved",
+    "is_term": true,
+    "notes": "SRD 5.2 規則詞彙表（Rules Glossary）條目。"
+  },
+  "Attack": {
+    "zh": "攻擊",
+    "status": "approved",
+    "is_term": true,
+    "notes": "SRD 5.2 規則詞彙表（Rules Glossary）條目。"
+  },
+  "Breaking Objects": {
+    "zh": "破壞物體",
+    "status": "approved",
+    "is_term": true,
+    "notes": "SRD 5.2 規則詞彙表（Rules Glossary）條目。"
+  },
+  "Burning": {
+    "zh": "燃燒",
+    "status": "approved",
+    "is_term": true,
+    "notes": "SRD 5.2 規則詞彙表（Rules Glossary）條目。"
+  },
+  "Burrow Speed": {
+    "zh": "挖掘速度",
+    "status": "approved",
+    "is_term": true,
+    "notes": "SRD 5.2 規則詞彙表（Rules Glossary）條目。"
+  },
+  "Campaign": {
+    "zh": "戰役",
+    "status": "approved",
+    "is_term": true,
+    "notes": "SRD 5.2 規則詞彙表（Rules Glossary）條目。"
+  },
+  "Character Sheet": {
+    "zh": "角色卡",
+    "status": "approved",
+    "is_term": true,
+    "notes": "SRD 5.2 規則詞彙表（Rules Glossary）條目。"
+  },
+  "Climbing": {
+    "zh": "攀爬",
+    "status": "approved",
+    "is_term": true,
+    "notes": "SRD 5.2 規則詞彙表（Rules Glossary）條目。"
+  },
+  "Condition": {
+    "zh": "狀態",
+    "status": "approved",
+    "is_term": true,
+    "notes": "SRD 5.2 規則詞彙表（Rules Glossary）條目。"
+  },
+  "Crawling": {
+    "zh": "爬行",
+    "status": "approved",
+    "is_term": true,
+    "notes": "SRD 5.2 規則詞彙表（Rules Glossary）條目。"
+  },
+  "Creature": {
+    "zh": "生物",
+    "status": "approved",
+    "is_term": true,
+    "notes": "SRD 5.2 規則詞彙表（Rules Glossary）條目。"
+  },
+  "Creature Type": {
+    "zh": "生物類型",
+    "status": "approved",
+    "is_term": true,
+    "notes": "SRD 5.2 規則詞彙表（Rules Glossary）條目。"
+  },
+  "Curses": {
+    "zh": "詛咒",
+    "status": "approved",
+    "is_term": true,
+    "notes": "SRD 5.2 規則詞彙表（Rules Glossary）條目。"
+  },
+  "Cylinder": {
+    "zh": "圓柱體",
+    "status": "approved",
+    "is_term": true,
+    "notes": "SRD 5.2 規則詞彙表（Rules Glossary）條目。"
+  },
+  "Damage": {
+    "zh": "傷害",
+    "status": "approved",
+    "is_term": true,
+    "notes": "SRD 5.2 規則詞彙表（Rules Glossary）條目。"
+  },
+  "Damage Roll": {
+    "zh": "傷害擲骰",
+    "status": "approved",
+    "is_term": true,
+    "notes": "SRD 5.2 規則詞彙表（Rules Glossary）條目。"
+  },
+  "Damage Types": {
+    "zh": "傷害類型",
+    "status": "approved",
+    "is_term": true,
+    "notes": "SRD 5.2 規則詞彙表（Rules Glossary）條目。"
+  },
+  "Dead": {
+    "zh": "死亡",
+    "status": "approved",
+    "is_term": true,
+    "notes": "SRD 5.2 規則詞彙表（Rules Glossary）條目。"
+  },
+  "Deafened": {
+    "zh": "耳聾",
+    "status": "approved",
+    "is_term": true,
+    "notes": "SRD 5.2 規則詞彙表（Rules Glossary）條目。"
+  },
+  "Dehydration": {
+    "zh": "脫水",
+    "status": "approved",
+    "is_term": true,
+    "notes": "SRD 5.2 規則詞彙表（Rules Glossary）條目。"
+  },
+  "Enemy": {
+    "zh": "敵人",
+    "status": "approved",
+    "is_term": true,
+    "notes": "SRD 5.2 規則詞彙表（Rules Glossary）條目。"
+  },
+  "Expertise": {
+    "zh": "專精",
+    "status": "approved",
+    "is_term": true,
+    "notes": "SRD 5.2 規則詞彙表（Rules Glossary）條目。"
+  },
+  "Falling": {
+    "zh": "墜落",
+    "status": "approved",
+    "is_term": true,
+    "notes": "SRD 5.2 規則詞彙表（Rules Glossary）條目。"
+  },
+  "Flying": {
+    "zh": "飛行",
+    "status": "approved",
+    "is_term": true,
+    "notes": "SRD 5.2 規則詞彙表（Rules Glossary）條目。"
+  },
+  "Grappling": {
+    "zh": "擒抱",
+    "status": "approved",
+    "is_term": true,
+    "notes": "SRD 5.2 規則詞彙表（Rules Glossary）條目。"
+  },
+  "Hazard": {
+    "zh": "危害",
+    "status": "approved",
+    "is_term": true,
+    "notes": "SRD 5.2 規則詞彙表（Rules Glossary）條目。"
+  },
+  "Help": {
+    "zh": "幫助",
+    "status": "approved",
+    "is_term": true,
+    "notes": "SRD 5.2 規則詞彙表（Rules Glossary）條目。"
+  },
+  "Hide": {
+    "zh": "躲藏",
+    "status": "approved",
+    "is_term": true,
+    "notes": "SRD 5.2 規則詞彙表（Rules Glossary）條目。"
+  },
+  "High Jump": {
+    "zh": "高跳",
+    "status": "approved",
+    "is_term": true,
+    "notes": "SRD 5.2 規則詞彙表（Rules Glossary）條目。"
+  },
+  "Hit Point Dice": {
+    "zh": "生命骰",
+    "status": "approved",
+    "is_term": true,
+    "notes": "SRD 5.2 規則詞彙表（Rules Glossary）條目。"
+  },
+  "Hover": {
+    "zh": "懸停",
+    "status": "approved",
+    "is_term": true,
+    "notes": "SRD 5.2 規則詞彙表（Rules Glossary）條目。"
+  },
+  "Illusions": {
+    "zh": "幻術",
+    "status": "approved",
+    "is_term": true,
+    "notes": "SRD 5.2 規則詞彙表（Rules Glossary）條目。"
+  },
+  "Immunity": {
+    "zh": "免疫",
+    "status": "approved",
+    "is_term": true,
+    "notes": "SRD 5.2 規則詞彙表（Rules Glossary）條目。"
+  },
+  "Improvised Weapons": {
+    "zh": "臨時武器",
+    "status": "approved",
+    "is_term": true,
+    "notes": "SRD 5.2 規則詞彙表（Rules Glossary）條目。"
+  },
+  "Influence": {
+    "zh": "影響",
+    "status": "approved",
+    "is_term": true,
+    "notes": "SRD 5.2 規則詞彙表（Rules Glossary）條目。"
+  },
+  "Jumping": {
+    "zh": "跳躍",
+    "status": "approved",
+    "is_term": true,
+    "notes": "SRD 5.2 規則詞彙表（Rules Glossary）條目。"
+  },
+  "Knocking Out a Creature": {
+    "zh": "擊昏生物",
+    "status": "approved",
+    "is_term": true,
+    "notes": "SRD 5.2 規則詞彙表（Rules Glossary）條目。"
+  },
+  "Long Jump": {
+    "zh": "遠跳",
+    "status": "approved",
+    "is_term": true,
+    "notes": "SRD 5.2 規則詞彙表（Rules Glossary）條目。"
+  },
+  "Magical Effect": {
+    "zh": "魔法效果",
+    "status": "approved",
+    "is_term": true,
+    "notes": "SRD 5.2 規則詞彙表（Rules Glossary）條目。"
+  },
+  "Malnutrition": {
+    "zh": "營養不良",
+    "status": "approved",
+    "is_term": true,
+    "notes": "SRD 5.2 規則詞彙表（Rules Glossary）條目。"
+  },
+  "Monster": {
+    "zh": "怪物",
+    "status": "approved",
+    "is_term": true,
+    "notes": "SRD 5.2 規則詞彙表（Rules Glossary）條目。"
+  },
+  "Nonplayer Character": {
+    "zh": "非玩家角色",
+    "status": "approved",
+    "is_term": true,
+    "notes": "SRD 5.2 規則詞彙表（Rules Glossary）條目。"
+  },
+  "Object": {
+    "zh": "物體",
+    "status": "approved",
+    "is_term": true,
+    "notes": "SRD 5.2 規則詞彙表（Rules Glossary）條目。"
+  },
+  "Occupied Space": {
+    "zh": "已占據空間",
+    "status": "approved",
+    "is_term": true,
+    "notes": "SRD 5.2 規則詞彙表（Rules Glossary）條目。"
+  },
+  "Opportunity Attacks": {
+    "zh": "借機攻擊",
+    "status": "approved",
+    "is_term": true,
+    "notes": "SRD 5.2 規則詞彙表（Rules Glossary）條目。"
+  },
+  "Per Day": {
+    "zh": "每日",
+    "status": "approved",
+    "is_term": true,
+    "notes": "SRD 5.2 規則詞彙表（Rules Glossary）條目。"
+  },
+  "Petrified": {
+    "zh": "石化",
+    "status": "approved",
+    "is_term": true,
+    "notes": "SRD 5.2 規則詞彙表（Rules Glossary）條目。"
+  },
+  "Player Character": {
+    "zh": "玩家角色",
+    "status": "approved",
+    "is_term": true,
+    "notes": "SRD 5.2 規則詞彙表（Rules Glossary）條目。"
+  },
+  "Possession": {
+    "zh": "附身",
+    "status": "approved",
+    "is_term": true,
+    "notes": "SRD 5.2 規則詞彙表（Rules Glossary）條目。"
+  },
+  "Ready": {
+    "zh": "預備",
+    "status": "approved",
+    "is_term": true,
+    "notes": "SRD 5.2 規則詞彙表（Rules Glossary）條目。"
+  },
+  "Ritual": {
+    "zh": "儀式",
+    "status": "approved",
+    "is_term": true,
+    "notes": "SRD 5.2 規則詞彙表（Rules Glossary）條目。"
+  },
+  "Save": {
+    "zh": "豁免",
+    "status": "approved",
+    "is_term": true,
+    "notes": "SRD 5.2 規則詞彙表（Rules Glossary）條目。"
+  },
+  "Shape-Shifting": {
+    "zh": "變形",
+    "status": "approved",
+    "is_term": true,
+    "notes": "SRD 5.2 規則詞彙表（Rules Glossary）條目。"
+  },
+  "Simultaneous Effects": {
+    "zh": "同時發生的效果",
+    "status": "approved",
+    "is_term": true,
+    "notes": "SRD 5.2 規則詞彙表（Rules Glossary）條目。"
+  },
+  "Spell": {
+    "zh": "法術",
+    "status": "approved",
+    "is_term": true,
+    "notes": "SRD 5.2 規則詞彙表（Rules Glossary）條目。"
+  },
+  "Spell Attack": {
+    "zh": "法術攻擊",
+    "status": "approved",
+    "is_term": true,
+    "notes": "SRD 5.2 規則詞彙表（Rules Glossary）條目。"
+  },
+  "Spellcasting Focus": {
+    "zh": "施法法器",
+    "status": "approved",
+    "is_term": true,
+    "notes": "SRD 5.2 規則詞彙表（Rules Glossary）條目。"
+  },
+  "Study": {
+    "zh": "研究",
+    "status": "approved",
+    "is_term": true,
+    "notes": "SRD 5.2 規則詞彙表（Rules Glossary）條目。"
+  },
+  "Suffocation": {
+    "zh": "窒息",
+    "status": "approved",
+    "is_term": true,
+    "notes": "SRD 5.2 規則詞彙表（Rules Glossary）條目。"
+  },
+  "Surprise": {
+    "zh": "出其不意",
+    "status": "approved",
+    "is_term": true,
+    "notes": "SRD 5.2 規則詞彙表（Rules Glossary）條目。"
+  },
+  "Swimming": {
+    "zh": "游泳",
+    "status": "approved",
+    "is_term": true,
+    "notes": "SRD 5.2 規則詞彙表（Rules Glossary）條目。"
+  },
+  "Target": {
+    "zh": "目標",
+    "status": "approved",
+    "is_term": true,
+    "notes": "SRD 5.2 規則詞彙表（Rules Glossary）條目。"
+  },
+  "Teleportation": {
+    "zh": "傳送",
+    "status": "approved",
+    "is_term": true,
+    "notes": "SRD 5.2 規則詞彙表（Rules Glossary）條目。"
+  },
+  "Unoccupied Space": {
+    "zh": "無人占據空間",
+    "status": "approved",
+    "is_term": true,
+    "notes": "SRD 5.2 規則詞彙表（Rules Glossary）條目。"
+  },
+  "Weapon": {
+    "zh": "武器",
+    "status": "approved",
+    "is_term": true,
+    "notes": "SRD 5.2 規則詞彙表（Rules Glossary）條目。"
+  },
+  "Weapon Attack": {
+    "zh": "武器攻擊",
+    "status": "approved",
+    "is_term": true,
+    "notes": "SRD 5.2 規則詞彙表（Rules Glossary）條目。"
+  },
+  "Simple weapon": {
+    "zh": "簡易武器",
+    "status": "approved",
+    "is_term": true,
+    "notes": "SRD 5.2 規則詞彙表（Rules Glossary）條目。"
+  },
+  "Martial weapon": {
+    "zh": "軍用武器",
+    "status": "approved",
+    "is_term": true,
+    "notes": "SRD 5.2 規則詞彙表（Rules Glossary）條目。"
+  },
+  "Ranged weapon": {
+    "zh": "遠程武器",
+    "status": "approved",
+    "is_term": true,
+    "notes": "SRD 5.2 規則詞彙表（Rules Glossary）條目。"
+  },
+  "Melee weapon": {
+    "zh": "近戰武器",
+    "status": "approved",
+    "is_term": true,
+    "notes": "SRD 5.2 規則詞彙表（Rules Glossary）條目。"
+  },
+  "Thrown": {
+    "zh": "投擲",
+    "status": "approved",
+    "is_term": true,
+    "notes": "SRD 5.2 規則詞彙表（Rules Glossary）條目。"
+  },
+  "Club": {
+    "zh": "棍棒",
+    "status": "approved",
+    "is_term": true,
+    "notes": "SRD 5.2 規則詞彙表（Rules Glossary）條目。"
+  },
+  "Sheath": {
+    "zh": "鞘",
+    "status": "approved",
+    "is_term": true,
+    "notes": "SRD 5.2 規則詞彙表（Rules Glossary）條目。"
+  },
+  "Copper Piece": {
+    "zh": "CP",
+    "status": "approved",
+    "is_term": true,
+    "keep_english": true,
+    "notes": "貨幣縮寫，比照 GP 維持原文縮寫不譯。"
+  },
+  "Platinum Piece": {
+    "zh": "PP",
+    "status": "approved",
+    "is_term": true,
+    "keep_english": true,
+    "notes": "貨幣縮寫，比照 GP 維持原文縮寫不譯。"
+  },
+  "Silver Piece": {
+    "zh": "SP",
+    "status": "approved",
+    "is_term": true,
+    "keep_english": true,
+    "notes": "貨幣縮寫，比照 GP 維持原文縮寫不譯。"
+  },
+  "Electrum Piece": {
+    "zh": "EP",
+    "status": "approved",
+    "is_term": true,
+    "keep_english": true,
+    "notes": "貨幣縮寫，比照 GP 維持原文縮寫不譯。"
   }
 }
