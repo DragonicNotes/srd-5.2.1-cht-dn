@@ -1,7 +1,7 @@
 {
   "_meta": {
     "description": "SRD 5.2（D&D 2024）術語表 - 英文遊戲術語對照繁體中文翻譯。已匯入 5e-srd-v51-md-tc 審過的 1374 筆術語（proper-nouns.json 987 筆 + glossary.json terms 387 筆），翻譯過程中如發現機制敘述隨 5.2 改版而變，逐條更新。",
-    "updated": "2026-09-05T21:35:00Z"
+    "updated": "2026-09-05T21:50:00Z"
   },
   "ability score": {
     "zh": "屬性值",
@@ -10087,5 +10087,59 @@
     "status": "approved",
     "is_term": true,
     "notes": "地底矮人亞種／怪物。"
+  },
+  "Cloak of Invisibility": {
+    "zh": "隱形斗篷",
+    "status": "approved",
+    "is_term": true,
+    "notes": "魔法物品名。"
+  },
+  "Crystal Ball of Mind Reading": {
+    "zh": "讀心水晶球",
+    "status": "approved",
+    "is_term": true,
+    "notes": "魔法物品名。"
+  },
+  "Crystal Ball of Telepathy": {
+    "zh": "心靈感應水晶球",
+    "status": "approved",
+    "is_term": true,
+    "notes": "魔法物品名。"
+  },
+  "Crystal Ball of True Seeing": {
+    "zh": "真實視覺水晶球",
+    "status": "approved",
+    "is_term": true,
+    "notes": "魔法物品名。"
+  },
+  "Erinyes": {
+    "zh": "復仇魔女",
+    "status": "approved",
+    "is_term": true,
+    "notes": "邪魔（Fiend）／魔鬼類怪物。"
+  },
+  "Incubus": {
+    "zh": "男魅魔",
+    "status": "approved",
+    "is_term": true,
+    "notes": "邪魔類怪物，Succubus 的雄性對應。"
+  },
+  "Succubus": {
+    "zh": "魅魔",
+    "status": "approved",
+    "is_term": true,
+    "notes": "邪魔類怪物。"
+  },
+  "Adult": {
+    "zh": "成年",
+    "status": "approved",
+    "is_term": true,
+    "notes": "龍的年齡分類。"
+  },
+  "Tiamat": {
+    "zh": "提亞馬特",
+    "status": "approved",
+    "is_term": true,
+    "notes": "邪惡龍神。"
   }
 }
