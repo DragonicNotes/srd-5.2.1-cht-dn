@@ -4975,7 +4975,8 @@
   "Shield, +1, +2, or +3": {
     "zh": "盾，+1、+2 或 +3",
     "status": "approved",
-    "notes": "沿用自 5e-srd-v51-md-tc（已審）；匯入時未逐條複核 5.2 機制敘述是否變動，翻譯時如發現與 5.1 不同請更新本條。 分類：magic_items。"
+    "is_term": true,
+    "notes": "比照既有 Weapon, +1, +2, or +3 的命名模式。"
   },
   "Slippers of Spider Climbing": {
     "zh": "蛛行拖鞋",
@@ -10391,5 +10392,70 @@
     "status": "approved",
     "is_term": true,
     "notes": "寶石名。"
+  },
+  "Rod of Resurrection": {
+    "zh": "復活權杖",
+    "status": "approved",
+    "is_term": true,
+    "notes": "魔法物品名，5.1 未匯入。"
+  },
+  "Sending Stones": {
+    "zh": "傳訊石",
+    "status": "approved",
+    "is_term": true,
+    "notes": "魔法物品名，5.1 未匯入。"
+  },
+  "Sentinel Shield": {
+    "zh": "哨兵盾",
+    "status": "approved",
+    "is_term": true,
+    "notes": "魔法物品名，5.1 未匯入。"
+  },
+  "Shield of the Cavalier": {
+    "zh": "騎士盾",
+    "status": "approved",
+    "is_term": true,
+    "notes": "魔法物品名，5.1 未匯入。"
+  },
+  "All-Around Vision": {
+    "zh": "全方位視覺",
+    "status": "approved",
+    "is_term": true,
+    "notes": "千眼長袍（Robe of Eyes）特性。"
+  },
+  "Bullseye Lantern": {
+    "zh": "牛眼提燈",
+    "status": "approved",
+    "is_term": true
+  },
+  "Mirror": {
+    "zh": "鏡子",
+    "status": "approved",
+    "is_term": true
+  },
+  "Pole": {
+    "zh": "長桿",
+    "status": "approved",
+    "is_term": true
+  },
+  "Sack": {
+    "zh": "麻袋",
+    "status": "approved",
+    "is_term": true
+  },
+  "Portable Ram": {
+    "zh": "攜帶式攻城錘",
+    "status": "approved",
+    "is_term": true
+  },
+  "Riding Saddle": {
+    "zh": "騎乘鞍",
+    "status": "approved",
+    "is_term": true
+  },
+  "Window": {
+    "zh": "窗戶",
+    "status": "approved",
+    "is_term": true
   }
 }
