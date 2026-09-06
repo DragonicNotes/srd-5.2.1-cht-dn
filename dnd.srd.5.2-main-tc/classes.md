@@ -6076,3 +6076,1520 @@ _卷軸。_ 你可以使用任何法術卷軸（Spell Scroll），並以智力�
 #### 17 級：飛賊反射（Thief's Reflexes）
 
 你擅長設下埋伏並迅速逃離危險。在任何戰鬥的第一輪中，你可以進行兩次回合。你在自己正常的先攻值時進行第一次回合，並在先攻值減 10 時進行第二次回合。
+## 術士
+
+**術士核心特性**
+
+<table>
+  <tbody>
+    <tr>
+      <td>主要屬性</td>
+      <td>魅力</td>
+    </tr>
+    <tr>
+      <td>生命骰</td>
+      <td>每個術士等級 1d6</td>
+    </tr>
+    <tr>
+      <td>豁免熟練</td>
+      <td>體質與魅力</td>
+    </tr>
+    <tr>
+      <td>技能熟練</td>
+      <td>選擇 2 項：奧秘、欺瞞、洞悉、威嚇、說服或宗教</td>
+    </tr>
+    <tr>
+      <td>武器熟練</td>
+      <td>簡易武器</td>
+    </tr>
+    <tr>
+      <td>護甲訓練</td>
+      <td>無</td>
+    </tr>
+    <tr>
+      <td>初始裝備</td>
+      <td>選擇 A 或 B：（A）長矛、匕首 2 把、秘法法器（Arcane Focus）（水晶）、地下城探索者包（Dungeoneer's Pack），以及 28 GP；或（B）50 GP</td>
+    </tr>
+  </tbody>
+</table>
+
+### 成為術士……
+
+#### 作為 1 級角色
+
+- 獲得「術士核心特性」表中的所有特性。
+- 獲得術士的 1 級特性，列於「術士特性」表中。
+
+#### 作為多重職業角色
+
+- 獲得「術士核心特性」表中的生命骰。
+- 獲得術士的 1 級特性，列於「術士特性」表中。你可用的法術位，依「角色創建」中的多重職業規則決定。
+
+### 術士職業特性
+
+身為術士，當你達到指定的術士等級時，你會獲得以下職業特性，列於「術士特性」表中。
+
+**術士特性**
+
+<table>
+  <thead>
+    <tr>
+      <th>等級</th>
+      <th>熟練加值</th>
+      <th>職業特性</th>
+      <th>術法點數</th>
+      <th>戲法</th>
+      <th>準備法術數</th>
+      <th colspan="9">——各級法術位——</th>
+    </tr>
+    <tr>
+      <th>
+      </th>
+      <th>
+      </th>
+      <th>
+      </th>
+      <th>
+      </th>
+      <th>
+      </th>
+      <th>
+      </th>
+      <th>1</th>
+      <th>2</th>
+      <th>3</th>
+      <th>4</th>
+      <th>5</th>
+      <th>6</th>
+      <th>7</th>
+      <th>8</th>
+      <th>9</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>1</td>
+      <td>+2</td>
+      <td>施法、先天術法</td>
+      <td>—</td>
+      <td>4</td>
+      <td>2</td>
+      <td>2</td>
+      <td>—</td>
+      <td>—</td>
+      <td>—</td>
+      <td>—</td>
+      <td>—</td>
+      <td>—</td>
+      <td>—</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td>2</td>
+      <td>+2</td>
+      <td>魔力之源、超魔</td>
+      <td>2</td>
+      <td>4</td>
+      <td>4</td>
+      <td>3</td>
+      <td>—</td>
+      <td>—</td>
+      <td>—</td>
+      <td>—</td>
+      <td>—</td>
+      <td>—</td>
+      <td>—</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td>3</td>
+      <td>+2</td>
+      <td>術士子職業</td>
+      <td>3</td>
+      <td>4</td>
+      <td>6</td>
+      <td>4</td>
+      <td>2</td>
+      <td>—</td>
+      <td>—</td>
+      <td>—</td>
+      <td>—</td>
+      <td>—</td>
+      <td>—</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td>4</td>
+      <td>+2</td>
+      <td>屬性提升</td>
+      <td>4</td>
+      <td>5</td>
+      <td>7</td>
+      <td>4</td>
+      <td>3</td>
+      <td>—</td>
+      <td>—</td>
+      <td>—</td>
+      <td>—</td>
+      <td>—</td>
+      <td>—</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td>5</td>
+      <td>+3</td>
+      <td>術法回復</td>
+      <td>5</td>
+      <td>5</td>
+      <td>9</td>
+      <td>4</td>
+      <td>3</td>
+      <td>2</td>
+      <td>—</td>
+      <td>—</td>
+      <td>—</td>
+      <td>—</td>
+      <td>—</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td>6</td>
+      <td>+3</td>
+      <td>子職業特性</td>
+      <td>6</td>
+      <td>5</td>
+      <td>10</td>
+      <td>4</td>
+      <td>3</td>
+      <td>3</td>
+      <td>—</td>
+      <td>—</td>
+      <td>—</td>
+      <td>—</td>
+      <td>—</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td>7</td>
+      <td>+3</td>
+      <td>術法化身</td>
+      <td>7</td>
+      <td>5</td>
+      <td>11</td>
+      <td>4</td>
+      <td>3</td>
+      <td>3</td>
+      <td>1</td>
+      <td>—</td>
+      <td>—</td>
+      <td>—</td>
+      <td>—</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td>8</td>
+      <td>+3</td>
+      <td>屬性提升</td>
+      <td>8</td>
+      <td>5</td>
+      <td>12</td>
+      <td>4</td>
+      <td>3</td>
+      <td>3</td>
+      <td>2</td>
+      <td>—</td>
+      <td>—</td>
+      <td>—</td>
+      <td>—</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td>9</td>
+      <td>+4</td>
+      <td>—</td>
+      <td>9</td>
+      <td>5</td>
+      <td>14</td>
+      <td>4</td>
+      <td>3</td>
+      <td>3</td>
+      <td>3</td>
+      <td>1</td>
+      <td>—</td>
+      <td>—</td>
+      <td>—</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td>10</td>
+      <td>+4</td>
+      <td>超魔</td>
+      <td>10</td>
+      <td>6</td>
+      <td>15</td>
+      <td>4</td>
+      <td>3</td>
+      <td>3</td>
+      <td>3</td>
+      <td>2</td>
+      <td>—</td>
+      <td>—</td>
+      <td>—</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td>11</td>
+      <td>+4</td>
+      <td>—</td>
+      <td>11</td>
+      <td>6</td>
+      <td>16</td>
+      <td>4</td>
+      <td>3</td>
+      <td>3</td>
+      <td>3</td>
+      <td>2</td>
+      <td>1</td>
+      <td>—</td>
+      <td>—</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td>12</td>
+      <td>+4</td>
+      <td>屬性提升</td>
+      <td>12</td>
+      <td>6</td>
+      <td>16</td>
+      <td>4</td>
+      <td>3</td>
+      <td>3</td>
+      <td>3</td>
+      <td>2</td>
+      <td>1</td>
+      <td>—</td>
+      <td>—</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td>13</td>
+      <td>+5</td>
+      <td>—</td>
+      <td>13</td>
+      <td>6</td>
+      <td>17</td>
+      <td>4</td>
+      <td>3</td>
+      <td>3</td>
+      <td>3</td>
+      <td>2</td>
+      <td>1</td>
+      <td>1</td>
+      <td>—</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td>14</td>
+      <td>+5</td>
+      <td>子職業特性</td>
+      <td>14</td>
+      <td>6</td>
+      <td>17</td>
+      <td>4</td>
+      <td>3</td>
+      <td>3</td>
+      <td>3</td>
+      <td>2</td>
+      <td>1</td>
+      <td>1</td>
+      <td>—</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td>15</td>
+      <td>+5</td>
+      <td>—</td>
+      <td>15</td>
+      <td>6</td>
+      <td>18</td>
+      <td>4</td>
+      <td>3</td>
+      <td>3</td>
+      <td>3</td>
+      <td>2</td>
+      <td>1</td>
+      <td>1</td>
+      <td>1</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td>16</td>
+      <td>+5</td>
+      <td>屬性提升</td>
+      <td>16</td>
+      <td>6</td>
+      <td>18</td>
+      <td>4</td>
+      <td>3</td>
+      <td>3</td>
+      <td>3</td>
+      <td>2</td>
+      <td>1</td>
+      <td>1</td>
+      <td>1</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td>17</td>
+      <td>+6</td>
+      <td>超魔</td>
+      <td>17</td>
+      <td>6</td>
+      <td>19</td>
+      <td>4</td>
+      <td>3</td>
+      <td>3</td>
+      <td>3</td>
+      <td>2</td>
+      <td>1</td>
+      <td>1</td>
+      <td>1</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>18</td>
+      <td>+6</td>
+      <td>子職業特性</td>
+      <td>18</td>
+      <td>6</td>
+      <td>20</td>
+      <td>4</td>
+      <td>3</td>
+      <td>3</td>
+      <td>3</td>
+      <td>3</td>
+      <td>1</td>
+      <td>1</td>
+      <td>1</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>19</td>
+      <td>+6</td>
+      <td>史詩恩賜</td>
+      <td>19</td>
+      <td>6</td>
+      <td>21</td>
+      <td>4</td>
+      <td>3</td>
+      <td>3</td>
+      <td>3</td>
+      <td>3</td>
+      <td>2</td>
+      <td>1</td>
+      <td>1</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>20</td>
+      <td>+6</td>
+      <td>秘法飛昇</td>
+      <td>20</td>
+      <td>6</td>
+      <td>22</td>
+      <td>4</td>
+      <td>3</td>
+      <td>3</td>
+      <td>3</td>
+      <td>3</td>
+      <td>2</td>
+      <td>2</td>
+      <td>1</td>
+      <td>1</td>
+    </tr>
+  </tbody>
+</table>
+
+#### 1 級：施法
+
+藉由你與生俱來的魔力，你可以施放法術。施法規則詳見「法術」。以下資訊詳述你如何以術士法術套用這些規則，術士法術列表列於本職業敘述稍後的部分。
+
+_戲法。_ 你學會四個你選擇的術士戲法。推薦選擇光亮術（Light）、魔法伎倆（Prestidigitation）、電擊之觸（Shocking Grasp）與術能爆發（Sorcerous Burst）。每當你獲得一個術士等級時，你可以將本特性所選的其中一個戲法替換成另一個你選擇的術士戲法。
+
+當你達到術士 4 級與 10 級時，你會學會另一個你選擇的術士戲法，如「術士特性」表的戲法欄所示。
+
+_法術位。_ 「術士特性」表顯示你有多少法術位可以用來施放 1 級以上的法術。你在完成一次長休後恢復所有已消耗的法術位。
+
+_1 級以上的準備法術。_ 你準備一份 1 級以上法術的清單，作為你可以用本特性施放的法術。一開始，選擇兩個 1 級術士法術。推薦選擇燃燒之手（Burning Hands）與探測魔法（Detect Magic）。
+
+你清單上的法術數量會隨著你獲得術士等級而增加，如「術士特性」表的準備法術欄所示。每當該數字增加時，選擇額外的術士法術，直到你清單上的法術數量符合「術士特性」表中的數字為止。所選法術的等級必須是你擁有法術位的等級。舉例來說，如果你是 3 級術士，你的準備法術清單可以包含六個任意組合的 1 級或 2 級術士法術。
+
+如果另一個術士特性讓你永遠準備某些法術，這些法術不計入你能以本特性準備的法術數量，但在其他方面仍視為你的術士法術。
+
+_更換準備法術。_ 每當你獲得一個術士等級時，你可以將清單上的一個法術替換成另一個你擁有法術位可施放的術士法術。
+
+_施法屬性。_ 魅力是你施放術士法術時的施法屬性。
+
+_施法法器。_ 你可以使用秘法法器（Arcane Focus）作為施放術士法術的施法法器。
+
+#### 1 級：先天術法（Innate Sorcery）
+
+你過去經歷的某個事件在你身上留下了不可磨滅的印記，將沸騰的魔力注入你體內。你可以花費一個附贈動作，將該魔力釋放 1 分鐘，在此期間你獲得以下益處：
+• 你的術士法術豁免 DC 提升 1 點。
+• 你施放的術士法術在攻擊擲骰上具有優勢。
+
+你可以使用本特性兩次，並在完成一次長休後恢復所有已用次數。
+
+#### 2 級：魔力之源（Font of Magic）
+
+你可以汲取自身內在的魔力泉源。這股泉源以術法點數（Sorcery Points）表示，讓你能創造出各種魔法效果。
+
+你擁有 2 點術法點數，並隨著你達到更高等級而獲得更多，如「術士特性」表的術法點數欄所示。你擁有的術法點數不能超過該表中你等級所對應的數字。你在完成一次長休後恢復所有已消耗的術法點數。
+
+你可以使用術法點數來驅動以下選項，以及其他會用到這些點數的特性，例如超魔（Metamagic）。
+
+_將法術位轉換為術法點數。_ 你可以消耗一個法術位，獲得等同於該法術位等級的術法點數（不需動作）。
+
+_創造法術位。_ 你可以花費一個附贈動作，將未消耗的術法點數轉換成一個法術位。「創造法術位」表顯示創造特定等級法術位所需的花費，並列出你必須達到的最低術士等級。你創造的法術位不能高於 5 級。
+
+你以本特性創造的任何法術位，會在你完成一次長休後消失。
+
+**創造法術位**
+
+<table>
+  <thead>
+    <tr>
+      <th>法術位等級</th>
+      <th>術法點數花費</th>
+      <th>最低術士等級</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>1</td>
+      <td>2</td>
+      <td>2</td>
+    </tr>
+    <tr>
+      <td>2</td>
+      <td>3</td>
+      <td>3</td>
+    </tr>
+    <tr>
+      <td>3</td>
+      <td>5</td>
+      <td>5</td>
+    </tr>
+    <tr>
+      <td>4</td>
+      <td>6</td>
+      <td>7</td>
+    </tr>
+    <tr>
+      <td>5</td>
+      <td>7</td>
+      <td>9</td>
+    </tr>
+  </tbody>
+</table>
+
+#### 2 級：超魔（Metamagic）
+
+因為你的魔力源自內在，你可以調整法術以符合自己的需求；你從本職業敘述稍後的「超魔選項」中，獲得兩個你選擇的超魔選項。你使用所選的選項來暫時調整你施放的法術。要使用某個選項，你必須花費該選項所需的術法點數。
+
+除非某個選項另有說明，否則你施放法術時只能對其套用一個超魔選項。
+
+每當你獲得一個術士等級時，你可以將你的一個超魔選項替換成一個你尚未學會的選項。你在術士 10 級時再獲得兩個選項，在 17 級時再獲得兩個選項。
+
+#### 3 級：術士子職業
+
+你獲得一個你選擇的術士子職業。龍裔術法（Draconic Sorcery）子職業詳述於本職業敘述之後。子職業是一種專精方向，會在特定的術士等級賦予你特性。在你之後的生涯中，你會獲得所有等於或低於你術士等級的子職業特性。
+
+#### 4 級：屬性提升
+
+你獲得屬性提升專長（見「專長」），或另一個你符合資格的你選擇的專長。你在術士 8 級、12 級與 16 級時再次獲得本特性。
+
+#### 5 級：術法回復（Sorcerous Restoration）
+
+當你完成一次短休時，你可以恢復已消耗的術法點數，但恢復量不能超過你術士等級一半（無條件捨去）。使用本特性後，直到你完成一次長休前，你不能再次這麼做。
+
+#### 7 級：術法化身（Sorcery Incarnate）
+
+如果你的先天術法已無可用次數，你可以在花費附贈動作啟動它時，額外花費 2 點術法點數來使用它。
+
+此外，當你的先天術法特性生效時，你對每個施放的法術最多可以使用兩個超魔選項。
+
+#### 19 級：史詩恩賜
+
+你獲得一個史詩恩賜專長（見「專長」），或另一個你符合資格的你選擇的專長。推薦選擇恩賜：次元旅行（Boon of Dimensional Travel）。
+
+#### 20 級：秘法飛昇（Arcane Apotheosis）
+
+當你的先天術法特性生效時，你在自己的每個回合都可以使用一個超魔選項，且不需為此花費術法點數。
+
+### 超魔選項
+
+以下選項可供你的超魔特性選用，依字母順序排列。
+
+#### 謹慎法術（Careful Spell）
+
+_花費：1 點術法點數_
+
+當你施放一個會迫使其他生物進行豁免的法術時，你可以保護其中一些生物，使其免受法術全部的威力。若要這麼做，花費 1 點術法點數，並選擇數量至多等於你魅力調整值（最少一個）的生物。被選中的生物自動通過對該法術的豁免，且如果該法術原本在成功豁免時造成一半傷害，該生物則不受到傷害。
+
+#### 遠距法術（Distant Spell）
+
+_花費：1 點術法點數_
+
+當你施放一個射程至少 5 呎的法術時，你可以花費 1 點術法點數，將該法術的射程加倍。或者，當你施放一個射程為觸碰的法術時，你可以花費 1 點術法點數，將該法術的射程改為 30 呎。
+
+#### 強化法術（Empowered Spell）
+
+_花費：1 點術法點數_
+
+當你為一個法術擲傷害骰時，你可以花費 1 點術法點數，重擲數量至多等於你魅力調整值（最少一個）的傷害骰，並必須使用新的擲骰結果。
+
+即使你在施放該法術時已經使用過另一個超魔選項，你仍然可以使用強化法術。
+
+#### 延長法術（Extended Spell）
+
+_花費：1 點術法點數_
+
+當你施放一個持續時間為 1 分鐘或更長的法術時，你可以花費 1 點術法點數，將其持續時間加倍，上限為 24 小時。
+
+如果受影響的法術需要專注，你在進行用來維持該專注的豁免時，具有優勢。
+
+#### 增強法術（Heightened Spell）
+
+_花費：2 點術法點數_
+
+當你施放一個會迫使生物進行豁免的法術時，你可以花費 2 點術法點數，使該法術的一個目標在對抗該法術的豁免上具有劣勢。
+
+#### 加速法術（Quickened Spell）
+
+_花費：2 點術法點數_
+
+當你施放一個施法時間為一個動作的法術時，你可以花費 2 點術法點數，將這次施法的施法時間改為一個附贈動作。如果你在本回合已經施放過一個 1 級以上的法術，你就不能以此方式調整法術；以此方式調整法術後，你在本回合也不能再施放 1 級以上的法術。
+
+#### 探尋法術（Seeking Spell）
+
+_花費：1 點術法點數_
+
+如果你為一個法術進行攻擊擲骰卻未命中，你可以花費 1 點術法點數重擲該 d20，並必須使用新的擲骰結果。
+
+即使你在施放該法術時已經使用過另一個超魔選項，你仍然可以使用探尋法術。
+
+#### 隱密法術（Subtle Spell）
+
+_花費：1 點術法點數_
+
+當你施放一個法術時，你可以花費 1 點術法點數，使該法術的施放不需要任何言語、姿勢或材料構成要素，但該法術會消耗、或指定了花費的材料構成要素不在此限。
+
+#### 轉化法術（Transmuted Spell）
+
+_花費：1 點術法點數_
+
+當你施放一個會造成以下清單中某種傷害類型的法術時，你可以花費 1 點術法點數，將該傷害類型改為清單中的另一種類型：酸蝕、冷凍、火焰、閃電、毒素、雷鳴。
+
+#### 雙生法術（Twinned Spell）
+
+_花費：1 點術法點數_
+
+當你施放一個可以用更高等級法術位施放以多影響一個目標生物的法術（例如魅惑人類（Charm Person））時，你可以花費 1 點術法點數，將該法術的有效等級提升 1 級。
+
+### 術士法術列表
+
+本節列出術士法術列表。法術依等級排列，同一等級內再依字母順序排列，並列出各法術的法術學派。在「特殊」欄中，_C_ 代表該法術需要專注，_R_ 代表該法術是儀式，_M_ 代表該法術需要特定的材料構成要素。
+
+#### 戲法（0 級術士法術）
+
+<table>
+  <thead>
+    <tr>
+      <th>法術</th>
+      <th>學派</th>
+      <th>特殊</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>酸液飛濺（Acid Splash）</td>
+      <td>塑能系</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td>寒霜之觸（Chill Touch）</td>
+      <td>死靈系</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td>舞光術（Dancing Lights）</td>
+      <td>幻術系</td>
+      <td>C</td>
+    </tr>
+    <tr>
+      <td>元素操控術（Elementalism）</td>
+      <td>變化系</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td>火焰箭（Fire Bolt）</td>
+      <td>塑能系</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td>光亮術（Light）</td>
+      <td>塑能系</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td>法師之手（Mage Hand）</td>
+      <td>咒法系</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td>修復術（Mending）</td>
+      <td>變化系</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td>傳話術（Message）</td>
+      <td>變化系</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td>次級幻象（Minor Illusion）</td>
+      <td>幻術系</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td>毒液噴濺（Poison Spray）</td>
+      <td>死靈系</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td>魔法伎倆（Prestidigitation）</td>
+      <td>變化系</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td>冰霜射線（Ray of Frost）</td>
+      <td>塑能系</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td>電擊之觸（Shocking Grasp）</td>
+      <td>塑能系</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td>術能爆發（Sorcerous Burst）</td>
+      <td>塑能系</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td>真實打擊（True Strike）</td>
+      <td>預言系</td>
+      <td>—</td>
+    </tr>
+  </tbody>
+</table>
+
+#### 1 級術士法術
+
+<table>
+  <thead>
+    <tr>
+      <th>法術</th>
+      <th>學派</th>
+      <th>特殊</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>燃燒之手（Burning Hands）</td>
+      <td>塑能系</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td>魅惑人類（Charm Person）</td>
+      <td>惑控系</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td>七彩球（Chromatic Orb）</td>
+      <td>塑能系</td>
+      <td>M</td>
+    </tr>
+    <tr>
+      <td>眩光爆（Color Spray）</td>
+      <td>幻術系</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td>領悟語言（Comprehend Languages）</td>
+      <td>預言系</td>
+      <td>R</td>
+    </tr>
+    <tr>
+      <td>探測魔法（Detect Magic）</td>
+      <td>預言系</td>
+      <td>C、R</td>
+    </tr>
+    <tr>
+      <td>易容術（Disguise Self）</td>
+      <td>幻術系</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td>疾風步（Expeditious Retreat）</td>
+      <td>變化系</td>
+      <td>C</td>
+    </tr>
+    <tr>
+      <td>虛假生命（False Life）</td>
+      <td>死靈系</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td>羽落術（Feather Fall）</td>
+      <td>變化系</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td>迷霧術（Fog Cloud）</td>
+      <td>咒法系</td>
+      <td>C</td>
+    </tr>
+    <tr>
+      <td>油滑術（Grease）</td>
+      <td>咒法系</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td>冰錐術（Ice Knife）</td>
+      <td>咒法系</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td>跳躍術（Jump）</td>
+      <td>變化系</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td>法師護甲（Mage Armor）</td>
+      <td>防護系</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td>魔法飛彈（Magic Missile）</td>
+      <td>塑能系</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td>染病射線（Ray of Sickness）</td>
+      <td>死靈系</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td>護盾術（Shield）</td>
+      <td>防護系</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td>無聲幻影（Silent Image）</td>
+      <td>幻術系</td>
+      <td>C</td>
+    </tr>
+    <tr>
+      <td>睡眠術（Sleep）</td>
+      <td>惑控系</td>
+      <td>C</td>
+    </tr>
+    <tr>
+      <td>雷鳴波（Thunderwave）</td>
+      <td>塑能系</td>
+      <td>—</td>
+    </tr>
+  </tbody>
+</table>
+
+#### 2 級術士法術
+
+<table>
+  <thead>
+    <tr>
+      <th>法術</th>
+      <th>學派</th>
+      <th>特殊</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>變身術（Alter Self）</td>
+      <td>變化系</td>
+      <td>C</td>
+    </tr>
+    <tr>
+      <td>目盲／耳聾（Blindness/Deafness）</td>
+      <td>變化系</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td>模糊影像（Blur）</td>
+      <td>幻術系</td>
+      <td>C</td>
+    </tr>
+    <tr>
+      <td>黑暗術（Darkness）</td>
+      <td>塑能系</td>
+      <td>C</td>
+    </tr>
+    <tr>
+      <td>黑暗視覺術（Darkvision）</td>
+      <td>變化系</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td>探測思維（Detect Thoughts）</td>
+      <td>預言系</td>
+      <td>C</td>
+    </tr>
+    <tr>
+      <td>巨龍吐息術（Dragon's Breath）</td>
+      <td>變化系</td>
+      <td>C</td>
+    </tr>
+    <tr>
+      <td>增強屬性（Enhance Ability）</td>
+      <td>變化系</td>
+      <td>C</td>
+    </tr>
+    <tr>
+      <td>巨化/縮小（Enlarge/Reduce）</td>
+      <td>變化系</td>
+      <td>C</td>
+    </tr>
+    <tr>
+      <td>火焰之刃（Flame Blade）</td>
+      <td>塑能系</td>
+      <td>C</td>
+    </tr>
+    <tr>
+      <td>燃燒球（Flaming Sphere）</td>
+      <td>塑能系</td>
+      <td>C</td>
+    </tr>
+    <tr>
+      <td>陣風術（Gust of Wind）</td>
+      <td>塑能系</td>
+      <td>C</td>
+    </tr>
+    <tr>
+      <td>定身術（Hold Person）</td>
+      <td>惑控系</td>
+      <td>C</td>
+    </tr>
+    <tr>
+      <td>隱形術（Invisibility）</td>
+      <td>幻術系</td>
+      <td>C</td>
+    </tr>
+    <tr>
+      <td>開鎖術（Knock）</td>
+      <td>變化系</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td>懸浮術（Levitate）</td>
+      <td>變化系</td>
+      <td>C</td>
+    </tr>
+    <tr>
+      <td>魔法武器（Magic Weapon）</td>
+      <td>變化系</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td>鏡影術（Mirror Image）</td>
+      <td>幻術系</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td>迷霧步（Misty Step）</td>
+      <td>咒法系</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td>灼熱射線（Scorching Ray）</td>
+      <td>塑能系</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td>洞悉隱形（See Invisibility）</td>
+      <td>預言系</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td>碎裂術（Shatter）</td>
+      <td>塑能系</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td>蜘蛛攀爬（Spider Climb）</td>
+      <td>變化系</td>
+      <td>C</td>
+    </tr>
+    <tr>
+      <td>暗示術（Suggestion）</td>
+      <td>惑控系</td>
+      <td>C</td>
+    </tr>
+    <tr>
+      <td>蛛網術（Web）</td>
+      <td>咒法系</td>
+      <td>C</td>
+    </tr>
+  </tbody>
+</table>
+
+#### 3 級術士法術
+
+<table>
+  <thead>
+    <tr>
+      <th>法術</th>
+      <th>學派</th>
+      <th>特殊</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>眨眼術（Blink）</td>
+      <td>變化系</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td>千里眼（Clairvoyance）</td>
+      <td>預言系</td>
+      <td>C、M</td>
+    </tr>
+    <tr>
+      <td>反制法術（Counterspell）</td>
+      <td>防護系</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td>日光術（Daylight）</td>
+      <td>塑能系</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td>驅散魔法（Dispel Magic）</td>
+      <td>防護系</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td>恐懼術（Fear）</td>
+      <td>幻術系</td>
+      <td>C</td>
+    </tr>
+    <tr>
+      <td>火球術（Fireball）</td>
+      <td>塑能系</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td>飛行術（Fly）</td>
+      <td>變化系</td>
+      <td>C</td>
+    </tr>
+    <tr>
+      <td>氣化形體（Gaseous Form）</td>
+      <td>變化系</td>
+      <td>C</td>
+    </tr>
+    <tr>
+      <td>加速術（Haste）</td>
+      <td>變化系</td>
+      <td>C</td>
+    </tr>
+    <tr>
+      <td>催眠圖紋（Hypnotic Pattern）</td>
+      <td>幻術系</td>
+      <td>C</td>
+    </tr>
+    <tr>
+      <td>閃電束（Lightning Bolt）</td>
+      <td>塑能系</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td>高等幻影（Major Image）</td>
+      <td>幻術系</td>
+      <td>C</td>
+    </tr>
+    <tr>
+      <td>防護能量（Protection from Energy）</td>
+      <td>防護系</td>
+      <td>C</td>
+    </tr>
+    <tr>
+      <td>凍雨風暴（Sleet Storm）</td>
+      <td>咒法系</td>
+      <td>C</td>
+    </tr>
+    <tr>
+      <td>緩慢術（Slow）</td>
+      <td>變化系</td>
+      <td>C</td>
+    </tr>
+    <tr>
+      <td>惡臭雲霧（Stinking Cloud）</td>
+      <td>咒法系</td>
+      <td>C</td>
+    </tr>
+    <tr>
+      <td>通曉語言（Tongues）</td>
+      <td>預言系</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td>吸血之觸（Vampiric Touch）</td>
+      <td>死靈系</td>
+      <td>C</td>
+    </tr>
+    <tr>
+      <td>水下呼吸（Water Breathing）</td>
+      <td>變化系</td>
+      <td>R</td>
+    </tr>
+    <tr>
+      <td>水上行走（Water Walk）</td>
+      <td>變化系</td>
+      <td>R</td>
+    </tr>
+  </tbody>
+</table>
+
+#### 4 級術士法術
+
+<table>
+  <thead>
+    <tr>
+      <th>法術</th>
+      <th>學派</th>
+      <th>特殊</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>放逐術（Banishment）</td>
+      <td>防護系</td>
+      <td>C</td>
+    </tr>
+    <tr>
+      <td>枯萎術（Blight）</td>
+      <td>死靈系</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td>魅惑怪物（Charm Monster）</td>
+      <td>惑控系</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td>混亂術（Confusion）</td>
+      <td>惑控系</td>
+      <td>C</td>
+    </tr>
+    <tr>
+      <td>次元門（Dimension Door）</td>
+      <td>咒法系</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td>支配野獸（Dominate Beast）</td>
+      <td>惑控系</td>
+      <td>C</td>
+    </tr>
+    <tr>
+      <td>火焰護盾（Fire Shield）</td>
+      <td>塑能系</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td>高等隱形術（Greater Invisibility）</td>
+      <td>幻術系</td>
+      <td>C</td>
+    </tr>
+    <tr>
+      <td>冰雹風暴（Ice Storm）</td>
+      <td>塑能系</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td>變形術（Polymorph）</td>
+      <td>變化系</td>
+      <td>C</td>
+    </tr>
+    <tr>
+      <td>石膚術（Stoneskin）</td>
+      <td>變化系</td>
+      <td>C、M</td>
+    </tr>
+    <tr>
+      <td>蝕酸球（Vitriolic Sphere）</td>
+      <td>塑能系</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td>火牆術（Wall of Fire）</td>
+      <td>塑能系</td>
+      <td>C</td>
+    </tr>
+  </tbody>
+</table>
+
+#### 5 級術士法術
+
+<table>
+  <thead>
+    <tr>
+      <th>法術</th>
+      <th>學派</th>
+      <th>特殊</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>器物復生術（Animate Objects）</td>
+      <td>變化系</td>
+      <td>C</td>
+    </tr>
+    <tr>
+      <td>奧法之手（Arcane Hand）</td>
+      <td>塑能系</td>
+      <td>C</td>
+    </tr>
+    <tr>
+      <td>殺霧術（Cloudkill）</td>
+      <td>咒法系</td>
+      <td>C</td>
+    </tr>
+    <tr>
+      <td>錐形寒冰（Cone of Cold）</td>
+      <td>塑能系</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td>創造術（Creation）</td>
+      <td>幻術系</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td>支配人類（Dominate Person）</td>
+      <td>惑控系</td>
+      <td>C</td>
+    </tr>
+    <tr>
+      <td>定身怪物（Hold Monster）</td>
+      <td>惑控系</td>
+      <td>C</td>
+    </tr>
+    <tr>
+      <td>蟲群肆虐（Insect Plague）</td>
+      <td>咒法系</td>
+      <td>C</td>
+    </tr>
+    <tr>
+      <td>偽裝術（Seeming）</td>
+      <td>幻術系</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td>心靈遙控（Telekinesis）</td>
+      <td>變化系</td>
+      <td>C</td>
+    </tr>
+    <tr>
+      <td>傳送法陣（Teleportation Circle）</td>
+      <td>咒法系</td>
+      <td>M</td>
+    </tr>
+    <tr>
+      <td>石牆術（Wall of Stone）</td>
+      <td>塑能系</td>
+      <td>C</td>
+    </tr>
+  </tbody>
+</table>
+
+#### 6 級術士法術
+
+<table>
+  <thead>
+    <tr>
+      <th>法術</th>
+      <th>學派</th>
+      <th>特殊</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>連鎖閃電（Chain Lightning）</td>
+      <td>塑能系</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td>死亡輪環（Circle of Death）</td>
+      <td>死靈系</td>
+      <td>M</td>
+    </tr>
+    <tr>
+      <td>崩解術（Disintegrate）</td>
+      <td>變化系</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td>惡眼之視（Eyebite）</td>
+      <td>死靈系</td>
+      <td>C</td>
+    </tr>
+    <tr>
+      <td>石化術（Flesh to Stone）</td>
+      <td>變化系</td>
+      <td>C</td>
+    </tr>
+    <tr>
+      <td>冰凍球（Freezing Sphere）</td>
+      <td>塑能系</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td>無敵結界（Globe of Invulnerability）</td>
+      <td>防護系</td>
+      <td>C</td>
+    </tr>
+    <tr>
+      <td>群體暗示（Mass Suggestion）</td>
+      <td>惑控系</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td>移動大地（Move Earth）</td>
+      <td>變化系</td>
+      <td>C</td>
+    </tr>
+    <tr>
+      <td>陽光束（Sunbeam）</td>
+      <td>塑能系</td>
+      <td>C</td>
+    </tr>
+    <tr>
+      <td>真實視覺（True Seeing）</td>
+      <td>預言系</td>
+      <td>M</td>
+    </tr>
+  </tbody>
+</table>
+
+#### 7 級術士法術
+
+<table>
+  <thead>
+    <tr>
+      <th>法術</th>
+      <th>學派</th>
+      <th>特殊</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>遲爆火球術（Delayed Blast Fireball）</td>
+      <td>塑能系</td>
+      <td>C</td>
+    </tr>
+    <tr>
+      <td>以太化（Etherealness）</td>
+      <td>咒法系</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td>死亡之指（Finger of Death）</td>
+      <td>死靈系</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td>火焰風暴（Fire Storm）</td>
+      <td>塑能系</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td>位面轉換（Plane Shift）</td>
+      <td>咒法系</td>
+      <td>M</td>
+    </tr>
+    <tr>
+      <td>稜彩噴射（Prismatic Spray）</td>
+      <td>塑能系</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td>逆轉重力（Reverse Gravity）</td>
+      <td>變化系</td>
+      <td>C</td>
+    </tr>
+    <tr>
+      <td>傳送術（Teleport）</td>
+      <td>咒法系</td>
+      <td>—</td>
+    </tr>
+  </tbody>
+</table>
+
+#### 8 級術士法術
+
+<table>
+  <thead>
+    <tr>
+      <th>法術</th>
+      <th>學派</th>
+      <th>特殊</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>半位面（Demiplane）</td>
+      <td>咒法系</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td>支配怪物（Dominate Monster）</td>
+      <td>惑控系</td>
+      <td>C</td>
+    </tr>
+    <tr>
+      <td>地震術（Earthquake）</td>
+      <td>變化系</td>
+      <td>C</td>
+    </tr>
+    <tr>
+      <td>燃燒雲（Incendiary Cloud）</td>
+      <td>咒法系</td>
+      <td>C</td>
+    </tr>
+    <tr>
+      <td>律令震懾（Power Word Stun）</td>
+      <td>惑控系</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td>陽炎爆（Sunburst）</td>
+      <td>塑能系</td>
+      <td>—</td>
+    </tr>
+  </tbody>
+</table>
+
+#### 9 級術士法術
+
+<table>
+  <thead>
+    <tr>
+      <th>法術</th>
+      <th>學派</th>
+      <th>特殊</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>傳送門（Gate）</td>
+      <td>咒法系</td>
+      <td>C、M</td>
+    </tr>
+    <tr>
+      <td>流星群（Meteor Swarm）</td>
+      <td>塑能系</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td>律令死亡（Power Word Kill）</td>
+      <td>惑控系</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td>時間停止（Time Stop）</td>
+      <td>變化系</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td>許願術（Wish）</td>
+      <td>咒法系</td>
+      <td>—</td>
+    </tr>
+  </tbody>
+</table>
+
+### 術士子職業：龍裔術法（Draconic Sorcery）
+
+_龍族魔力的氣息_
+
+你與生俱來的魔力源自一頭龍的贈禮。或許是一頭面臨死亡的上古巨龍，將部分魔力遺贈給你或你的先祖；或許你曾從一處浸潤著龍族力量的地點吸收了魔力；又或許你曾接觸過取自龍之寶藏、浸滿龍族力量的寶物；也可能你的血脈中本就有一位龍族先祖。
+
+#### 3 級：龍裔韌性（Draconic Resilience）
+
+你體內的魔力展現出你龍族贈禮的生理特徵。你的生命值上限提升 3 點，並且每當你獲得另一個術士等級時，再提升 1 點。
+
+你的部分身體也覆蓋著如龍鱗般的鱗片。當你未穿著護甲時，你的基礎護甲等級等於 10 加上你的敏捷與魅力調整值。
+
+#### 3 級：龍裔法術（Draconic Spells）
+
+當你達到「龍裔法術」表中指定的術士等級時，你此後永遠準備該表所列的法術。
+
+**龍裔法術**
+
+<table>
+  <thead>
+    <tr>
+      <th>術士等級</th>
+      <th>法術</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>3</td>
+      <td>變身術（Alter Self）、七彩球（Chromatic Orb）、命令術（Command）、巨龍吐息術（Dragon's Breath）</td>
+    </tr>
+    <tr>
+      <td>5</td>
+      <td>恐懼術（Fear）、飛行術（Fly）</td>
+    </tr>
+    <tr>
+      <td>7</td>
+      <td>奧法之眼（Arcane Eye）、魅惑怪物（Charm Monster）</td>
+    </tr>
+    <tr>
+      <td>9</td>
+      <td>傳說知識（Legend Lore）、召喚龍靈（Summon Dragon）</td>
+    </tr>
+  </tbody>
+</table>
+
+#### 6 級：元素親和（Elemental Affinity）
+
+你的龍族魔力與某種和龍有關的傷害類型具有親和力。從以下類型中選擇一種：酸蝕、冷凍、火焰、閃電或毒素。
+
+你對該傷害類型具有抗性，並且當你施放一個造成該類型傷害的法術時，你可以將你的魅力調整值加到該法術的一次傷害骰上。
+
+#### 14 級：龍翼（Dragon Wings）
+
+你可以花費一個附贈動作，使龍族的翅膀出現在你的背後。翅膀持續 1 小時，或直到你收起它們為止（不需動作）。在此期間，你擁有 60 呎的飛行速度。
+
+使用此特性後，除非你花費 3 點術法點數（不需動作）恢復其使用次數，否則直到你完成一次長休前，你不能再次使用。
+
+#### 18 級：巨龍夥伴（Dragon Companion）
+
+你可以不使用材料構成要素施放召喚龍靈（Summon Dragon）。你也可以不消耗法術位施放一次該法術，並在完成一次長休後恢復此能力。
+
+每當你開始施放該法術時，你可以調整它使其不需要專注。如果你這麼做，該次施放的法術持續時間變為 1 分鐘。

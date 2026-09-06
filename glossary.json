@@ -12073,5 +12073,119 @@
     "status": "approved",
     "is_term": true,
     "notes": "盜賊（Rogue）職業特性。"
+  },
+  "Innate Sorcery": {
+    "zh": "先天術法",
+    "status": "approved",
+    "is_term": true,
+    "notes": "術士 1 級特性。"
+  },
+  "Font of Magic": {
+    "zh": "魔力之源",
+    "status": "approved",
+    "is_term": true,
+    "notes": "術士 2 級特性。"
+  },
+  "Sorcerous Restoration": {
+    "zh": "術法回復",
+    "status": "approved",
+    "is_term": true,
+    "notes": "術士 5 級特性。"
+  },
+  "Sorcery Incarnate": {
+    "zh": "術法化身",
+    "status": "approved",
+    "is_term": true,
+    "notes": "術士 7 級特性。"
+  },
+  "Arcane Apotheosis": {
+    "zh": "秘法飛昇",
+    "status": "approved",
+    "is_term": true,
+    "notes": "術士 20 級特性。"
+  },
+  "Arcane Focus": {
+    "zh": "秘法法器",
+    "status": "approved",
+    "is_term": true,
+    "notes": "施法媒介，與泛用的 Focus（法器）區分。"
+  },
+  "Darkvision (spell)": {
+    "zh": "黑暗視覺術",
+    "status": "approved",
+    "is_term": true,
+    "notes": "法術名，與泛用的種族/怪物特徵「黑暗視覺」（Darkvision）分開；bare key 沿用既有作為一般特徵譯名。"
+  },
+  "Draconic Sorcery": {
+    "zh": "龍裔術法",
+    "status": "approved",
+    "is_term": true,
+    "notes": "術士子職業。"
+  },
+  "Draconic Spells": {
+    "zh": "龍裔法術",
+    "status": "approved",
+    "is_term": true,
+    "notes": "龍裔術法子職業特性。"
+  },
+  "Elemental Affinity": {
+    "zh": "元素親和",
+    "status": "approved",
+    "is_term": true,
+    "notes": "龍裔術法子職業特性。"
+  },
+  "Dragon Wings": {
+    "zh": "龍翼",
+    "status": "approved",
+    "is_term": true,
+    "notes": "龍裔術法子職業特性。"
+  },
+  "Dragon Companion": {
+    "zh": "巨龍夥伴",
+    "status": "approved",
+    "is_term": true,
+    "notes": "龍裔術法子職業特性。"
+  },
+  "Boon of Combat Prowess": {
+    "zh": "恩賜：格鬥技藝",
+    "status": "approved",
+    "is_term": true,
+    "notes": "史詩恩賜專長。"
+  },
+  "Boon of Dimensional Travel": {
+    "zh": "恩賜：次元旅行",
+    "status": "approved",
+    "is_term": true,
+    "notes": "史詩恩賜專長。"
+  },
+  "Boon of Fate": {
+    "zh": "恩賜：天命",
+    "status": "approved",
+    "is_term": true,
+    "notes": "史詩恩賜專長。"
+  },
+  "Boon of Irresistible Offense": {
+    "zh": "恩賜：無可抵禦攻勢",
+    "status": "approved",
+    "is_term": true,
+    "notes": "史詩恩賜專長。"
+  },
+  "Boon of Spell Recall": {
+    "zh": "恩賜：法術回溯",
+    "status": "approved",
+    "is_term": true,
+    "notes": "史詩恩賜專長。"
+  },
+  "Boon of the Night Spirit": {
+    "zh": "恩賜：夜魂",
+    "status": "approved",
+    "is_term": true,
+    "notes": "史詩恩賜專長。"
+  },
+  "Boon of Truesight": {
+    "zh": "恩賜：真視",
+    "status": "approved",
+    "is_term": true,
+    "notes": "史詩恩賜專長。"
   }
 }
