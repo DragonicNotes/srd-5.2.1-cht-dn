@@ -13547,5 +13547,16 @@
     "status": "approved",
     "is_term": true,
     "notes": "惡鬼（Oni）動作名。"
+  },
+  "Riposte": {
+    "zh": "反擊",
+    "status": "approved",
+    "is_term": true,
+    "notes": "怪物反應動作名。"
+  },
+  "Pirate Captain": {
+    "zh": "海盜船長",
+    "status": "approved",
+    "is_term": true
   }
 }
