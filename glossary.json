@@ -13535,5 +13535,17 @@
     "zh": "以太行者步",
     "status": "approved",
     "is_term": true
+  },
+  "Regeneration": {
+    "zh": "再生",
+    "status": "approved",
+    "is_term": true,
+    "notes": "怪物特徵。"
+  },
+  "Nightmare Ray": {
+    "zh": "夢魘射線",
+    "status": "approved",
+    "is_term": true,
+    "notes": "惡鬼（Oni）動作名。"
   }
 }
