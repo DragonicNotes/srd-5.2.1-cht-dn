@@ -11743,5 +11743,101 @@
     "status": "approved",
     "is_term": true,
     "notes": "武僧（Monk）職業特性。"
+  },
+  "Lay On Hands": {
+    "zh": "按手療癒",
+    "status": "approved",
+    "is_term": true,
+    "notes": "聖騎士（Paladin）職業特性。"
+  },
+  "Divine Sense": {
+    "zh": "神聖感知",
+    "status": "approved",
+    "is_term": true,
+    "notes": "聖騎士（Paladin）職業特性。"
+  },
+  "Faithful Steed": {
+    "zh": "忠誠坐騎",
+    "status": "approved",
+    "is_term": true,
+    "notes": "聖騎士（Paladin）職業特性。"
+  },
+  "Aura of Protection": {
+    "zh": "守護光環",
+    "status": "approved",
+    "is_term": true,
+    "notes": "聖騎士（Paladin）職業特性。"
+  },
+  "Abjure Foes": {
+    "zh": "驅逐仇敵",
+    "status": "approved",
+    "is_term": true,
+    "notes": "聖騎士（Paladin）職業特性。"
+  },
+  "Aura of Courage": {
+    "zh": "勇氣光環",
+    "status": "approved",
+    "is_term": true,
+    "notes": "聖騎士（Paladin）職業特性。"
+  },
+  "Radiant Strikes": {
+    "zh": "光耀打擊",
+    "status": "approved",
+    "is_term": true,
+    "notes": "聖騎士（Paladin）職業特性。"
+  },
+  "Restoring Touch": {
+    "zh": "復原之觸",
+    "status": "approved",
+    "is_term": true,
+    "notes": "聖騎士（Paladin）職業特性。"
+  },
+  "Aura Expansion": {
+    "zh": "光環擴展",
+    "status": "approved",
+    "is_term": true,
+    "notes": "聖騎士（Paladin）職業特性。"
+  },
+  "Oath of Devotion": {
+    "zh": "忠誠誓約",
+    "status": "approved",
+    "is_term": true,
+    "notes": "聖騎士（Paladin）職業特性。"
+  },
+  "Sacred Weapon": {
+    "zh": "聖武器",
+    "status": "approved",
+    "is_term": true,
+    "notes": "聖騎士（Paladin）職業特性。"
+  },
+  "Aura of Devotion": {
+    "zh": "忠誠光環",
+    "status": "approved",
+    "is_term": true,
+    "notes": "聖騎士（Paladin）職業特性。"
+  },
+  "Smite of Protection": {
+    "zh": "守護打擊",
+    "status": "approved",
+    "is_term": true,
+    "notes": "聖騎士（Paladin）職業特性。"
+  },
+  "Holy Nimbus": {
+    "zh": "聖輝",
+    "status": "approved",
+    "is_term": true,
+    "notes": "聖騎士（Paladin）職業特性。"
+  },
+  "Holy Ward": {
+    "zh": "聖護",
+    "status": "approved",
+    "is_term": true,
+    "notes": "聖騎士（Paladin）職業特性。"
+  },
+  "Sunlight": {
+    "zh": "日光",
+    "status": "approved",
+    "is_term": true,
+    "notes": "聖騎士（Paladin）職業特性。"
   }
 }
