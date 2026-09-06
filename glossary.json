@@ -10536,10 +10536,10 @@
     "notes": "法術名，5.1 未匯入。"
   },
   "Dragon's Breath": {
-    "zh": "巨龍吐息術",
+    "zh": "龍息",
     "status": "approved",
     "is_term": true,
-    "notes": "法術名，5.1 未匯入。"
+    "notes": "半龍動作。"
   },
   "Elementalism": {
     "zh": "元素操控術",
@@ -13121,7 +13121,7 @@
     "zh": "惡臭",
     "status": "approved",
     "is_term": true,
-    "notes": "不死生物常見特徵名。"
+    "notes": "赫祖特徵。"
   },
   "Glabrezu": {
     "zh": "格拉布雷祖",
@@ -13168,7 +13168,8 @@
   "Demonic Restoration": {
     "zh": "惡魔重生",
     "status": "approved",
-    "is_term": true
+    "is_term": true,
+    "notes": "赫祖特徵。"
   },
   "Pummel": {
     "zh": "痛擊",
@@ -13231,5 +13232,71 @@
     "status": "approved",
     "is_term": true,
     "notes": "綠龍吐息武器名稱，比照 Acid/Fire/Lightning Breath 命名模式。"
+  },
+  "Coven Magic": {
+    "zh": "巫團魔法",
+    "status": "approved",
+    "is_term": true,
+    "notes": "巫婆（Hag）特徵，需與至少兩名巫婆盟友相鄰才能使用。"
+  },
+  "Guard Captain": {
+    "zh": "衛兵隊長",
+    "status": "approved",
+    "is_term": true,
+    "notes": "怪物名。"
+  },
+  "Half-Dragon": {
+    "zh": "半龍",
+    "status": "approved",
+    "is_term": true,
+    "notes": "怪物名。"
+  },
+  "Hezrou": {
+    "zh": "赫祖",
+    "status": "approved",
+    "is_term": true,
+    "notes": "怪物名，惡魔（Demon）子類型。"
+  },
+  "Bone Cudgel": {
+    "zh": "骨棍",
+    "status": "approved",
+    "is_term": true,
+    "notes": "石盲蠻族武器動作名。"
+  },
+  "Celestial Restoration": {
+    "zh": "天界復生",
+    "status": "approved",
+    "is_term": true,
+    "notes": "守護娜迦特徵。"
+  },
+  "Poisonous Spittle": {
+    "zh": "毒液噴吐",
+    "status": "approved",
+    "is_term": true,
+    "notes": "守護娜迦動作。"
+  },
+  "Draconic Origin": {
+    "zh": "龍族血源",
+    "status": "approved",
+    "is_term": true,
+    "notes": "半龍特徵。"
+  },
+  "Luring Song": {
+    "zh": "魅惑之歌",
+    "status": "approved",
+    "is_term": true,
+    "notes": "鷹身女妖動作。"
+  },
+  "Tree Club": {
+    "zh": "樹幹棍",
+    "status": "approved",
+    "is_term": true,
+    "notes": "丘巨人武器動作名。"
+  },
+  "Trash Lob": {
+    "zh": "垃圾投擲",
+    "status": "approved",
+    "is_term": true,
+    "notes": "丘巨人動作。"
   }
 }
