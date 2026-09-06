@@ -13086,5 +13086,41 @@
     "status": "approved",
     "is_term": true,
     "notes": "精類（Fey）常見特徵。"
+  },
+  "Fungi": {
+    "zh": "真菌類",
+    "status": "approved",
+    "is_term": true,
+    "notes": "怪物分類標題。"
+  },
+  "Shrieker Fungus": {
+    "zh": "尖叫菇",
+    "status": "approved",
+    "is_term": true,
+    "notes": "怪物名。"
+  },
+  "Violet Fungus": {
+    "zh": "紫色真菌",
+    "status": "approved",
+    "is_term": true,
+    "notes": "怪物名。"
+  },
+  "Suffocating": {
+    "zh": "窒息",
+    "status": "approved",
+    "is_term": true,
+    "notes": "狀態（Condition）。"
+  },
+  "Engulf": {
+    "zh": "吞噬",
+    "status": "approved",
+    "is_term": true,
+    "notes": "泥怪類怪物常見動作名。"
+  },
+  "Stench": {
+    "zh": "惡臭",
+    "status": "approved",
+    "is_term": true,
+    "notes": "不死生物常見特徵名。"
   }
 }
