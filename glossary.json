@@ -13607,5 +13607,39 @@
     "zh": "聖光爆",
     "status": "approved",
     "is_term": true
+  },
+  "Cursed Touch": {
+    "zh": "詛咒之觸",
+    "status": "approved",
+    "is_term": true,
+    "notes": "羅剎（Rakshasa）動作名。"
+  },
+  "Baleful Command": {
+    "zh": "惡意命令",
+    "status": "approved",
+    "is_term": true,
+    "notes": "羅剎動作名。"
+  },
+  "Fiendish Restoration": {
+    "zh": "邪魔重生",
+    "status": "approved",
+    "is_term": true,
+    "notes": "羅剎特徵名。"
+  },
+  "Greater Magic Resistance": {
+    "zh": "高等抗魔性",
+    "status": "approved",
+    "is_term": true
+  },
+  "Scare": {
+    "zh": "驚嚇",
+    "status": "approved",
+    "is_term": true,
+    "notes": "夸西特（Quasit）動作名。"
+  },
+  "Tail Stinger": {
+    "zh": "尾刺",
+    "status": "approved",
+    "is_term": true
   }
 }
