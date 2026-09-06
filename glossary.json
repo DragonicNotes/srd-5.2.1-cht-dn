@@ -13840,5 +13840,11 @@
     "zh": "水體形態",
     "status": "approved",
     "is_term": true
+  },
+  "Prowl": {
+    "zh": "潛獵",
+    "status": "approved",
+    "is_term": true,
+    "notes": "虎人（Weretiger）特有動作。"
   }
 }
