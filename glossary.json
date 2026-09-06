@@ -2617,9 +2617,9 @@
     "notes": "沿用自 5e-srd-v51-md-tc（已審）；匯入時未逐條複核 5.2 機制敘述是否變動，翻譯時如發現與 5.1 不同請更新本條。 分類：spells。"
   },
   "Blindness/Deafness": {
-    "zh": "目盲/耳聾術",
+    "zh": "目盲／耳聾",
     "status": "approved",
-    "notes": "沿用自 5e-srd-v51-md-tc（已審）；匯入時未逐條複核 5.2 機制敘述是否變動，翻譯時如發現與 5.1 不同請更新本條。 分類：spells。"
+    "is_term": true
   },
   "Blink": {
     "zh": "眨眼術",
@@ -11202,5 +11202,141 @@
     "status": "approved",
     "is_term": true,
     "notes": "2024 新增法術，5.1 未匯入。"
+  },
+  "Skill Proficiencies": {
+    "zh": "技能熟練",
+    "status": "approved",
+    "is_term": true
+  },
+  "Weapon Proficiencies": {
+    "zh": "武器熟練",
+    "status": "approved",
+    "is_term": true
+  },
+  "Priest's Pack": {
+    "zh": "祭司包",
+    "status": "approved",
+    "is_term": true
+  },
+  "Spell Slots per Spell Level": {
+    "zh": "各法術等級的法術位",
+    "status": "approved",
+    "is_term": true
+  },
+  "Divine Order": {
+    "zh": "神聖秩序",
+    "status": "approved",
+    "is_term": true,
+    "notes": "牧師（Cleric）1 級特性。"
+  },
+  "Protector": {
+    "zh": "護衛者",
+    "status": "approved",
+    "is_term": true,
+    "notes": "神聖秩序選項。"
+  },
+  "Thaumaturge": {
+    "zh": "奇術師",
+    "status": "approved",
+    "is_term": true,
+    "notes": "神聖秩序選項，與法術 Thaumaturgy（奇術）字源相同。"
+  },
+  "Divine Spark": {
+    "zh": "神聖火花",
+    "status": "approved",
+    "is_term": true,
+    "notes": "牧師引導神力（Channel Divinity）效果。"
+  },
+  "Cleric Subclass": {
+    "zh": "牧師子職業",
+    "status": "approved",
+    "is_term": true
+  },
+  "Sear Undead": {
+    "zh": "灼燒不死",
+    "status": "approved",
+    "is_term": true,
+    "notes": "牧師 5 級特性。"
+  },
+  "Blessed Strikes": {
+    "zh": "蒙福打擊",
+    "status": "approved",
+    "is_term": true,
+    "notes": "牧師 7 級特性，內含 Divine Strike／Potent Spellcasting 兩個選項。"
+  },
+  "Divine Strike": {
+    "zh": "神聖打擊",
+    "status": "approved",
+    "is_term": true,
+    "notes": "蒙福打擊（Blessed Strikes）選項之一。"
+  },
+  "Potent Spellcasting": {
+    "zh": "強效施法",
+    "status": "approved",
+    "is_term": true,
+    "notes": "蒙福打擊（Blessed Strikes）選項之一。"
+  },
+  "Improved Blessed Strikes": {
+    "zh": "進階蒙福打擊",
+    "status": "approved",
+    "is_term": true
+  },
+  "Greater Divine Intervention": {
+    "zh": "強化神聖干預",
+    "status": "approved",
+    "is_term": true
+  },
+  "Multiclass": {
+    "zh": "多重職業",
+    "status": "approved",
+    "is_term": true,
+    "notes": "與 Multiclassing 共用中文。"
+  },
+  "School": {
+    "zh": "系別",
+    "status": "approved",
+    "is_term": true,
+    "notes": "法術學派欄位標題。"
+  },
+  "Life Domain": {
+    "zh": "生命領域",
+    "status": "approved",
+    "is_term": true,
+    "notes": "牧師子職業。"
+  },
+  "Aura of Life": {
+    "zh": "生命光環",
+    "status": "approved",
+    "is_term": true,
+    "notes": "4 級牧師法術。"
+  },
+  "Disciple of Life": {
+    "zh": "生命門徒",
+    "status": "approved",
+    "is_term": true,
+    "notes": "生命領域（Life Domain）3 級特性。"
+  },
+  "Preserve Life": {
+    "zh": "保命",
+    "status": "approved",
+    "is_term": true,
+    "notes": "生命領域 3 級特性。"
+  },
+  "Blessed Healer": {
+    "zh": "蒙福治療者",
+    "status": "approved",
+    "is_term": true,
+    "notes": "生命領域 6 級特性。"
+  },
+  "Supreme Healing": {
+    "zh": "至高治療",
+    "status": "approved",
+    "is_term": true,
+    "notes": "生命領域 17 級特性。"
+  },
+  "Cleric Level": {
+    "zh": "牧師等級",
+    "status": "approved",
+    "is_term": true
   }
 }
