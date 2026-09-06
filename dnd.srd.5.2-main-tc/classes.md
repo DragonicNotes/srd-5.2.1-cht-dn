@@ -3009,3 +3009,1568 @@ _撫平世間傷痛_
 
 當你原本要擲一或多個骰子，以法術或引導神力為一個生物恢復生命值時，不擲這些治療骰；改為每個骰子都使用可能的最大值。舉例來說，你原本要以一個法術為生物恢復 2d6 點生命值，改為恢復 12 點。
 
+## 德魯伊（Druid）
+
+**德魯伊核心特徵**
+
+<table>
+  <tbody>
+    <tr>
+      <td>主要屬性</td>
+      <td>感知</td>
+    </tr>
+    <tr>
+      <td>生命骰</td>
+      <td>每個德魯伊等級一個 d8</td>
+    </tr>
+    <tr>
+      <td>豁免熟練</td>
+      <td>智力與感知</td>
+    </tr>
+    <tr>
+      <td>技能熟練</td>
+      <td>選擇 2 項：馴獸、奧秘、洞悉、醫藥、自然、察覺、宗教或生存</td>
+    </tr>
+    <tr>
+      <td>武器熟練</td>
+      <td>簡易武器</td>
+    </tr>
+    <tr>
+      <td>工具熟練</td>
+      <td>草藥工具組</td>
+    </tr>
+    <tr>
+      <td>護甲訓練</td>
+      <td>輕甲與盾牌</td>
+    </tr>
+    <tr>
+      <td>起始裝備</td>
+      <td>選擇 A 或 B：（A）皮甲、盾牌、鐮刀、德魯伊法器（長棍）、探索者包、草藥工具組，以及 9 GP；或（B）50 GP</td>
+    </tr>
+  </tbody>
+</table>
+
+### 成為德魯伊……
+
+#### 以 1 級角色開始
+
+• 獲得德魯伊核心特徵表中的所有特徵。
+• 獲得德魯伊的 1 級特性，列於德魯伊特性表中。
+
+#### 以多重職業角色開始
+
+• 從德魯伊核心特徵表中獲得以下特徵：生命骰，以及輕甲與盾牌的訓練。
+• 獲得德魯伊的 1 級特性，列於德魯伊特性表中。參閱「角色創建」中的多重職業規則，以判定你可用的法術位。
+
+### 德魯伊職業特性
+
+身為德魯伊，你在達到指定的德魯伊等級時，會獲得以下職業特性。這些特性列於德魯伊特性表中。
+
+**德魯伊特性**
+
+<table>
+  <thead>
+    <tr>
+      <th>等級</th>
+      <th>熟練加值</th>
+      <th>職業特性</th>
+      <th>野性變形</th>
+      <th>戲法</th>
+      <th>準備法術數</th>
+      <th colspan="9">——各法術等級的法術位——</th>
+    </tr>
+    <tr>
+      <th>
+      </th>
+      <th>
+      </th>
+      <th>
+      </th>
+      <th>
+      </th>
+      <th>
+      </th>
+      <th>
+      </th>
+      <th>1</th>
+      <th>2</th>
+      <th>3</th>
+      <th>4</th>
+      <th>5</th>
+      <th>6</th>
+      <th>7</th>
+      <th>8</th>
+      <th>9</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>1</td>
+      <td>+2</td>
+      <td>施法、德魯伊語（Druidic）、原初秩序</td>
+      <td>—</td>
+      <td>2</td>
+      <td>4</td>
+      <td>2</td>
+      <td>—</td>
+      <td>—</td>
+      <td>—</td>
+      <td>—</td>
+      <td>—</td>
+      <td>—</td>
+      <td>—</td>
+      <td>—</td>
+      <td>
+      </td>
+    </tr>
+    <tr>
+      <td>2</td>
+      <td>+2</td>
+      <td>野性變形、野性同伴</td>
+      <td>2</td>
+      <td>2</td>
+      <td>5</td>
+      <td>3</td>
+      <td>—</td>
+      <td>—</td>
+      <td>—</td>
+      <td>—</td>
+      <td>—</td>
+      <td>—</td>
+      <td>—</td>
+      <td>—</td>
+      <td>
+      </td>
+    </tr>
+    <tr>
+      <td>3</td>
+      <td>+2</td>
+      <td>德魯伊子職業</td>
+      <td>2</td>
+      <td>2</td>
+      <td>6</td>
+      <td>4</td>
+      <td>2</td>
+      <td>—</td>
+      <td>—</td>
+      <td>—</td>
+      <td>—</td>
+      <td>—</td>
+      <td>—</td>
+      <td>—</td>
+      <td>
+      </td>
+    </tr>
+    <tr>
+      <td>4</td>
+      <td>+2</td>
+      <td>屬性提升</td>
+      <td>2</td>
+      <td>3</td>
+      <td>7</td>
+      <td>4</td>
+      <td>3</td>
+      <td>—</td>
+      <td>—</td>
+      <td>—</td>
+      <td>—</td>
+      <td>—</td>
+      <td>—</td>
+      <td>—</td>
+      <td>
+      </td>
+    </tr>
+    <tr>
+      <td>5</td>
+      <td>+3</td>
+      <td>野性復甦</td>
+      <td>2</td>
+      <td>3</td>
+      <td>9</td>
+      <td>4</td>
+      <td>3</td>
+      <td>2</td>
+      <td>—</td>
+      <td>—</td>
+      <td>—</td>
+      <td>—</td>
+      <td>—</td>
+      <td>—</td>
+      <td>
+      </td>
+    </tr>
+    <tr>
+      <td>6</td>
+      <td>+3</td>
+      <td>子職業特性</td>
+      <td>3</td>
+      <td>3</td>
+      <td>10</td>
+      <td>4</td>
+      <td>3</td>
+      <td>3</td>
+      <td>—</td>
+      <td>—</td>
+      <td>—</td>
+      <td>—</td>
+      <td>—</td>
+      <td>—</td>
+      <td>
+      </td>
+    </tr>
+    <tr>
+      <td>7</td>
+      <td>+3</td>
+      <td>元素之怒</td>
+      <td>3</td>
+      <td>3</td>
+      <td>11</td>
+      <td>4</td>
+      <td>3</td>
+      <td>3</td>
+      <td>1</td>
+      <td>—</td>
+      <td>—</td>
+      <td>—</td>
+      <td>—</td>
+      <td>—</td>
+      <td>
+      </td>
+    </tr>
+    <tr>
+      <td>8</td>
+      <td>+3</td>
+      <td>屬性提升</td>
+      <td>3</td>
+      <td>3</td>
+      <td>12</td>
+      <td>4</td>
+      <td>3</td>
+      <td>3</td>
+      <td>2</td>
+      <td>—</td>
+      <td>—</td>
+      <td>—</td>
+      <td>—</td>
+      <td>—</td>
+      <td>
+      </td>
+    </tr>
+    <tr>
+      <td>9</td>
+      <td>+4</td>
+      <td>—</td>
+      <td>3</td>
+      <td>3</td>
+      <td>14</td>
+      <td>4</td>
+      <td>3</td>
+      <td>3</td>
+      <td>3</td>
+      <td>1</td>
+      <td>—</td>
+      <td>—</td>
+      <td>—</td>
+      <td>—</td>
+      <td>
+      </td>
+    </tr>
+    <tr>
+      <td>10</td>
+      <td>+4</td>
+      <td>子職業特性</td>
+      <td>3</td>
+      <td>4</td>
+      <td>15</td>
+      <td>4</td>
+      <td>3</td>
+      <td>3</td>
+      <td>3</td>
+      <td>2</td>
+      <td>—</td>
+      <td>—</td>
+      <td>—</td>
+      <td>—</td>
+      <td>
+      </td>
+    </tr>
+    <tr>
+      <td>11</td>
+      <td>+4</td>
+      <td>—</td>
+      <td>3</td>
+      <td>4</td>
+      <td>16</td>
+      <td>4</td>
+      <td>3</td>
+      <td>3</td>
+      <td>3</td>
+      <td>2</td>
+      <td>1</td>
+      <td>—</td>
+      <td>—</td>
+      <td>—</td>
+      <td>
+      </td>
+    </tr>
+    <tr>
+      <td>12</td>
+      <td>+4</td>
+      <td>屬性提升</td>
+      <td>3</td>
+      <td>4</td>
+      <td>16</td>
+      <td>4</td>
+      <td>3</td>
+      <td>3</td>
+      <td>3</td>
+      <td>2</td>
+      <td>1</td>
+      <td>—</td>
+      <td>—</td>
+      <td>—</td>
+      <td>
+      </td>
+    </tr>
+    <tr>
+      <td>13</td>
+      <td>+5</td>
+      <td>—</td>
+      <td>3</td>
+      <td>4</td>
+      <td>17</td>
+      <td>4</td>
+      <td>3</td>
+      <td>3</td>
+      <td>3</td>
+      <td>2</td>
+      <td>1</td>
+      <td>1</td>
+      <td>—</td>
+      <td>—</td>
+      <td>
+      </td>
+    </tr>
+    <tr>
+      <td>14</td>
+      <td>+5</td>
+      <td>子職業特性</td>
+      <td>3</td>
+      <td>4</td>
+      <td>17</td>
+      <td>4</td>
+      <td>3</td>
+      <td>3</td>
+      <td>3</td>
+      <td>2</td>
+      <td>1</td>
+      <td>1</td>
+      <td>—</td>
+      <td>—</td>
+      <td>
+      </td>
+    </tr>
+    <tr>
+      <td>15</td>
+      <td>+5</td>
+      <td>強化元素之怒</td>
+      <td>3</td>
+      <td>4</td>
+      <td>18</td>
+      <td>4</td>
+      <td>3</td>
+      <td>3</td>
+      <td>3</td>
+      <td>2</td>
+      <td>1</td>
+      <td>1</td>
+      <td>1</td>
+      <td>—</td>
+      <td>
+      </td>
+    </tr>
+    <tr>
+      <td>16</td>
+      <td>+5</td>
+      <td>屬性提升</td>
+      <td>3</td>
+      <td>4</td>
+      <td>18</td>
+      <td>4</td>
+      <td>3</td>
+      <td>3</td>
+      <td>3</td>
+      <td>2</td>
+      <td>1</td>
+      <td>1</td>
+      <td>1</td>
+      <td>—</td>
+      <td>
+      </td>
+    </tr>
+    <tr>
+      <td>17</td>
+      <td>+6</td>
+      <td>—</td>
+      <td>4</td>
+      <td>4</td>
+      <td>19</td>
+      <td>4</td>
+      <td>3</td>
+      <td>3</td>
+      <td>3</td>
+      <td>2</td>
+      <td>1</td>
+      <td>1</td>
+      <td>1</td>
+      <td>1</td>
+      <td>
+      </td>
+    </tr>
+    <tr>
+      <td>18</td>
+      <td>+6</td>
+      <td>野獸施法</td>
+      <td>4</td>
+      <td>4</td>
+      <td>20</td>
+      <td>4</td>
+      <td>3</td>
+      <td>3</td>
+      <td>3</td>
+      <td>3</td>
+      <td>1</td>
+      <td>1</td>
+      <td>1</td>
+      <td>1</td>
+      <td>
+      </td>
+    </tr>
+    <tr>
+      <td>19</td>
+      <td>+6</td>
+      <td>史詩恩賜</td>
+      <td>4</td>
+      <td>4</td>
+      <td>21</td>
+      <td>4</td>
+      <td>3</td>
+      <td>3</td>
+      <td>3</td>
+      <td>3</td>
+      <td>2</td>
+      <td>1</td>
+      <td>1</td>
+      <td>1</td>
+      <td>
+      </td>
+    </tr>
+    <tr>
+      <td>20</td>
+      <td>+6</td>
+      <td>大德魯伊</td>
+      <td>4</td>
+      <td>4</td>
+      <td>22</td>
+      <td>4</td>
+      <td>3</td>
+      <td>3</td>
+      <td>3</td>
+      <td>3</td>
+      <td>2</td>
+      <td>2</td>
+      <td>1</td>
+      <td>1</td>
+      <td>
+      </td>
+    </tr>
+  </tbody>
+</table>
+
+#### 1 級：施法
+
+你已透過研究自然界的神祕力量，學會施放法術。施法規則請見「法術」；以下說明如何以這些規則搭配德魯伊法術使用，這些法術列於本職業敘述稍後的德魯伊法術列表中。
+
+_戲法。_ 你從德魯伊法術列表中學會兩個你選擇的戲法。建議選擇德魯伊技藝（Druidcraft）與製造火焰（Produce Flame）。
+
+每當你獲得一個德魯伊等級，你可以將你的其中一個戲法替換成德魯伊法術列表中的另一個戲法。
+
+當你達到德魯伊 4 級與 10 級時，你會從德魯伊法術列表中學會另一個你選擇的戲法，如德魯伊特性表的戲法欄所示。
+
+_法術位。_ 德魯伊特性表顯示你可用來施放 1 級以上法術的法術位數量。你在完成一次長休後，會恢復所有已消耗的法術位。
+
+_準備的 1 級以上法術。_ 你準備一份 1 級以上法術的列表，作為你能以此特性施放的法術。首先，從德魯伊法術列表中選擇四個 1 級法術。建議選擇馴獸術（Animal Friendship）、治療傷口（Cure Wounds）、精靈之火（Faerie Fire）與雷鳴波（Thunderwave）。
+
+隨著你獲得德魯伊等級，你列表上的法術數量會增加，如德魯伊特性表的準備法術數欄所示。每當這個數字增加時，從德魯伊法術列表中選擇額外的法術，直到你列表上的法術數量與表中的數字相符。所選法術的等級必須是你擁有法術位的等級。舉例來說，如果你是 3 級德魯伊，你準備的法術列表可以包含任意組合的六個 1 級與 2 級法術。
+
+如果其他德魯伊特性給予你永遠準備的法術，這些法術不會計入你能以此特性準備的法術數量，但在其他方面，這些法術仍視為你的德魯伊法術。
+
+_更換準備的法術。_ 每當你完成一次長休，你可以更改你準備的法術列表，將其中任何法術替換成你有法術位可以施放的其他德魯伊法術。
+
+_施法屬性。_ 感知是你施放德魯伊法術時的施法屬性。
+
+_施法法器。_ 你可以使用德魯伊法器作為你德魯伊法術的施法法器。
+
+#### 1 級：德魯伊語（Druidic）
+
+你學會德魯伊語，也就是德魯伊之間的祕密語言。在學習這門古老語言的同時，你也解鎖了與動物溝通的魔法；你視為永遠準備與動物交談（Speak with Animals）法術。
+
+你可以使用德魯伊語留下隱藏訊息。你和其他懂得德魯伊語的人會自動發現這類訊息。其他人則需要通過一次 DC 15 的智力（調查）檢定才能發現訊息的存在，但沒有魔法輔助就無法解讀內容。
+
+#### 1 級：原初秩序（Primal Order）
+
+你已將自己奉獻給以下神聖職責之一，由你選擇。
+
+_博識者（Magician）。_ 你從德魯伊法術列表中多學會一個戲法。此外，你與自然的神祕聯繫，讓你在智力（奧秘或自然）檢定上獲得加值。此加值等同於你的感知調整值（最低加值為 +1）。
+
+_守衛者（Warden）。_ 你曾接受戰鬥訓練，獲得軍用武器的熟練，以及中甲的訓練。
+
+#### 2 級：野性變形（Wild Shape）
+
+自然之力讓你能化身為動物的形態。你可以花費一個附贈動作，變形成你已為此特性學會的一種野獸形態（見下方「已知形態」）。你會維持該形態達數個小時，時數等於你德魯伊等級的一半，或直到你再次使用野性變形、陷入失能狀態或死亡為止。你也可以花費一個附贈動作提前脫離該形態。
+
+_使用次數。_ 你可以使用野性變形兩次。你在完成一次短休後恢復一次已用次數，並在完成一次長休後恢復所有已用次數。
+
+當你達到特定德魯伊等級時，你會獲得額外的使用次數，如德魯伊特性表的野性變形欄所示。
+
+_已知形態。_ 你為此特性學會四種野獸形態，從最高挑戰等級為 1/4 且沒有飛行速度的野獸數據欄中選擇（見「怪物」中的「動物」一節以取得數據欄選項）。建議選擇**老鼠**、**騎乘馬**、**蜘蛛**與**狼**。每當你完成一次長休，你可以將你已知的其中一種形態替換成另一種符合資格的形態。
+
+當你達到特定德魯伊等級時，你已知形態的數量以及這些形態的最高挑戰等級會增加，如野獸形態表所示。此外，從 8 級開始，你可以採用具有飛行速度的形態。
+
+在選擇已知形態時，如果地下城主允許，你可以在其他資料來源中尋找符合資格的野獸。
+
+**野獸形態**
+
+<table>
+  <thead>
+    <tr>
+      <th>德魯伊等級</th>
+      <th>已知形態</th>
+      <th>最高挑戰等級</th>
+      <th>飛行速度</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>2</td>
+      <td>4</td>
+      <td>1/4</td>
+      <td>否</td>
+    </tr>
+    <tr>
+      <td>4</td>
+      <td>6</td>
+      <td>1/2</td>
+      <td>否</td>
+    </tr>
+    <tr>
+      <td>8</td>
+      <td>8</td>
+      <td>1</td>
+      <td>是</td>
+    </tr>
+  </tbody>
+</table>
+
+**變形期間的規則。** 在形態中時，你保留自己的人格、記憶與說話能力，並適用以下規則：
+
+**暫時生命值。** 當你採用一種野性變形形態時，你獲得等同於你德魯伊等級點數的暫時生命值。
+
+**遊戲數值。** 你的遊戲數值會被野獸的數據欄取代，但你保留自己的生物類型、生命值、生命骰、智力、感知與魅力值、職業特性、語言與專長。你也保留自己的技能與豁免熟練，並以自己的熟練加值計算，此外還會獲得該生物的熟練。如果野獸數據欄中的某項技能或豁免調整值高於你自己的，則使用數據欄中的數值。
+
+**無法施法。** 你不能施放法術，但變形不會中斷你的專注，也不會以其他方式干擾你已經施放的法術。
+
+**物品。** 你操作物品的能力由該形態的肢體決定，而非你自己的肢體。此外，你可以選擇讓你的裝備掉落在你所在的空間、融入你的新形態，或由新形態穿戴。穿戴的裝備正常運作，但地下城主會根據該生物的體型與形狀，判斷新形態穿戴某件裝備是否合理。你的裝備不會改變大小或形狀以配合新形態，任何新形態無法穿戴的裝備必須掉落到地面，或與該形態融合。與形態融合的裝備在你處於該形態期間沒有作用。
+
+#### 2 級：野性同伴（Wild Companion）
+
+你可以召喚一個化身為動物形態的自然之靈來協助你。你可以花費一個施法動作，消耗一個法術位或一次野性變形的使用次數，施放尋獲魔寵（Find Familiar）法術，且不需要材料構成要素。
+
+以此方式施放該法術時，該魔寵是精類生物，並在你完成一次長休後消失。
+
+#### 3 級：德魯伊子職業（Druid Subclass）
+
+你獲得一個你選擇的德魯伊子職業。大地環（Circle of the Land）子職業詳述於本職業敘述之後。子職業是一種專精，會在特定德魯伊等級賦予你特性。在你職業生涯的其餘時間裡，你會獲得所有等於或低於你德魯伊等級的子職業特性。
+
+#### 4 級：屬性提升（Ability Score Improvement）
+
+你獲得屬性提升專長（見「專長」），或另一個你符合資格的專長。你在德魯伊 8 級、12 級與 16 級時，會再次獲得此特性。
+
+#### 5 級：野性復甦（Wild Resurgence）
+
+在你的每個回合中一次，如果你沒有剩餘的野性變形使用次數，你可以消耗一個法術位（不需動作）來讓自己獲得一次使用次數。
+
+此外，你可以消耗一次野性變形的使用次數（不需動作），來讓自己獲得一個 1 級法術位，但在你完成一次長休之前，你不能再次這麼做。
+
+#### 7 級：元素之怒（Elemental Fury）
+
+元素之力在你體內流動。你獲得以下選項之一，由你選擇。
+
+_強效施法（Potent Spellcasting）。_ 將你的感知調整值加到你以任何德魯伊戲法造成的傷害上。
+
+_原初打擊（Primal Strike）。_ 在你的每個回合中一次，當你以武器攻擊擲骰或處於野性變形中的野獸形態攻擊命中一個生物時，你可以使目標額外受到 1d8 點冷凍、火焰、閃電或雷鳴傷害（命中時選擇）。
+
+#### 15 級：強化元素之怒（Improved Elemental Fury）
+
+你為元素之怒選擇的選項變得更加強大，詳述如下。
+
+_強效施法。_ 當你施放射程為 10 呎以上的德魯伊戲法時，該法術的射程增加 300 呎。
+
+_原初打擊。_ 你原初打擊的額外傷害提升為 2d8。
+
+#### 18 級：野獸施法（Beast Spells）
+
+在使用野性變形期間，你可以在野獸形態下施放法術，但任何具有指定花費的材料構成要素，或會消耗其材料構成要素的法術除外。
+
+#### 19 級：史詩恩賜（Epic Boon）
+
+你獲得一個史詩恩賜專長（見「專長」），或另一個你符合資格的專長。建議選擇恩賜：次元旅行（Boon of Dimensional Travel）。
+
+#### 20 級：大德魯伊（Archdruid）
+
+自然的生機在你體內不斷綻放，賦予你以下益處。
+
+_常青野性變形（Evergreen Wild Shape）。_ 每當你擲先攻，且沒有剩餘的野性變形使用次數時，你恢復一次已用的野性變形使用次數。
+
+_自然施法者（Nature Magician）。_ 你可以將野性變形的使用次數轉換成一個法術位（不需動作）。選擇你若干個未使用的野性變形次數，將它們轉換成單一法術位，每次使用貢獻 2 個法術等級。舉例來說，如果你轉換兩次野性變形使用次數，你會產生一個 4 級法術位。使用此益處後，直到你完成一次長休前，你不能再次這麼做。
+
+_長壽（Longevity）。_ 你所運使的原初魔法讓你老化得更緩慢。每經過十年，你的身體只會老化一年。
+
+### 德魯伊法術列表
+
+本節列出德魯伊法術列表。這些法術依法術等級排列，並在各等級中按字母順序排列，同時列出每個法術的魔法學派。在特殊欄中，_C_ 代表該法術需要專注，_R_ 代表它是儀式，_M_ 代表它需要特定的材料構成要素。
+
+#### 戲法（0 級德魯伊法術）
+
+<table>
+  <thead>
+    <tr>
+      <th>法術</th>
+      <th>學派</th>
+      <th>特殊</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>德魯伊技藝（Druidcraft）</td>
+      <td>變化系</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td>元素操控術（Elementalism）</td>
+      <td>變化系</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td>指引術（Guidance）</td>
+      <td>預言系</td>
+      <td>C</td>
+    </tr>
+    <tr>
+      <td>修復術（Mending）</td>
+      <td>變化系</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td>傳話術（Message）</td>
+      <td>變化系</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td>毒液噴濺（Poison Spray）</td>
+      <td>死靈系</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td>製造火焰（Produce Flame）</td>
+      <td>咒法系</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td>抗性術（Resistance (spell)）</td>
+      <td>防護系</td>
+      <td>C</td>
+    </tr>
+    <tr>
+      <td>魔化棍棒（Shillelagh）</td>
+      <td>變化系</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td>苟延殘喘（Spare the Dying）</td>
+      <td>死靈系</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td>星芒微光（Starry Wisp）</td>
+      <td>塑能系</td>
+      <td>—</td>
+    </tr>
+  </tbody>
+</table>
+
+#### 1 級德魯伊法術
+
+<table>
+  <thead>
+    <tr>
+      <th>法術</th>
+      <th>學派</th>
+      <th>特殊</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>馴獸術（Animal Friendship）</td>
+      <td>惑控系</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td>魅惑人類（Charm Person）</td>
+      <td>惑控系</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td>創造或消滅水（Create or Destroy Water）</td>
+      <td>變化系</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td>治療傷口（Cure Wounds）</td>
+      <td>防護系</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td>探測魔法（Detect Magic）</td>
+      <td>預言系</td>
+      <td>C, R</td>
+    </tr>
+    <tr>
+      <td>探測毒素與疾病（Detect Poison and Disease）</td>
+      <td>預言系</td>
+      <td>C, R</td>
+    </tr>
+    <tr>
+      <td>纏繞術（Entangle）</td>
+      <td>咒法系</td>
+      <td>C</td>
+    </tr>
+    <tr>
+      <td>精靈之火（Faerie Fire）</td>
+      <td>塑能系</td>
+      <td>C</td>
+    </tr>
+    <tr>
+      <td>迷霧術（Fog Cloud）</td>
+      <td>咒法系</td>
+      <td>C</td>
+    </tr>
+    <tr>
+      <td>恩賜漿果（Goodberry）</td>
+      <td>咒法系</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td>療癒真言（Healing Word）</td>
+      <td>防護系</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td>冰錐術（Ice Knife）</td>
+      <td>咒法系</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td>跳躍術（Jump）</td>
+      <td>變化系</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td>大步疾行（Longstrider）</td>
+      <td>變化系</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td>防護善惡（Protection from Evil and Good）</td>
+      <td>防護系</td>
+      <td>C, M</td>
+    </tr>
+    <tr>
+      <td>淨化飲食（Purify Food and Drink）</td>
+      <td>變化系</td>
+      <td>R</td>
+    </tr>
+    <tr>
+      <td>與動物交談（Speak with Animals）</td>
+      <td>預言系</td>
+      <td>R</td>
+    </tr>
+    <tr>
+      <td>雷鳴波（Thunderwave）</td>
+      <td>塑能系</td>
+      <td>—</td>
+    </tr>
+  </tbody>
+</table>
+
+#### 2 級德魯伊法術
+
+<table>
+  <thead>
+    <tr>
+      <th>法術</th>
+      <th>學派</th>
+      <th>特殊</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>援助術（Aid）</td>
+      <td>防護系</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td>動物使者（Animal Messenger）</td>
+      <td>惑控系</td>
+      <td>R</td>
+    </tr>
+    <tr>
+      <td>占卜術（Augury）</td>
+      <td>預言系</td>
+      <td>R, M</td>
+    </tr>
+    <tr>
+      <td>樹膚術（Barkskin）</td>
+      <td>變化系</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td>恆常火焰（Continual Flame）</td>
+      <td>塑能系</td>
+      <td>M</td>
+    </tr>
+    <tr>
+      <td>黑暗視覺（Darkvision）</td>
+      <td>變化系</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td>增強屬性（Enhance Ability）</td>
+      <td>變化系</td>
+      <td>C</td>
+    </tr>
+    <tr>
+      <td>巨化/縮小（Enlarge/Reduce）</td>
+      <td>變化系</td>
+      <td>C</td>
+    </tr>
+    <tr>
+      <td>尋找陷阱（Find Traps）</td>
+      <td>預言系</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td>火焰之刃（Flame Blade）</td>
+      <td>塑能系</td>
+      <td>C</td>
+    </tr>
+    <tr>
+      <td>燃燒球（Flaming Sphere）</td>
+      <td>塑能系</td>
+      <td>C</td>
+    </tr>
+    <tr>
+      <td>陣風術（Gust of Wind）</td>
+      <td>塑能系</td>
+      <td>C</td>
+    </tr>
+    <tr>
+      <td>灼熱金屬（Heat Metal）</td>
+      <td>變化系</td>
+      <td>C</td>
+    </tr>
+    <tr>
+      <td>定身術（Hold Person）</td>
+      <td>惑控系</td>
+      <td>C</td>
+    </tr>
+    <tr>
+      <td>次級復原術（Lesser Restoration）</td>
+      <td>防護系</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td>定位動植物（Locate Animals or Plants）</td>
+      <td>預言系</td>
+      <td>R</td>
+    </tr>
+    <tr>
+      <td>定位物品（Locate Object）</td>
+      <td>預言系</td>
+      <td>C</td>
+    </tr>
+    <tr>
+      <td>月光束（Moonbeam）</td>
+      <td>塑能系</td>
+      <td>C</td>
+    </tr>
+    <tr>
+      <td>無痕潛行（Pass without Trace）</td>
+      <td>防護系</td>
+      <td>C</td>
+    </tr>
+    <tr>
+      <td>防護毒素（Protection from Poison）</td>
+      <td>防護系</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td>尖刺生長（Spike Growth）</td>
+      <td>變化系</td>
+      <td>C</td>
+    </tr>
+  </tbody>
+</table>
+
+#### 3 級德魯伊法術
+
+<table>
+  <thead>
+    <tr>
+      <th>法術</th>
+      <th>學派</th>
+      <th>特殊</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>招喚閃電（Call Lightning）</td>
+      <td>咒法系</td>
+      <td>C</td>
+    </tr>
+    <tr>
+      <td>招喚野獸（Conjure Animals）</td>
+      <td>咒法系</td>
+      <td>C</td>
+    </tr>
+    <tr>
+      <td>日光術（Daylight）</td>
+      <td>塑能系</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td>驅散魔法（Dispel Magic）</td>
+      <td>防護系</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td>融入岩石（Meld into Stone）</td>
+      <td>變化系</td>
+      <td>R</td>
+    </tr>
+    <tr>
+      <td>植物生長（Plant Growth）</td>
+      <td>變化系</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td>防護能量（Protection from Energy）</td>
+      <td>防護系</td>
+      <td>C</td>
+    </tr>
+    <tr>
+      <td>復甦術（Revivify）</td>
+      <td>死靈系</td>
+      <td>M</td>
+    </tr>
+    <tr>
+      <td>凍雨風暴（Sleet Storm）</td>
+      <td>咒法系</td>
+      <td>C</td>
+    </tr>
+    <tr>
+      <td>與植物交談（Speak with Plants）</td>
+      <td>變化系</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td>水下呼吸（Water Breathing）</td>
+      <td>變化系</td>
+      <td>R</td>
+    </tr>
+    <tr>
+      <td>水上行走（Water Walk）</td>
+      <td>變化系</td>
+      <td>R</td>
+    </tr>
+    <tr>
+      <td>風牆術（Wind Wall）</td>
+      <td>塑能系</td>
+      <td>C</td>
+    </tr>
+  </tbody>
+</table>
+
+#### 4 級德魯伊法術
+
+<table>
+  <thead>
+    <tr>
+      <th>法術</th>
+      <th>學派</th>
+      <th>特殊</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>枯萎術（Blight）</td>
+      <td>死靈系</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td>魅惑怪物（Charm Monster）</td>
+      <td>惑控系</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td>混亂術（Confusion）</td>
+      <td>惑控系</td>
+      <td>C</td>
+    </tr>
+    <tr>
+      <td>招喚次級元素生物（Conjure Minor Elementals）</td>
+      <td>咒法系</td>
+      <td>C</td>
+    </tr>
+    <tr>
+      <td>招喚林地生物（Conjure Woodland Beings）</td>
+      <td>咒法系</td>
+      <td>C</td>
+    </tr>
+    <tr>
+      <td>操控水流（Control Water）</td>
+      <td>變化系</td>
+      <td>C</td>
+    </tr>
+    <tr>
+      <td>預言術（Divination (spell)）</td>
+      <td>預言系</td>
+      <td>R, M</td>
+    </tr>
+    <tr>
+      <td>支配野獸（Dominate Beast）</td>
+      <td>惑控系</td>
+      <td>C</td>
+    </tr>
+    <tr>
+      <td>火焰護盾（Fire Shield）</td>
+      <td>塑能系</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td>自由行動（Freedom of Movement）</td>
+      <td>防護系</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td>巨蟲術（Giant Insect）</td>
+      <td>咒法系</td>
+      <td>C</td>
+    </tr>
+    <tr>
+      <td>幻境地形（Hallucinatory Terrain）</td>
+      <td>幻術系</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td>冰雹風暴（Ice Storm）</td>
+      <td>塑能系</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td>定位生物（Locate Creature）</td>
+      <td>預言系</td>
+      <td>C</td>
+    </tr>
+    <tr>
+      <td>變形術（Polymorph）</td>
+      <td>變化系</td>
+      <td>C</td>
+    </tr>
+    <tr>
+      <td>石形術（Stone Shape）</td>
+      <td>變化系</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td>石膚術（Stoneskin）</td>
+      <td>變化系</td>
+      <td>C, M</td>
+    </tr>
+    <tr>
+      <td>火牆術（Wall of Fire）</td>
+      <td>塑能系</td>
+      <td>C</td>
+    </tr>
+  </tbody>
+</table>
+
+#### 5 級德魯伊法術
+
+<table>
+  <thead>
+    <tr>
+      <th>法術</th>
+      <th>學派</th>
+      <th>特殊</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>抗生外殼（Antilife Shell）</td>
+      <td>防護系</td>
+      <td>C</td>
+    </tr>
+    <tr>
+      <td>喚醒術（Awaken）</td>
+      <td>變化系</td>
+      <td>M</td>
+    </tr>
+    <tr>
+      <td>自然交流（Commune with Nature）</td>
+      <td>預言系</td>
+      <td>R</td>
+    </tr>
+    <tr>
+      <td>錐形寒冰（Cone of Cold）</td>
+      <td>塑能系</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td>招喚元素生物（Conjure Elemental）</td>
+      <td>咒法系</td>
+      <td>C</td>
+    </tr>
+    <tr>
+      <td>疫病術（Contagion）</td>
+      <td>死靈系</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td>魔誓術（Geas）</td>
+      <td>惑控系</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td>高等復原術（Greater Restoration）</td>
+      <td>防護系</td>
+      <td>M</td>
+    </tr>
+    <tr>
+      <td>蟲群肆虐（Insect Plague）</td>
+      <td>咒法系</td>
+      <td>C</td>
+    </tr>
+    <tr>
+      <td>群體治療傷口（Mass Cure Wounds）</td>
+      <td>防護系</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td>位面束縛（Planar Binding）</td>
+      <td>防護系</td>
+      <td>M</td>
+    </tr>
+    <tr>
+      <td>轉生術（Reincarnate）</td>
+      <td>死靈系</td>
+      <td>M</td>
+    </tr>
+    <tr>
+      <td>探知術（Scrying）</td>
+      <td>預言系</td>
+      <td>C, M</td>
+    </tr>
+    <tr>
+      <td>樹閒步（Tree Stride）</td>
+      <td>咒法系</td>
+      <td>C</td>
+    </tr>
+    <tr>
+      <td>石牆術（Wall of Stone）</td>
+      <td>塑能系</td>
+      <td>C</td>
+    </tr>
+  </tbody>
+</table>
+
+#### 6 級德魯伊法術
+
+<table>
+  <thead>
+    <tr>
+      <th>法術</th>
+      <th>學派</th>
+      <th>特殊</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>招喚精類生物（Conjure Fey）</td>
+      <td>咒法系</td>
+      <td>C</td>
+    </tr>
+    <tr>
+      <td>尋徑術（Find the Path）</td>
+      <td>預言系</td>
+      <td>C, M</td>
+    </tr>
+    <tr>
+      <td>石化術（Flesh to Stone）</td>
+      <td>變化系</td>
+      <td>C</td>
+    </tr>
+    <tr>
+      <td>療癒術（Heal）</td>
+      <td>防護系</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td>英雄盛宴（Heroes' Feast）</td>
+      <td>咒法系</td>
+      <td>M</td>
+    </tr>
+    <tr>
+      <td>移動大地（Move Earth）</td>
+      <td>變化系</td>
+      <td>C</td>
+    </tr>
+    <tr>
+      <td>陽光束（Sunbeam）</td>
+      <td>塑能系</td>
+      <td>C</td>
+    </tr>
+    <tr>
+      <td>植物傳送（Transport via Plants）</td>
+      <td>咒法系</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td>荊棘之牆（Wall of Thorns）</td>
+      <td>咒法系</td>
+      <td>C</td>
+    </tr>
+    <tr>
+      <td>御風而行（Wind Walk）</td>
+      <td>變化系</td>
+      <td>—</td>
+    </tr>
+  </tbody>
+</table>
+
+#### 7 級德魯伊法術
+
+<table>
+  <thead>
+    <tr>
+      <th>法術</th>
+      <th>學派</th>
+      <th>特殊</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>火焰風暴（Fire Storm）</td>
+      <td>塑能系</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td>奧法幻境（Mirage Arcane）</td>
+      <td>幻術系</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td>位面轉換（Plane Shift）</td>
+      <td>咒法系</td>
+      <td>M</td>
+    </tr>
+    <tr>
+      <td>再生術（Regenerate）</td>
+      <td>變化系</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td>逆轉重力（Reverse Gravity）</td>
+      <td>變化系</td>
+      <td>C</td>
+    </tr>
+    <tr>
+      <td>符文術（Symbol）</td>
+      <td>防護系</td>
+      <td>M</td>
+    </tr>
+  </tbody>
+</table>
+
+#### 8 級德魯伊法術
+
+<table>
+  <thead>
+    <tr>
+      <th>法術</th>
+      <th>學派</th>
+      <th>特殊</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>野獸變形術（Animal Shapes）</td>
+      <td>變化系</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td>厭惡/親近術（Antipathy/Sympathy）</td>
+      <td>惑控系</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td>惑亂（Befuddlement）</td>
+      <td>惑控系</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td>操控天氣（Control Weather）</td>
+      <td>變化系</td>
+      <td>C</td>
+    </tr>
+    <tr>
+      <td>地震術（Earthquake）</td>
+      <td>變化系</td>
+      <td>C</td>
+    </tr>
+    <tr>
+      <td>燃燒雲（Incendiary Cloud）</td>
+      <td>咒法系</td>
+      <td>C</td>
+    </tr>
+    <tr>
+      <td>陽炎爆（Sunburst）</td>
+      <td>塑能系</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td>海嘯術（Tsunami）</td>
+      <td>咒法系</td>
+      <td>C</td>
+    </tr>
+  </tbody>
+</table>
+
+#### 9 級德魯伊法術
+
+<table>
+  <thead>
+    <tr>
+      <th>法術</th>
+      <th>學派</th>
+      <th>特殊</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>先知術（Foresight）</td>
+      <td>預言系</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td>變化形體（Shapechange）</td>
+      <td>變化系</td>
+      <td>C, M</td>
+    </tr>
+    <tr>
+      <td>復仇風暴（Storm of Vengeance）</td>
+      <td>咒法系</td>
+      <td>C</td>
+    </tr>
+    <tr>
+      <td>真實復活（True Resurrection）</td>
+      <td>死靈系</td>
+      <td>M</td>
+    </tr>
+  </tbody>
+</table>
+
+### 德魯伊子職業：大地環（Circle of the Land）
+
+_慶頌與自然世界的連結_
+
+大地環由守護古老知識與儀式的神祕主義者與賢者組成。這些德魯伊會在神聖的樹林或立石圍成的圓圈中集會，以德魯伊語低語原初的祕密。環中最有智慧的成員則擔任其社群的大祭司。
+
+#### 3 級：大地環法術（Circle of the Land Spells）
+
+每當你完成一次長休，選擇一種地形：乾旱、極地、溫帶或熱帶。查閱下方對應所選類型的表格；你視為準備了表中列出、等於或低於你德魯伊等級的法術。
+
+**乾旱之地**
+
+<table>
+  <thead>
+    <tr>
+      <th>德魯伊等級</th>
+      <th>環法術</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>3</td>
+      <td>模糊影像（Blur）、燃燒之手（Burning Hands）、火焰箭（Fire Bolt）</td>
+    </tr>
+    <tr>
+      <td>5</td>
+      <td>火球術（Fireball）</td>
+    </tr>
+    <tr>
+      <td>7</td>
+      <td>枯萎術（Blight）</td>
+    </tr>
+    <tr>
+      <td>9</td>
+      <td>石牆術（Wall of Stone）</td>
+    </tr>
+  </tbody>
+</table>
+
+**極地**
+
+<table>
+  <thead>
+    <tr>
+      <th>德魯伊等級</th>
+      <th>環法術</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>3</td>
+      <td>迷霧術（Fog Cloud）、定身術（Hold Person）、冰霜射線（Ray of Frost）</td>
+    </tr>
+    <tr>
+      <td>5</td>
+      <td>凍雨風暴（Sleet Storm）</td>
+    </tr>
+    <tr>
+      <td>7</td>
+      <td>冰雹風暴（Ice Storm）</td>
+    </tr>
+    <tr>
+      <td>9</td>
+      <td>錐形寒冰（Cone of Cold）</td>
+    </tr>
+  </tbody>
+</table>
+
+**溫帶之地**
+
+<table>
+  <thead>
+    <tr>
+      <th>德魯伊等級</th>
+      <th>環法術</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>3</td>
+      <td>迷霧步（Misty Step）、電擊之觸（Shocking Grasp）、睡眠術（Sleep）</td>
+    </tr>
+    <tr>
+      <td>5</td>
+      <td>閃電束（Lightning Bolt）</td>
+    </tr>
+    <tr>
+      <td>7</td>
+      <td>自由行動（Freedom of Movement）</td>
+    </tr>
+    <tr>
+      <td>9</td>
+      <td>樹閒步（Tree Stride）</td>
+    </tr>
+  </tbody>
+</table>
+
+**熱帶之地**
+
+<table>
+  <thead>
+    <tr>
+      <th>德魯伊等級</th>
+      <th>環法術</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>3</td>
+      <td>酸液飛濺（Acid Splash）、染病射線（Ray of Sickness）、蛛網術（Web）</td>
+    </tr>
+    <tr>
+      <td>5</td>
+      <td>惡臭雲霧（Stinking Cloud）</td>
+    </tr>
+    <tr>
+      <td>7</td>
+      <td>變形術（Polymorph）</td>
+    </tr>
+    <tr>
+      <td>9</td>
+      <td>蟲群肆虐（Insect Plague）</td>
+    </tr>
+  </tbody>
+</table>
+
+#### 3 級：大地援助（Land's Aid）
+
+作為施法動作，你可以消耗一次野性變形的使用次數，並選擇你自身 60 呎內的一個點。賦予生機的花朵與奪命的荊棘會在該點為中心、半徑 10 呎的球體範圍內短暫出現。範圍內每個你選擇的生物都必須進行一次體質豁免，對抗你的法術豁免 DC，豁免失敗會受到 2d6 點死靈傷害，豁免成功則只受到一半傷害。範圍內一個你選擇的生物恢復 2d6 點生命值。
+
+當你達到德魯伊 10 級（3d6）與 14 級（4d6）時，此傷害與治療量會提升 1d6。
+
+#### 6 級：自然恢復（Natural Recovery）
+
+你可以施放一個你已從大地環法術特性準備的 1 級以上法術，且不消耗法術位，之後你必須完成一次長休才能再次這麼做。
+
+此外，當你完成一次短休時，你可以選擇恢復已消耗的法術位。這些法術位的等級總和不能超過你德魯伊等級的一半（無條件進位），且其中任何一個都不能是 6 級以上。舉例來說，如果你是 6 級德魯伊，你最多可以恢復三個等級的法術位總量。你可以恢復一個 3 級法術位、一個 2 級加一個 1 級法術位，或三個 1 級法術位。以此特性恢復法術位後，直到你完成一次長休前，你不能再次這麼做。
+
+#### 10 級：自然守護（Nature's Ward）
+
+你免疫中毒狀態，並對與你目前所選地形（見大地環法術特性）相關的一種傷害類型具有抗性，如自然守護表所示。
+
+**自然守護**
+
+<table>
+  <thead>
+    <tr>
+      <th>地形類型</th>
+      <th>抗性</th>
+      <th>地形類型</th>
+      <th>抗性</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>乾旱</td>
+      <td>火焰</td>
+      <td>溫帶</td>
+      <td>閃電</td>
+    </tr>
+    <tr>
+      <td>極地</td>
+      <td>冷凍</td>
+      <td>熱帶</td>
+      <td>毒素</td>
+    </tr>
+  </tbody>
+</table>
+
+#### 14 級：自然聖所（Nature's Sanctuary）
+
+作為施法動作，你可以消耗一次野性變形的使用次數，使幽靈般的樹木與藤蔓在你自身 120 呎內、地面上一個 15 呎立方體範圍內出現。它們會持續存在 1 分鐘，或直到你陷入失能狀態或死亡為止。你與你的盟友在該範圍內時擁有半掩蔽，且你的盟友在此期間也會獲得你自然守護特性目前提供的抗性。
+
+作為附贈動作，你可以將該立方體移動至你自身 120 呎內地面上的任何一點，距離最多 60 呎。

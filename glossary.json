@@ -11338,5 +11338,150 @@
     "zh": "牧師等級",
     "status": "approved",
     "is_term": true
+  },
+  "Ice Knife": {
+    "zh": "冰錐術",
+    "status": "approved",
+    "is_term": true,
+    "notes": "法術名，2024 新增，5.1 未匯入。"
+  },
+  "Primal Order": {
+    "zh": "原初秩序",
+    "status": "approved",
+    "is_term": true,
+    "notes": "德魯伊 1 級特性。"
+  },
+  "Wild Companion": {
+    "zh": "野性同伴",
+    "status": "approved",
+    "is_term": true,
+    "notes": "德魯伊特性。"
+  },
+  "Druid Subclass": {
+    "zh": "德魯伊子職業",
+    "status": "approved",
+    "is_term": true
+  },
+  "Wild Resurgence": {
+    "zh": "野性復甦",
+    "status": "approved",
+    "is_term": true,
+    "notes": "德魯伊特性。"
+  },
+  "Elemental Fury": {
+    "zh": "元素之怒",
+    "status": "approved",
+    "is_term": true,
+    "notes": "德魯伊特性。"
+  },
+  "Improved Elemental Fury": {
+    "zh": "強化元素之怒",
+    "status": "approved",
+    "is_term": true,
+    "notes": "德魯伊特性。"
+  },
+  "Beast Spells": {
+    "zh": "野獸施法",
+    "status": "approved",
+    "is_term": true,
+    "notes": "德魯伊特性。"
+  },
+  "Circle of the Land": {
+    "zh": "大地環",
+    "status": "approved",
+    "is_term": true,
+    "notes": "德魯伊子職業。"
+  },
+  "Land's Aid": {
+    "zh": "大地援助",
+    "status": "approved",
+    "is_term": true,
+    "notes": "大地環特性。"
+  },
+  "Natural Recovery": {
+    "zh": "自然恢復",
+    "status": "approved",
+    "is_term": true,
+    "notes": "大地環特性。"
+  },
+  "Nature's Ward": {
+    "zh": "自然守護",
+    "status": "approved",
+    "is_term": true,
+    "notes": "大地環特性。"
+  },
+  "Nature's Sanctuary": {
+    "zh": "自然聖所",
+    "status": "approved",
+    "is_term": true,
+    "notes": "大地環特性。"
+  },
+  "Magician": {
+    "zh": "博識者",
+    "status": "approved",
+    "is_term": true,
+    "notes": "德魯伊原初秩序選項；刻意不用「法師」以免與 Wizard 混淆。"
+  },
+  "Warden": {
+    "zh": "守衛者",
+    "status": "approved",
+    "is_term": true,
+    "notes": "德魯伊原初秩序選項。"
+  },
+  "Evergreen Wild Shape": {
+    "zh": "常青野性變形",
+    "status": "approved",
+    "is_term": true,
+    "notes": "大德魯伊特性。"
+  },
+  "Nature Magician": {
+    "zh": "自然施法者",
+    "status": "approved",
+    "is_term": true,
+    "notes": "大德魯伊特性；刻意不用「法師」以免與 Wizard 混淆。"
+  },
+  "Longevity": {
+    "zh": "長壽",
+    "status": "approved",
+    "is_term": true,
+    "notes": "大德魯伊特性。"
+  },
+  "Primal Strike": {
+    "zh": "原初打擊",
+    "status": "approved",
+    "is_term": true,
+    "notes": "元素之怒選項。"
+  },
+  "Known Forms": {
+    "zh": "已知形態",
+    "status": "approved",
+    "is_term": true,
+    "notes": "野性變形相關詞彙。"
+  },
+  "Beast Shapes": {
+    "zh": "野獸形態",
+    "status": "approved",
+    "is_term": true
+  },
+  "Core Druid Traits": {
+    "zh": "德魯伊核心特徵",
+    "status": "approved",
+    "is_term": true,
+    "notes": "各職業皆有對應的「Core [職業] Traits」表格標題。"
+  },
+  "Druidic Focus": {
+    "zh": "德魯伊法器",
+    "status": "approved",
+    "is_term": true
+  },
+  "Tool Proficiencies": {
+    "zh": "工具熟練",
+    "status": "approved",
+    "is_term": true
+  },
+  "Spellcasting Ability": {
+    "zh": "施法屬性",
+    "status": "approved",
+    "is_term": true
   }
 }
