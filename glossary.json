@@ -1016,11 +1016,6 @@
     "status": "approved",
     "notes": "沿用自 5e-srd-v51-md-tc（已審）；匯入時未逐條複核 5.2 機制敘述是否變動，翻譯時如發現與 5.1 不同請更新本條。"
   },
-  "Primordial (language)": {
-    "zh": "元始語",
-    "status": "approved",
-    "notes": "沿用自 5e-srd-v51-md-tc（已審）；匯入時未逐條複核 5.2 機制敘述是否變動，翻譯時如發現與 5.1 不同請更新本條。"
-  },
   "Sylvan (language)": {
     "zh": "妖精語",
     "status": "approved",
@@ -13333,5 +13328,53 @@
     "status": "approved",
     "is_term": true,
     "notes": "飛行速度附註（Fly Speed (hover)）。"
+  },
+  "Kobold Warrior": {
+    "zh": "狗頭人戰士",
+    "status": "approved",
+    "is_term": true,
+    "notes": "怪物名。"
+  },
+  "Fling": {
+    "zh": "投擲",
+    "status": "approved",
+    "is_term": true,
+    "notes": "克拉肯（Kraken）動作。"
+  },
+  "Lightning Strike": {
+    "zh": "閃電打擊",
+    "status": "approved",
+    "is_term": true,
+    "notes": "克拉肯動作，與法術類技能區分。"
+  },
+  "Storm Bolt": {
+    "zh": "風暴箭",
+    "status": "approved",
+    "is_term": true,
+    "notes": "克拉肯傳奇動作。"
+  },
+  "Toxic Ink": {
+    "zh": "毒墨",
+    "status": "approved",
+    "is_term": true,
+    "notes": "克拉肯傳奇動作。"
+  },
+  "Corrupting Touch": {
+    "zh": "腐化之觸",
+    "status": "approved",
+    "is_term": true,
+    "notes": "拉米亞（Lamia）動作。"
+  },
+  "Titan": {
+    "zh": "泰坦",
+    "status": "approved",
+    "is_term": true,
+    "notes": "生物類別標籤（Monstrosity (Titan)）。"
+  },
+  "Lemure": {
+    "zh": "勒姆爾",
+    "status": "approved",
+    "is_term": true,
+    "notes": "怪物名，最低階魔鬼。"
   }
 }
