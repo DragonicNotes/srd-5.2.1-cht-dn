@@ -13038,5 +13038,29 @@
     "status": "approved",
     "is_term": true,
     "notes": "天界生物常見附贈動作。"
+  },
+  "Crawling Claw": {
+    "zh": "爬行之爪",
+    "status": "approved",
+    "is_term": true,
+    "notes": "不死生物名。"
+  },
+  "Cultist Fanatic": {
+    "zh": "邪教狂信者",
+    "status": "approved",
+    "is_term": true,
+    "notes": "怪物名。"
+  },
+  "Deva": {
+    "zh": "迪瓦天使",
+    "status": "approved",
+    "is_term": true,
+    "notes": "天界生物名。"
+  },
+  "Genie": {
+    "zh": "精怪",
+    "status": "approved",
+    "is_term": true,
+    "notes": "元素位面生物類別標籤（Djinni/Efreeti/Marid/Dao 等）。"
   }
 }
