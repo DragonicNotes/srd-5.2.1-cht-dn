@@ -13824,5 +13824,21 @@
     "status": "approved",
     "is_term": true,
     "notes": "NPC 數據欄名。"
+  },
+  "Tusk": {
+    "zh": "獠牙",
+    "status": "approved",
+    "is_term": true
+  },
+  "Lycanthrope": {
+    "zh": "狼人化生物",
+    "status": "approved",
+    "is_term": true,
+    "notes": "生物子類型（括注於 Monstrosity 之後）。"
+  },
+  "Water Form": {
+    "zh": "水體形態",
+    "status": "approved",
+    "is_term": true
   }
 }
