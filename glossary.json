@@ -12847,5 +12847,42 @@
     "status": "approved",
     "is_term": true,
     "notes": "骨魔（Bone Devil）攻擊名稱。"
+  },
+  "Chaotic Good": {
+    "zh": "混亂善良",
+    "status": "approved",
+    "is_term": true,
+    "notes": "陣營。"
+  },
+  "Damage Vulnerabilities": {
+    "zh": "易傷",
+    "status": "approved",
+    "is_term": true,
+    "notes": "怪物數據欄欄位。"
+  },
+  "Fire Breath": {
+    "zh": "火焰吐息",
+    "status": "approved",
+    "is_term": true
+  },
+  "Sleep Breath": {
+    "zh": "睡眠吐息",
+    "status": "approved",
+    "is_term": true
+  },
+  "Repulsion Breath": {
+    "zh": "排斥吐息",
+    "status": "approved",
+    "is_term": true
+  },
+  "Blazing Light": {
+    "zh": "熾焰光芒",
+    "status": "approved",
+    "is_term": true
+  },
+  "Scorching Sands": {
+    "zh": "灼熱流沙",
+    "status": "approved",
+    "is_term": true
   }
 }
