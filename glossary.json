@@ -11953,5 +11953,125 @@
     "status": "approved",
     "is_term": true,
     "notes": "遊俠（Ranger）職業特性。"
+  },
+  "Steady Aim": {
+    "zh": "穩定瞄準",
+    "status": "approved",
+    "is_term": true,
+    "notes": "盜賊（Rogue）職業特性。"
+  },
+  "Cunning Strike": {
+    "zh": "詭詐打擊",
+    "status": "approved",
+    "is_term": true,
+    "notes": "盜賊（Rogue）職業特性。"
+  },
+  "Improved Cunning Strike": {
+    "zh": "精進詭詐打擊",
+    "status": "approved",
+    "is_term": true,
+    "notes": "盜賊（Rogue）職業特性。"
+  },
+  "Devious Strikes": {
+    "zh": "陰險打擊",
+    "status": "approved",
+    "is_term": true,
+    "notes": "盜賊（Rogue）職業特性。"
+  },
+  "Slippery Mind": {
+    "zh": "難以捉摸之心",
+    "status": "approved",
+    "is_term": true,
+    "notes": "盜賊（Rogue）職業特性。"
+  },
+  "Elusive": {
+    "zh": "靈活迴避",
+    "status": "approved",
+    "is_term": true,
+    "notes": "盜賊（Rogue）職業特性。"
+  },
+  "Stroke of Luck": {
+    "zh": "幸運降臨",
+    "status": "approved",
+    "is_term": true,
+    "notes": "盜賊（Rogue）職業特性。"
+  },
+  "Thief": {
+    "zh": "飛賊",
+    "status": "approved",
+    "is_term": true,
+    "notes": "盜賊（Rogue）職業特性。"
+  },
+  "Fast Hands": {
+    "zh": "快手",
+    "status": "approved",
+    "is_term": true,
+    "notes": "盜賊（Rogue）職業特性。"
+  },
+  "Second-Story Work": {
+    "zh": "高處作業",
+    "status": "approved",
+    "is_term": true,
+    "notes": "盜賊（Rogue）職業特性。"
+  },
+  "Supreme Sneak": {
+    "zh": "潛行大師",
+    "status": "approved",
+    "is_term": true,
+    "notes": "盜賊（Rogue）職業特性。"
+  },
+  "Thief's Reflexes": {
+    "zh": "飛賊反射",
+    "status": "approved",
+    "is_term": true,
+    "notes": "盜賊（Rogue）職業特性。"
+  },
+  "Climber": {
+    "zh": "攀爬好手",
+    "status": "approved",
+    "is_term": true,
+    "notes": "盜賊（Rogue）職業特性。"
+  },
+  "Stealth Attack": {
+    "zh": "隱匿攻擊",
+    "status": "approved",
+    "is_term": true,
+    "notes": "盜賊（Rogue）職業特性。"
+  },
+  "Daze": {
+    "zh": "眩暈",
+    "status": "approved",
+    "is_term": true,
+    "notes": "盜賊（Rogue）職業特性。"
+  },
+  "Knock Out": {
+    "zh": "擊昏",
+    "status": "approved",
+    "is_term": true,
+    "notes": "盜賊（Rogue）職業特性。"
+  },
+  "Obscure": {
+    "zh": "遮蔽",
+    "status": "approved",
+    "is_term": true,
+    "notes": "盜賊（Rogue）職業特性。"
+  },
+  "Trip": {
+    "zh": "絆倒",
+    "status": "approved",
+    "is_term": true,
+    "notes": "盜賊（Rogue）職業特性。"
+  },
+  "Withdraw": {
+    "zh": "撤退",
+    "status": "approved",
+    "is_term": true,
+    "notes": "盜賊（Rogue）職業特性。"
+  },
+  "Burglar's Pack": {
+    "zh": "盜賊包",
+    "status": "approved",
+    "is_term": true,
+    "notes": "盜賊（Rogue）職業特性。"
   }
 }
