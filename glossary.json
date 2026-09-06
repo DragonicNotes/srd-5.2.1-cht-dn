@@ -11839,5 +11839,119 @@
     "status": "approved",
     "is_term": true,
     "notes": "聖騎士（Paladin）職業特性。"
+  },
+  "Deft Explorer": {
+    "zh": "靈巧探索者",
+    "status": "approved",
+    "is_term": true,
+    "notes": "遊俠（Ranger）職業特性。"
+  },
+  "Druidic Warrior": {
+    "zh": "德魯伊武者",
+    "status": "approved",
+    "is_term": true,
+    "notes": "遊俠（Ranger）職業特性。"
+  },
+  "Roving": {
+    "zh": "漫遊",
+    "status": "approved",
+    "is_term": true,
+    "notes": "遊俠（Ranger）職業特性。"
+  },
+  "Tireless": {
+    "zh": "不倦",
+    "status": "approved",
+    "is_term": true,
+    "notes": "遊俠（Ranger）職業特性。"
+  },
+  "Relentless Hunter": {
+    "zh": "不屈獵人",
+    "status": "approved",
+    "is_term": true,
+    "notes": "遊俠（Ranger）職業特性。"
+  },
+  "Nature's Veil": {
+    "zh": "自然帷幕",
+    "status": "approved",
+    "is_term": true,
+    "notes": "遊俠（Ranger）職業特性。"
+  },
+  "Precise Hunter": {
+    "zh": "精準獵人",
+    "status": "approved",
+    "is_term": true,
+    "notes": "遊俠（Ranger）職業特性。"
+  },
+  "Feral Senses": {
+    "zh": "野性感官",
+    "status": "approved",
+    "is_term": true,
+    "notes": "遊俠（Ranger）職業特性。"
+  },
+  "Foe Slayer": {
+    "zh": "屠敵者",
+    "status": "approved",
+    "is_term": true,
+    "notes": "遊俠（Ranger）職業特性。"
+  },
+  "Hunter": {
+    "zh": "獵人",
+    "status": "approved",
+    "is_term": true,
+    "notes": "遊俠（Ranger）職業特性。"
+  },
+  "Hunter's Lore": {
+    "zh": "獵人學識",
+    "status": "approved",
+    "is_term": true,
+    "notes": "遊俠（Ranger）職業特性。"
+  },
+  "Hunter's Prey": {
+    "zh": "獵人的獵物",
+    "status": "approved",
+    "is_term": true,
+    "notes": "遊俠（Ranger）職業特性。"
+  },
+  "Colossus Slayer": {
+    "zh": "巨獸殺手",
+    "status": "approved",
+    "is_term": true,
+    "notes": "遊俠（Ranger）職業特性。"
+  },
+  "Horde Breaker": {
+    "zh": "破群者",
+    "status": "approved",
+    "is_term": true,
+    "notes": "遊俠（Ranger）職業特性。"
+  },
+  "Defensive Tactics": {
+    "zh": "防禦戰術",
+    "status": "approved",
+    "is_term": true,
+    "notes": "遊俠（Ranger）職業特性。"
+  },
+  "Escape the Horde": {
+    "zh": "脫離群敵",
+    "status": "approved",
+    "is_term": true,
+    "notes": "遊俠（Ranger）職業特性。"
+  },
+  "Multiattack Defense": {
+    "zh": "多重攻擊防禦",
+    "status": "approved",
+    "is_term": true,
+    "notes": "遊俠（Ranger）職業特性。"
+  },
+  "Superior Hunter's Prey": {
+    "zh": "超凡獵人的獵物",
+    "status": "approved",
+    "is_term": true,
+    "notes": "遊俠（Ranger）職業特性。"
+  },
+  "Superior Hunter's Defense": {
+    "zh": "超凡獵人的防禦",
+    "status": "approved",
+    "is_term": true,
+    "notes": "遊俠（Ranger）職業特性。"
   }
 }

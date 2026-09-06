@@ -5530,3 +5530,319 @@ _聖護（Holy Ward）。_ 當你被迫因邪魔或不死生物而進行豁免�
 _光耀傷害。_ 每當一個敵人在光環內開始其回合時，該生物受到等同於你魅力調整值加上熟練加值的光耀傷害。
 
 _日光（Sunlight）。_ 光環中充滿了如同日光一般的明亮光線。
+
+## 遊俠（Ranger）
+
+**遊俠核心特徵**
+
+<table>
+  <tbody>
+    <tr>
+      <td>主要屬性</td>
+      <td>敏捷與感知</td>
+    </tr>
+    <tr>
+      <td>生命骰</td>
+      <td>每個遊俠等級 1 個 d10</td>
+    </tr>
+    <tr>
+      <td>豁免熟練</td>
+      <td>力量與敏捷</td>
+    </tr>
+    <tr>
+      <td>技能熟練</td>
+      <td>選擇 3 項：馴獸、運動、洞悉、調查、自然、察覺、隱匿或生存</td>
+    </tr>
+    <tr>
+      <td>武器熟練</td>
+      <td>簡易武器與軍用武器</td>
+    </tr>
+    <tr>
+      <td>護甲訓練</td>
+      <td>輕甲與中甲，以及盾牌</td>
+    </tr>
+    <tr>
+      <td>起始裝備</td>
+      <td>選擇 A 或 B：（A）鉚釘皮甲、彎刀、短劍、長弓、箭 20 支、箭袋、德魯伊法器（一枝檞寄生嫩枝）、探險者背包，以及 7 GP；或（B）150 GP</td>
+    </tr>
+  </tbody>
+</table>
+
+### 成為遊俠……
+
+#### 作為 1 級角色
+
+- 獲得「遊俠核心特徵」表中的所有特徵。
+- 獲得遊俠的 1 級特性，列於「遊俠特性」表中。
+
+#### 作為多重職業角色
+
+- 從「遊俠核心特徵」表中獲得以下特徵：生命骰、軍用武器熟練、從遊俠的技能列表中選擇一項技能熟練，以及輕甲、中甲與盾牌訓練。
+- 獲得遊俠的 1 級特性，列於「遊俠特性」表中。關於你可用的法術位數量，請參閱「角色創建」中的多重職業規則。
+
+### 遊俠職業特性
+
+身為遊俠，你在達到指定的遊俠等級時，會獲得以下職業特性。這些特性列於「遊俠特性」表中。
+
+**遊俠特性**
+
+<table>
+  <thead>
+    <tr>
+      <th>等級</th>
+      <th>熟練加值</th>
+      <th>職業特性</th>
+      <th>宿敵</th>
+      <th>已準備法術</th>
+      <th colspan="5">——各法術等級的法術位——</th>
+    </tr>
+    <tr>
+      <th></th><th></th><th></th><th></th><th></th>
+      <th>1</th><th>2</th><th>3</th><th>4</th><th>5</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr><td>1</td><td>+2</td><td>施法、宿敵、武器精通</td><td>2</td><td>2</td><td>2</td><td>—</td><td>—</td><td>—</td><td>—</td></tr>
+    <tr><td>2</td><td>+2</td><td>靈巧探索者、戰鬥風格</td><td>2</td><td>3</td><td>2</td><td>—</td><td>—</td><td>—</td><td>—</td></tr>
+    <tr><td>3</td><td>+2</td><td>遊俠子職業</td><td>2</td><td>4</td><td>3</td><td>—</td><td>—</td><td>—</td><td>—</td></tr>
+    <tr><td>4</td><td>+2</td><td>屬性提升</td><td>2</td><td>5</td><td>3</td><td>—</td><td>—</td><td>—</td><td>—</td></tr>
+    <tr><td>5</td><td>+3</td><td>額外攻擊</td><td>3</td><td>6</td><td>4</td><td>2</td><td>—</td><td>—</td><td>—</td></tr>
+    <tr><td>6</td><td>+3</td><td>漫遊</td><td>3</td><td>6</td><td>4</td><td>2</td><td>—</td><td>—</td><td>—</td></tr>
+    <tr><td>7</td><td>+3</td><td>子職業特性</td><td>3</td><td>7</td><td>4</td><td>3</td><td>—</td><td>—</td><td>—</td></tr>
+    <tr><td>8</td><td>+3</td><td>屬性提升</td><td>3</td><td>7</td><td>4</td><td>3</td><td>—</td><td>—</td><td>—</td></tr>
+    <tr><td>9</td><td>+4</td><td>專精</td><td>4</td><td>9</td><td>4</td><td>3</td><td>2</td><td>—</td><td>—</td></tr>
+    <tr><td>10</td><td>+4</td><td>不倦</td><td>4</td><td>9</td><td>4</td><td>3</td><td>2</td><td>—</td><td>—</td></tr>
+    <tr><td>11</td><td>+4</td><td>子職業特性</td><td>4</td><td>10</td><td>4</td><td>3</td><td>3</td><td>—</td><td>—</td></tr>
+    <tr><td>12</td><td>+4</td><td>屬性提升</td><td>4</td><td>10</td><td>4</td><td>3</td><td>3</td><td>—</td><td>—</td></tr>
+    <tr><td>13</td><td>+5</td><td>不屈獵人</td><td>5</td><td>11</td><td>4</td><td>3</td><td>3</td><td>1</td><td>—</td></tr>
+    <tr><td>14</td><td>+5</td><td>自然帷幕</td><td>5</td><td>11</td><td>4</td><td>3</td><td>3</td><td>1</td><td>—</td></tr>
+    <tr><td>15</td><td>+5</td><td>子職業特性</td><td>5</td><td>12</td><td>4</td><td>3</td><td>3</td><td>2</td><td>—</td></tr>
+    <tr><td>16</td><td>+5</td><td>屬性提升</td><td>5</td><td>12</td><td>4</td><td>3</td><td>3</td><td>2</td><td>—</td></tr>
+    <tr><td>17</td><td>+6</td><td>精準獵人</td><td>6</td><td>14</td><td>4</td><td>3</td><td>3</td><td>3</td><td>1</td></tr>
+    <tr><td>18</td><td>+6</td><td>野性感官</td><td>6</td><td>14</td><td>4</td><td>3</td><td>3</td><td>3</td><td>1</td></tr>
+    <tr><td>19</td><td>+6</td><td>史詩恩賜</td><td>6</td><td>15</td><td>4</td><td>3</td><td>3</td><td>3</td><td>2</td></tr>
+    <tr><td>20</td><td>+6</td><td>屠敵者</td><td>6</td><td>15</td><td>4</td><td>3</td><td>3</td><td>3</td><td>2</td></tr>
+  </tbody>
+</table>
+
+#### 1 級：施法
+
+你已學會引導自然的魔法本質來施放法術。施法規則見「法術」。以下內容詳述你如何以此特性運用那些規則來施放遊俠法術，這些法術列於本職業敘述稍後的遊俠法術列表中。
+
+_法術位。_ 「遊俠特性」表顯示你有多少法術位可用來施放 1 級以上的法術。你在完成一次長休後恢復所有已消耗的法術位。
+
+_已準備的 1 級以上法術。_ 你準備一份可用此特性施放的 1 級以上法術清單。一開始，選擇兩個 1 級遊俠法術。建議選擇治療傷口（Cure Wounds）與纏繞打擊（Ensnaring Strike）。
+
+你清單上的法術數量會隨著你獲得遊俠等級而增加，如「遊俠特性」表的已準備法術欄所示。每當該數量增加時，選擇額外的遊俠法術，直到清單上的法術數量符合「遊俠特性」表中的數字為止。所選法術的等級必須是你擁有對應法術位的等級。舉例來說，如果你是 5 級遊俠，你已準備的法術清單可以包含任意組合的六個 1 級或 2 級遊俠法術。
+
+如果另一項遊俠特性賦予你視為永遠準備的法術，這些法術不計入此特性能準備的法術數量，但在其他方面仍視為你的遊俠法術。
+
+_更換已準備的法術。_ 每當你完成一次長休，你可以將清單上的一個法術替換成另一個你擁有對應法術位的遊俠法術。
+
+_施法屬性。_ 感知是你施放遊俠法術時的施法屬性。
+
+_施法媒介。_ 你可以使用德魯伊法器作為遊俠法術的施法媒介。
+
+#### 1 級：宿敵（Favored Enemy）
+
+你視為永遠準備獵人印記（Hunter's Mark）法術。你可以不消耗法術位施放它兩次，並在完成一次長休後恢復此能力所有已用次數。
+
+當你達到特定遊俠等級時，你能不消耗法術位施放此法術的次數會增加，如「遊俠特性」表的宿敵欄所示。
+
+#### 1 級：武器精通
+
+你的武器訓練，讓你能對兩種你擁有熟練的武器使用其精通特性，例如長弓與短劍。
+
+每當你完成一次長休，你可以更換所選的武器種類。舉例來說，你可以改用彎刀與長劍的精通特性。
+
+#### 2 級：靈巧探索者（Deft Explorer）
+
+由於你的遊歷經驗，你獲得以下益處。
+
+_專精。_ 選擇你尚未擁有專精的一項技能熟練。你在該技能上獲得專精。
+
+_語言。_ 你從「角色創建」的語言表中，學會兩種你選擇的語言。
+
+#### 2 級：戰鬥風格
+
+你獲得一個你選擇的戰鬥風格專長（見「專長」）。你可以不選擇那些專長，改為選擇以下選項。
+
+_德魯伊武者（Druidic Warrior）。_ 你學會兩個你選擇的德魯伊戲法（德魯伊法術列表見德魯伊職業章節）。建議選擇指引術（Guidance）與星火術（Starry Wisp）。所選戲法對你而言視為遊俠法術，且感知是你施放它們時的施法屬性。每當你獲得遊俠等級時，你可以將其中一個戲法替換成另一個德魯伊戲法。
+
+#### 3 級：遊俠子職業
+
+你獲得一個你選擇的遊俠子職業。獵人子職業詳述於本職業敘述之後。子職業是一種專精化，會在特定遊俠等級賦予你特性。在你往後的生涯中，你會獲得你的子職業中等同於或低於你遊俠等級的每一項特性。
+
+#### 4 級：屬性提升
+
+你獲得屬性提升專長（見「專長」），或另一個你符合資格的專長。你在遊俠 8、12 與 16 級時再次獲得此特性。
+
+#### 5 級：額外攻擊
+
+每當你在自己的回合中採取攻擊動作時，你可以攻擊兩次而非一次。
+
+#### 6 級：漫遊（Roving）
+
+只要你未穿著重甲，你的速度就提升 10 呎。你也擁有等同於你速度的攀爬速度與游泳速度。
+
+#### 9 級：專精
+
+選擇兩項你尚未擁有專精的技能熟練。你在這些技能上獲得專精。
+
+#### 10 級：不倦（Tireless）
+
+原初之力現在協助你在旅途中維持體力，賦予你以下益處。
+
+_暫時生命值。_ 你可以花費一個施法動作，賦予自己等同於 1d8 加上你感知調整值（最少 1 點）的暫時生命值。你可以使用此動作的次數等於你的感知調整值（最少一次），並在完成一次長休後恢復所有已用次數。
+
+_減少力竭。_ 每當你完成一次短休，你的力竭等級（如果有的話）就減少 1 級。
+
+#### 13 級：不屈獵人（Relentless Hunter）
+
+受到傷害不會打斷你對獵人印記的專注。
+
+#### 14 級：自然帷幕（Nature's Veil）
+
+你召喚自然之靈以魔法隱藏自己。你可以花費一個附贈動作，使自己獲得隱形狀態，直到你下一回合結束為止。你可以使用此特性的次數等於你的感知調整值（最少一次），並在完成一次長休後恢復所有已用次數。
+
+#### 17 級：精準獵人（Precise Hunter）
+
+你對當前被你的獵人印記標記的生物進行攻擊擲骰時，具有優勢。
+
+#### 18 級：野性感官（Feral Senses）
+
+你與自然力量的聯繫，賦予你感知範圍 30 呎的盲視。
+
+#### 19 級：史詩恩賜
+
+你獲得一個史詩恩賜專長（見「專長」），或另一個你符合資格的專長。建議選擇次元旅行恩賜。
+
+#### 20 級：屠敵者（Foe Slayer）
+
+你的獵人印記的傷害骰是 d10，而非 d6。
+
+### 遊俠法術列表
+
+本節列出遊俠法術列表。這些法術依法術等級分組，再依字母順序排列，並列出每個法術的魔法學派。在特殊欄中，_C_ 表示該法術需要專注，_R_ 表示它是儀式法術，_M_ 表示它需要特定的材料構成要素。
+
+#### 1 級遊俠法術
+
+<table>
+  <thead><tr><th>法術</th><th>學派</th><th>特殊</th></tr></thead>
+  <tbody>
+    <tr><td>警報術（Alarm）</td><td>防護系</td><td>R</td></tr>
+    <tr><td>馴獸術（Animal Friendship）</td><td>惑控系</td><td>—</td></tr>
+    <tr><td>治療傷口（Cure Wounds）</td><td>防護系</td><td>—</td></tr>
+    <tr><td>探測魔法（Detect Magic）</td><td>預言系</td><td>C、R</td></tr>
+    <tr><td>探測毒素與疾病（Detect Poison and Disease）</td><td>預言系</td><td>C、R</td></tr>
+    <tr><td>纏繞打擊（Ensnaring Strike）</td><td>咒法系</td><td>C</td></tr>
+    <tr><td>纏繞術（Entangle）</td><td>咒法系</td><td>C</td></tr>
+    <tr><td>迷霧術（Fog Cloud）</td><td>咒法系</td><td>C</td></tr>
+    <tr><td>恩賜漿果（Goodberry）</td><td>咒法系</td><td>—</td></tr>
+    <tr><td>獵人印記（Hunter's Mark）</td><td>預言系</td><td>C</td></tr>
+    <tr><td>跳躍術（Jump）</td><td>變化系</td><td>—</td></tr>
+    <tr><td>大步疾行（Longstrider）</td><td>變化系</td><td>—</td></tr>
+    <tr><td>與動物交談（Speak with Animals）</td><td>預言系</td><td>R</td></tr>
+  </tbody>
+</table>
+
+#### 2 級遊俠法術
+
+<table>
+  <thead><tr><th>法術</th><th>學派</th><th>特殊</th></tr></thead>
+  <tbody>
+    <tr><td>援助術（Aid）</td><td>防護系</td><td>—</td></tr>
+    <tr><td>動物使者（Animal Messenger）</td><td>惑控系</td><td>R</td></tr>
+    <tr><td>樹膚術（Barkskin）</td><td>變化系</td><td>—</td></tr>
+    <tr><td>黑暗視覺（Darkvision）</td><td>變化系</td><td>—</td></tr>
+    <tr><td>增強屬性（Enhance Ability）</td><td>變化系</td><td>C</td></tr>
+    <tr><td>尋找陷阱（Find Traps）</td><td>預言系</td><td>—</td></tr>
+    <tr><td>陣風術（Gust of Wind）</td><td>塑能系</td><td>C</td></tr>
+    <tr><td>次級復原術（Lesser Restoration）</td><td>防護系</td><td>—</td></tr>
+    <tr><td>定位動植物（Locate Animals or Plants）</td><td>預言系</td><td>R</td></tr>
+    <tr><td>定位物品（Locate Object）</td><td>預言系</td><td>C</td></tr>
+    <tr><td>魔法武器（Magic Weapon）</td><td>變化系</td><td>—</td></tr>
+    <tr><td>無痕潛行（Pass without Trace）</td><td>防護系</td><td>C</td></tr>
+    <tr><td>防護毒素（Protection from Poison）</td><td>防護系</td><td>—</td></tr>
+    <tr><td>沉默術（Silence）</td><td>幻術系</td><td>C、R</td></tr>
+    <tr><td>尖刺生長（Spike Growth）</td><td>變化系</td><td>C</td></tr>
+  </tbody>
+</table>
+
+#### 3 級遊俠法術
+
+<table>
+  <thead><tr><th>法術</th><th>學派</th><th>特殊</th></tr></thead>
+  <tbody>
+    <tr><td>招喚野獸（Conjure Animals）</td><td>咒法系</td><td>C</td></tr>
+    <tr><td>日光術（Daylight）</td><td>塑能系</td><td>—</td></tr>
+    <tr><td>驅散魔法（Dispel Magic）</td><td>防護系</td><td>—</td></tr>
+    <tr><td>融入岩石（Meld into Stone）</td><td>變化系</td><td>R</td></tr>
+    <tr><td>反探測術（Nondetection）</td><td>防護系</td><td>M</td></tr>
+    <tr><td>植物生長（Plant Growth）</td><td>變化系</td><td>—</td></tr>
+    <tr><td>防護能量（Protection from Energy）</td><td>防護系</td><td>C</td></tr>
+    <tr><td>復甦術（Revivify）</td><td>死靈系</td><td>M</td></tr>
+    <tr><td>與植物交談（Speak with Plants）</td><td>變化系</td><td>—</td></tr>
+    <tr><td>水下呼吸（Water Breathing）</td><td>變化系</td><td>R</td></tr>
+    <tr><td>水上行走（Water Walk）</td><td>變化系</td><td>R</td></tr>
+    <tr><td>風牆術（Wind Wall）</td><td>塑能系</td><td>C</td></tr>
+  </tbody>
+</table>
+
+#### 4 級遊俠法術
+
+<table>
+  <thead><tr><th>法術</th><th>學派</th><th>特殊</th></tr></thead>
+  <tbody>
+    <tr><td>招喚林地生物（Conjure Woodland Beings）</td><td>咒法系</td><td>C</td></tr>
+    <tr><td>支配野獸（Dominate Beast）</td><td>惑控系</td><td>C</td></tr>
+    <tr><td>自由行動（Freedom of Movement）</td><td>防護系</td><td>—</td></tr>
+    <tr><td>定位生物（Locate Creature）</td><td>預言系</td><td>C</td></tr>
+    <tr><td>石膚術（Stoneskin）</td><td>變化系</td><td>C、M</td></tr>
+  </tbody>
+</table>
+
+#### 5 級遊俠法術
+
+<table>
+  <thead><tr><th>法術</th><th>學派</th><th>特殊</th></tr></thead>
+  <tbody>
+    <tr><td>自然交流（Commune with Nature）</td><td>預言系</td><td>R</td></tr>
+    <tr><td>高等復原術（Greater Restoration）</td><td>防護系</td><td>M</td></tr>
+    <tr><td>樹閒步（Tree Stride）</td><td>咒法系</td><td>C</td></tr>
+  </tbody>
+</table>
+
+### 遊俠子職業：獵人（Hunter）
+
+_保護自然與人民免於毀滅_
+
+你在荒野及其他地方追蹤獵物，運用身為獵人的能力，保護自然與人民免受意圖毀滅它們的力量侵害。
+
+#### 3 級：獵人學識（Hunter's Lore）
+
+你可以召喚自然之力，揭露獵物的特定強項與弱點。當一個生物被你的獵人印記標記時，你會知道該生物是否具有任何免疫、抗性或易傷，如果有的話，你也會知道其內容。
+
+#### 3 級：獵人的獵物（Hunter's Prey）
+
+你獲得以下特性選項之一。每當你完成一次短休或長休，你可以將所選的選項替換成另一個。
+
+_巨獸殺手（Colossus Slayer）。_ 你的堅韌能夠磨耗即使是最頑強的敵人。當你以武器命中一個未滿生命值的生物時，該武器對目標造成額外 1d8 點傷害。你每回合只能造成一次此額外傷害。
+
+_破群者（Horde Breaker）。_ 每個你的回合一次，當你以武器進行攻擊時，你可以用同一件武器對另一個不同的生物再進行一次攻擊，該生物必須在原目標 5 呎內、在武器射程內，且你本回合尚未攻擊過牠。
+
+#### 7 級：防禦戰術（Defensive Tactics）
+
+你獲得以下特性選項之一。每當你完成一次短休或長休，你可以將所選的選項替換成另一個。
+
+_脫離群敵（Escape the Horde）。_ 針對你的借機攻擊具有劣勢。
+
+_多重攻擊防禦（Multiattack Defense）。_ 當一個生物以攻擊擲骰命中你時，該生物在本回合對你進行的其他所有攻擊擲骰都具有劣勢。
+
+#### 11 級：超凡獵人的獵物（Superior Hunter's Prey）
+
+每回合一次，當你對一個被你獵人印記標記的生物造成傷害時，你也可以對另一個你能看見、在該生物 30 呎內的不同生物，造成該法術的額外傷害。
+
+#### 15 級：超凡獵人的防禦（Superior Hunter's Defense）
+
+當你受到傷害時，你可以花費一個反應，使自己對該傷害及本回合結束前任何相同類型的傷害具有抗性。
