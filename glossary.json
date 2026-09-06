@@ -13225,5 +13225,11 @@
     "status": "approved",
     "is_term": true,
     "notes": "泥怪類攻擊名稱。"
+  },
+  "Poison Breath": {
+    "zh": "毒素吐息",
+    "status": "approved",
+    "is_term": true,
+    "notes": "綠龍吐息武器名稱，比照 Acid/Fire/Lightning Breath 命名模式。"
   }
 }
