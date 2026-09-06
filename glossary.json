@@ -12926,5 +12926,71 @@
     "status": "approved",
     "is_term": true,
     "notes": "怪物傳奇動作名。"
+  },
+  "Neutral Good": {
+    "zh": "中立善良",
+    "status": "approved",
+    "is_term": true,
+    "notes": "陣營。"
+  },
+  "Conjure Infernal Chain": {
+    "zh": "召喚煉獄鎖鏈",
+    "status": "approved",
+    "is_term": true,
+    "notes": "鎖鏈魔（Chain Devil）動作。"
+  },
+  "Unnerving Gaze": {
+    "zh": "懾人凝視",
+    "status": "approved",
+    "is_term": true,
+    "notes": "鎖鏈魔反應。"
+  },
+  "Sense Magic": {
+    "zh": "感知魔法",
+    "status": "approved",
+    "is_term": true,
+    "notes": "邱爾（Chuul）特徵。"
+  },
+  "Paralyzing Tentacles": {
+    "zh": "麻痺觸手",
+    "status": "approved",
+    "is_term": true,
+    "notes": "邱爾動作。"
+  },
+  "Pincer": {
+    "zh": "鉗擊",
+    "status": "approved",
+    "is_term": true,
+    "notes": "怪物動作名。"
+  },
+  "Chain": {
+    "zh": "鎖鏈",
+    "status": "approved",
+    "is_term": true,
+    "notes": "怪物動作名（鎖鏈魔）。"
+  },
+  "Acid Absorption": {
+    "zh": "酸液吸收",
+    "status": "approved",
+    "is_term": true,
+    "notes": "泥巨像（Clay Golem）特徵。"
+  },
+  "Berserk": {
+    "zh": "狂暴發作",
+    "status": "approved",
+    "is_term": true,
+    "notes": "泥巨像特徵，與吟遊詩人子職業無關的怪物特徵，避免與其他「狂暴/狂怒」詞混淆，這裡特指巨像失控攻擊的狀態。"
+  },
+  "Immutable Form": {
+    "zh": "不變形軀",
+    "status": "approved",
+    "is_term": true,
+    "notes": "巨像類特徵。"
+  },
+  "Hasten": {
+    "zh": "加速",
+    "status": "approved",
+    "is_term": true,
+    "notes": "泥巨像附贈動作。"
   }
 }
