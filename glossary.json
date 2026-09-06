@@ -11483,5 +11483,91 @@
     "zh": "施法屬性",
     "status": "approved",
     "is_term": true
+  },
+  "Tactical Mind": {
+    "zh": "戰術思維",
+    "status": "approved",
+    "is_term": true
+  },
+  "Fighter Subclass": {
+    "zh": "戰士子職業",
+    "status": "approved",
+    "is_term": true
+  },
+  "Tactical Shift": {
+    "zh": "戰術轉移",
+    "status": "approved",
+    "is_term": true
+  },
+  "Indomitable": {
+    "zh": "不屈不撓",
+    "status": "approved",
+    "is_term": true
+  },
+  "Tactical Master": {
+    "zh": "戰術大師",
+    "status": "approved",
+    "is_term": true
+  },
+  "Studied Attacks": {
+    "zh": "研判攻擊",
+    "status": "approved",
+    "is_term": true
+  },
+  "Three Extra Attacks": {
+    "zh": "三次額外攻擊",
+    "status": "approved",
+    "is_term": true
+  },
+  "Champion": {
+    "zh": "冠軍鬥士",
+    "status": "approved",
+    "is_term": true,
+    "notes": "戰士子職業。"
+  },
+  "Improved Critical": {
+    "zh": "強化重擊",
+    "status": "approved",
+    "is_term": true
+  },
+  "Remarkable Athlete": {
+    "zh": "傑出運動員",
+    "status": "approved",
+    "is_term": true
+  },
+  "Additional Fighting Style": {
+    "zh": "額外戰鬥風格",
+    "status": "approved",
+    "is_term": true
+  },
+  "Heroic Warrior": {
+    "zh": "英勇戰士",
+    "status": "approved",
+    "is_term": true
+  },
+  "Superior Critical": {
+    "zh": "超凡重擊",
+    "status": "approved",
+    "is_term": true
+  },
+  "Survivor": {
+    "zh": "生存者",
+    "status": "approved",
+    "is_term": true
+  },
+  "Defy Death": {
+    "zh": "抗拒死亡",
+    "status": "approved",
+    "is_term": true
+  },
+  "Heroic Rally": {
+    "zh": "英勇振奮",
+    "status": "approved",
+    "is_term": true
+  },
+  "Dungeoneer's Pack": {
+    "zh": "地下城探索者包",
+    "status": "approved",
+    "is_term": true
   }
 }
