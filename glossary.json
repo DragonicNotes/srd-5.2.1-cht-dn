@@ -13442,5 +13442,11 @@
     "status": "approved",
     "is_term": true,
     "notes": "惡魔（Demon）類型怪物名。"
+  },
+  "Mephit": {
+    "zh": "米菲特",
+    "status": "approved",
+    "is_term": true,
+    "notes": "元素生物類別總稱。"
   }
 }
