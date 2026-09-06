@@ -13858,5 +13858,26 @@
     "status": "approved",
     "is_term": true,
     "notes": "成年白龍傳奇動作。"
+  },
+  "Ephemeral": {
+    "zh": "飄渺",
+    "status": "approved",
+    "is_term": true,
+    "notes": "鬼火（Will-o'-Wisp）特徵。"
+  },
+  "Shock": {
+    "zh": "電擊",
+    "status": "approved",
+    "is_term": true
+  },
+  "Vanish": {
+    "zh": "隱沒",
+    "status": "approved",
+    "is_term": true
+  },
+  "Consume Life": {
+    "zh": "吞噬生命",
+    "status": "approved",
+    "is_term": true
   }
 }
