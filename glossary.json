@@ -13765,5 +13765,11 @@
     "status": "approved",
     "is_term": true,
     "notes": "NPC 數據欄名稱。"
+  },
+  "Troll Limb": {
+    "zh": "巨魔肢體",
+    "status": "approved",
+    "is_term": true,
+    "notes": "怪物數據欄名稱，巨魔（Troll）斷肢後產生的獨立生物。"
   }
 }
