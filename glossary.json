@@ -12621,5 +12621,53 @@
     "status": "approved",
     "is_term": true,
     "notes": "陣營。"
+  },
+  "Death Throes": {
+    "zh": "死亡痛楚",
+    "status": "approved",
+    "is_term": true,
+    "notes": "怪物特徵，死亡時觸發的效果。"
+  },
+  "Flame Whip": {
+    "zh": "火焰鞭",
+    "status": "approved",
+    "is_term": true,
+    "notes": "巴羅（Balor）的攻擊動作。"
+  },
+  "Lightning Blade": {
+    "zh": "閃電刃",
+    "status": "approved",
+    "is_term": true,
+    "notes": "巴羅（Balor）的攻擊動作。"
+  },
+  "Black Dragon": {
+    "zh": "黑龍",
+    "status": "approved",
+    "is_term": true,
+    "notes": "龍種分類（章節標題用）。"
+  },
+  "Blue Dragon": {
+    "zh": "藍龍",
+    "status": "approved",
+    "is_term": true,
+    "notes": "龍種分類（章節標題用）。"
+  },
+  "Brass Dragon": {
+    "zh": "黃銅龍",
+    "status": "approved",
+    "is_term": true,
+    "notes": "龍種分類（章節標題用）。"
+  },
+  "Parry": {
+    "zh": "招架",
+    "status": "approved",
+    "is_term": true,
+    "notes": "反應動作名稱。"
+  },
+  "Response": {
+    "zh": "回應",
+    "status": "approved",
+    "is_term": true,
+    "notes": "反應（Reaction）敘述格式中的「Response:」標籤，與 Trigger 配對。"
   }
 }
