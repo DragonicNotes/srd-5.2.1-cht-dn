@@ -12595,5 +12595,31 @@
     "status": "approved",
     "is_term": true,
     "notes": "怪物攻擊動作名。"
+  },
+  "Azer Sentinel": {
+    "zh": "阿澤爾哨衛",
+    "status": "approved",
+    "is_term": true
+  },
+  "Fire Aura": {
+    "zh": "火焰光環",
+    "status": "approved",
+    "is_term": true
+  },
+  "Illumination": {
+    "zh": "照明",
+    "status": "approved",
+    "is_term": true
+  },
+  "Burning Hammer": {
+    "zh": "燃燒之鎚",
+    "status": "approved",
+    "is_term": true
+  },
+  "Lawful Neutral": {
+    "zh": "守序中立",
+    "status": "approved",
+    "is_term": true,
+    "notes": "陣營。"
   }
 }
