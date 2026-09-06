@@ -12589,5 +12589,11 @@
     "zh": "掘隧者",
     "status": "approved",
     "is_term": true
+  },
+  "Rake": {
+    "zh": "爪耙",
+    "status": "approved",
+    "is_term": true,
+    "notes": "怪物攻擊動作名。"
   }
 }
