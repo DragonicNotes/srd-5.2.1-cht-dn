@@ -13298,5 +13298,23 @@
     "status": "approved",
     "is_term": true,
     "notes": "丘巨人動作。"
+  },
+  "Multiple Heads": {
+    "zh": "多頭",
+    "status": "approved",
+    "is_term": true,
+    "notes": "九頭蛇（Hydra）特徵。"
+  },
+  "Reactive Heads": {
+    "zh": "反應頭顱",
+    "status": "approved",
+    "is_term": true,
+    "notes": "九頭蛇（Hydra）特徵。"
+  },
+  "Aura of Authority": {
+    "zh": "威嚴光環",
+    "status": "approved",
+    "is_term": true,
+    "notes": "半獸哥布林隊長特徵。"
   }
 }
