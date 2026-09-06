@@ -10991,5 +10991,128 @@
     "status": "approved",
     "is_term": true,
     "notes": "渡鴉群的特殊動作。"
+  },
+  "Rage": {
+    "zh": "狂怒",
+    "status": "approved",
+    "is_term": true,
+    "notes": "野蠻人核心特性；與怪物特徵「Frenzy」（狂暴）分開用字，避免混淆。"
+  },
+  "Danger Sense": {
+    "zh": "危險感知",
+    "status": "approved",
+    "is_term": true
+  },
+  "Reckless Attack": {
+    "zh": "魯莽攻擊",
+    "status": "approved",
+    "is_term": true
+  },
+  "Primal Knowledge": {
+    "zh": "原初知識",
+    "status": "approved",
+    "is_term": true
+  },
+  "Fast Movement": {
+    "zh": "快速移動",
+    "status": "approved",
+    "is_term": true
+  },
+  "Feral Instinct": {
+    "zh": "野性本能",
+    "status": "approved",
+    "is_term": true
+  },
+  "Instinctive Pounce": {
+    "zh": "本能撲擊",
+    "status": "approved",
+    "is_term": true
+  },
+  "Brutal Strike": {
+    "zh": "殘暴打擊",
+    "status": "approved",
+    "is_term": true,
+    "notes": "與專長「Savage Attacker」（蠻力打擊）分開用字。"
+  },
+  "Relentless Rage": {
+    "zh": "不懈狂怒",
+    "status": "approved",
+    "is_term": true
+  },
+  "Improved Brutal Strike": {
+    "zh": "精進殘暴打擊",
+    "status": "approved",
+    "is_term": true
+  },
+  "Persistent Rage": {
+    "zh": "持續狂怒",
+    "status": "approved",
+    "is_term": true
+  },
+  "Indomitable Might": {
+    "zh": "不屈偉力",
+    "status": "approved",
+    "is_term": true
+  },
+  "Primal Champion": {
+    "zh": "原初鬥士",
+    "status": "approved",
+    "is_term": true
+  },
+  "Mindless Rage": {
+    "zh": "無心狂怒",
+    "status": "approved",
+    "is_term": true
+  },
+  "Retaliation": {
+    "zh": "報復",
+    "status": "approved",
+    "is_term": true
+  },
+  "Intimidating Presence": {
+    "zh": "威嚇氣場",
+    "status": "approved",
+    "is_term": true
+  },
+  "Primary Ability": {
+    "zh": "主要屬性",
+    "status": "approved",
+    "is_term": true
+  },
+  "Saving Throw Proficiencies": {
+    "zh": "豁免熟練",
+    "status": "approved",
+    "is_term": true
+  },
+  "Starting Equipment": {
+    "zh": "起始裝備",
+    "status": "approved",
+    "is_term": true
+  },
+  "Class Features": {
+    "zh": "職業特性",
+    "status": "approved",
+    "is_term": true
+  },
+  "Explorer's Pack": {
+    "zh": "探索者包",
+    "status": "approved",
+    "is_term": true
+  },
+  "Simple weapons": {
+    "zh": "簡易武器",
+    "status": "approved",
+    "is_term": true
+  },
+  "Martial weapons": {
+    "zh": "軍用武器",
+    "status": "approved",
+    "is_term": true
+  },
+  "Path of the Berserker": {
+    "zh": "狂戰士之道",
+    "status": "approved",
+    "is_term": true,
+    "notes": "野蠻人子職業。"
   }
 }
