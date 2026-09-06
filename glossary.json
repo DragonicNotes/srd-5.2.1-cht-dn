@@ -13376,5 +13376,65 @@
     "status": "approved",
     "is_term": true,
     "notes": "怪物名，最低階魔鬼。"
+  },
+  "Hellish Restoration": {
+    "zh": "煉獄復生",
+    "status": "approved",
+    "is_term": true,
+    "notes": "勒姆爾（Lemure）特徵。"
+  },
+  "Vile Slime": {
+    "zh": "邪惡黏液",
+    "status": "approved",
+    "is_term": true,
+    "notes": "勒姆爾動作。"
+  },
+  "Spirit Jar": {
+    "zh": "靈魂罈",
+    "status": "approved",
+    "is_term": true,
+    "notes": "巫妖（Lich）特徵。"
+  },
+  "Eldritch Burst": {
+    "zh": "奇異爆發",
+    "status": "approved",
+    "is_term": true,
+    "notes": "巫妖動作。"
+  },
+  "Paralyzing Touch": {
+    "zh": "麻痺之觸",
+    "status": "approved",
+    "is_term": true,
+    "notes": "巫妖動作。"
+  },
+  "Deathly Teleport": {
+    "zh": "死亡傳送",
+    "status": "approved",
+    "is_term": true,
+    "notes": "巫妖傳奇動作。"
+  },
+  "Disrupt Life": {
+    "zh": "擾亂生命",
+    "status": "approved",
+    "is_term": true,
+    "notes": "巫妖傳奇動作。"
+  },
+  "Frightening Gaze": {
+    "zh": "駭人凝視",
+    "status": "approved",
+    "is_term": true,
+    "notes": "巫妖傳奇動作。"
+  },
+  "Arcane Burst": {
+    "zh": "秘法爆發",
+    "status": "approved",
+    "is_term": true,
+    "notes": "法師（Mage）動作。"
+  },
+  "Protective Magic": {
+    "zh": "護體魔法",
+    "status": "approved",
+    "is_term": true,
+    "notes": "巫妖／法師反應。"
   }
 }
