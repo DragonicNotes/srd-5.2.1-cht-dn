@@ -13771,5 +13771,41 @@
     "status": "approved",
     "is_term": true,
     "notes": "怪物數據欄名稱，巨魔（Troll）斷肢後產生的獨立生物。"
+  },
+  "Vrock": {
+    "zh": "禿鷲魔",
+    "status": "approved",
+    "is_term": true,
+    "notes": "惡魔（Demon）子類型。"
+  },
+  "Werebear": {
+    "zh": "熊人",
+    "status": "approved",
+    "is_term": true,
+    "notes": "狼人化生物（Lycanthrope），比照 Werewolf→狼人 命名模式。"
+  },
+  "Wereboar": {
+    "zh": "豬人",
+    "status": "approved",
+    "is_term": true,
+    "notes": "狼人化生物。"
+  },
+  "Wererat": {
+    "zh": "鼠人",
+    "status": "approved",
+    "is_term": true,
+    "notes": "狼人化生物。"
+  },
+  "Weretiger": {
+    "zh": "虎人",
+    "status": "approved",
+    "is_term": true,
+    "notes": "狼人化生物。"
+  },
+  "White Dragon": {
+    "zh": "白龍",
+    "status": "approved",
+    "is_term": true,
+    "notes": "彩色龍。"
   }
 }
