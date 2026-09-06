@@ -12432,5 +12432,162 @@
     "zh": "塑能師",
     "status": "approved",
     "is_term": true
+  },
+  "Animated Objects": {
+    "zh": "活化器物",
+    "status": "approved",
+    "is_term": true,
+    "notes": "怪物分類（章節標題）。"
+  },
+  "Animated Armor": {
+    "zh": "活化盔甲",
+    "status": "approved",
+    "is_term": true
+  },
+  "Animated Flying Sword": {
+    "zh": "活化飛劍",
+    "status": "approved",
+    "is_term": true
+  },
+  "Animated Rug of Smothering": {
+    "zh": "活化窒息地毯",
+    "status": "approved",
+    "is_term": true
+  },
+  "Awakened Plants": {
+    "zh": "覺醒植物",
+    "status": "approved",
+    "is_term": true,
+    "notes": "怪物分類（章節標題）。"
+  },
+  "Awakened": {
+    "zh": "覺醒",
+    "status": "approved",
+    "is_term": true
+  },
+  "Tentacle": {
+    "zh": "觸手",
+    "status": "approved",
+    "is_term": true,
+    "notes": "怪物攻擊動作名。"
+  },
+  "Probing Telepathy": {
+    "zh": "探詢心靈感應",
+    "status": "approved",
+    "is_term": true
+  },
+  "Mucus Cloud": {
+    "zh": "黏液雲",
+    "status": "approved",
+    "is_term": true
+  },
+  "Eldritch Restoration": {
+    "zh": "詭秘重生",
+    "status": "approved",
+    "is_term": true
+  },
+  "Consume Memories": {
+    "zh": "吞噬記憶",
+    "status": "approved",
+    "is_term": true
+  },
+  "Dominate Mind": {
+    "zh": "支配心靈",
+    "status": "approved",
+    "is_term": true
+  },
+  "Lash": {
+    "zh": "抽擊",
+    "status": "approved",
+    "is_term": true
+  },
+  "Psychic Drain": {
+    "zh": "心靈汲取",
+    "status": "approved",
+    "is_term": true
+  },
+  "Air Form": {
+    "zh": "氣體形態",
+    "status": "approved",
+    "is_term": true
+  },
+  "Thunderous Slam": {
+    "zh": "雷鳴猛擊",
+    "status": "approved",
+    "is_term": true
+  },
+  "Whirlwind": {
+    "zh": "旋風",
+    "status": "approved",
+    "is_term": true
+  },
+  "Slash": {
+    "zh": "斬擊",
+    "status": "approved",
+    "is_term": true,
+    "notes": "怪物攻擊動作名。"
+  },
+  "Smother": {
+    "zh": "窒殺",
+    "status": "approved",
+    "is_term": true
+  },
+  "STR": {
+    "zh": "力量",
+    "status": "approved",
+    "is_term": true,
+    "notes": "怪物數據欄屬性值縮寫標題，全形中文寫法。"
+  },
+  "DEX": {
+    "zh": "敏捷",
+    "status": "approved",
+    "is_term": true,
+    "notes": "怪物數據欄屬性值縮寫標題，全形中文寫法。"
+  },
+  "CON": {
+    "zh": "體質",
+    "status": "approved",
+    "is_term": true,
+    "notes": "怪物數據欄屬性值縮寫標題，全形中文寫法。"
+  },
+  "INT": {
+    "zh": "智力",
+    "status": "approved",
+    "is_term": true,
+    "notes": "怪物數據欄屬性值縮寫標題，全形中文寫法。"
+  },
+  "WIS": {
+    "zh": "感知",
+    "status": "approved",
+    "is_term": true,
+    "notes": "怪物數據欄屬性值縮寫標題，全形中文寫法。"
+  },
+  "CHA": {
+    "zh": "魅力",
+    "status": "approved",
+    "is_term": true,
+    "notes": "怪物數據欄屬性值縮寫標題，全形中文寫法。"
+  },
+  "MOD": {
+    "zh": "調整值",
+    "status": "approved",
+    "is_term": true,
+    "notes": "怪物數據欄表格欄標題。"
+  },
+  "SAVE": {
+    "zh": "豁免",
+    "status": "approved",
+    "is_term": true,
+    "notes": "怪物數據欄表格欄標題。"
+  },
+  "Acid Spray": {
+    "zh": "酸液噴濺",
+    "status": "approved",
+    "is_term": true
+  },
+  "Tunneler": {
+    "zh": "掘隧者",
+    "status": "approved",
+    "is_term": true
   }
 }
