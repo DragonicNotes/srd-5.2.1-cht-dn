@@ -6351,3 +6351,568 @@ _中型微型野獸群集，無陣營_
 <hr>
 
 **_咬擊。_** _近戰攻擊擲骰：_ +6，觸及 5 呎。_命中：_ 8 (1d8 + 4) 點穿刺傷害──如果此群集已濺血，則為 6 (1d4 + 4) 點穿刺傷害──外加 10 (3d6) 點毒素傷害。
+
+## 老虎（Tiger）
+
+_大型野獸，無陣營_
+
+**護甲等級** 13 **先攻** +3 (13) <br>
+**生命值** 30 (4d10 + 8) <br>
+**速度** 40 呎 <br>
+
+<table>
+  <thead>
+    <tr>
+      <th></th>
+      <th></th>
+      <th>調整值</th>
+      <th>豁免</th>
+      <th></th>
+      <th></th>
+      <th>調整值</th>
+      <th>豁免</th>
+      <th></th>
+      <th></th>
+      <th>調整值</th>
+      <th>豁免</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>力量</strong></td>
+      <td>17</td>
+      <td>+3</td>
+      <td>+3</td>
+      <td><strong>敏捷</strong></td>
+      <td>16</td>
+      <td>+3</td>
+      <td>+3</td>
+      <td><strong>體質</strong></td>
+      <td>14</td>
+      <td>+2</td>
+      <td>+2</td>
+    </tr>
+    <tr>
+      <td><strong>智力</strong></td>
+      <td>3</td>
+      <td>−4</td>
+      <td>−4</td>
+      <td><strong>感知</strong></td>
+      <td>12</td>
+      <td>+1</td>
+      <td>+1</td>
+      <td><strong>魅力</strong></td>
+      <td>8</td>
+      <td>−1</td>
+      <td>−1</td>
+    </tr>
+  </tbody>
+</table>
+
+**技能** 察覺 +3、隱匿 +7<br>
+**感官** 黑暗視覺 60 呎；被動察覺 13<br>
+**語言** 無<br>
+**挑戰等級** 1（經驗值 200；熟練加值 +2）
+
+### 動作
+
+<hr>
+
+**_撕裂。_** _近戰攻擊擲骰：_ +5，觸及 5 呎。_命中：_ 10 (2d6 + 3) 點揮砍傷害。如果目標是大型或更小的生物，則陷入倒地狀態。
+
+### 附贈動作
+
+<hr>
+
+**_靈巧逃脫。_** 老虎採取脫離或躲藏動作。
+
+## 三角龍（Triceratops）
+
+_巨型野獸（恐龍），無陣營_
+
+**護甲等級** 14 **先攻** −1 (9) <br>
+**生命值** 114 (12d12 + 36) <br>
+**速度** 50 呎 <br>
+
+<table>
+  <thead>
+    <tr>
+      <th></th>
+      <th></th>
+      <th>調整值</th>
+      <th>豁免</th>
+      <th></th>
+      <th></th>
+      <th>調整值</th>
+      <th>豁免</th>
+      <th></th>
+      <th></th>
+      <th>調整值</th>
+      <th>豁免</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>力量</strong></td>
+      <td>22</td>
+      <td>+6</td>
+      <td>+6</td>
+      <td><strong>敏捷</strong></td>
+      <td>9</td>
+      <td>−1</td>
+      <td>−1</td>
+      <td><strong>體質</strong></td>
+      <td>17</td>
+      <td>+3</td>
+      <td>+3</td>
+    </tr>
+    <tr>
+      <td><strong>智力</strong></td>
+      <td>2</td>
+      <td>−4</td>
+      <td>−4</td>
+      <td><strong>感知</strong></td>
+      <td>11</td>
+      <td>+0</td>
+      <td>+0</td>
+      <td><strong>魅力</strong></td>
+      <td>5</td>
+      <td>−3</td>
+      <td>−3</td>
+    </tr>
+  </tbody>
+</table>
+
+**感官** 被動察覺 10<br>
+**語言** 無<br>
+**挑戰等級** 5（經驗值 1,800；熟練加值 +3）
+
+### 動作
+
+<hr>
+
+**_多重攻擊。_** 三角龍進行兩次頂撞攻擊。
+
+**_頂撞。_** _近戰攻擊擲骰：_ +9，觸及 5 呎。_命中：_ 19 (2d12 + 6) 點穿刺傷害。如果目標是巨型或更小的生物，且三角龍在命中前直線移動了至少 20 呎朝向目標，則目標額外受到 9 (2d8) 點穿刺傷害，並陷入倒地狀態。
+
+## 暴龍（Tyrannosaurus Rex）
+
+_巨型野獸（恐龍），無陣營_
+
+**護甲等級** 13 **先攻** +3 (13) <br>
+**生命值** 136 (13d12 + 52) <br>
+**速度** 50 呎 <br>
+
+<table>
+  <thead>
+    <tr>
+      <th></th>
+      <th></th>
+      <th>調整值</th>
+      <th>豁免</th>
+      <th></th>
+      <th></th>
+      <th>調整值</th>
+      <th>豁免</th>
+      <th></th>
+      <th></th>
+      <th>調整值</th>
+      <th>豁免</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>力量</strong></td>
+      <td>25</td>
+      <td>+7</td>
+      <td>+10</td>
+      <td><strong>敏捷</strong></td>
+      <td>10</td>
+      <td>+0</td>
+      <td>+0</td>
+      <td><strong>體質</strong></td>
+      <td>19</td>
+      <td>+4</td>
+      <td>+4</td>
+    </tr>
+    <tr>
+      <td><strong>智力</strong></td>
+      <td>2</td>
+      <td>−4</td>
+      <td>−4</td>
+      <td><strong>感知</strong></td>
+      <td>12</td>
+      <td>+1</td>
+      <td>+4</td>
+      <td><strong>魅力</strong></td>
+      <td>9</td>
+      <td>−1</td>
+      <td>−1</td>
+    </tr>
+  </tbody>
+</table>
+
+**技能** 察覺 +4<br>
+**感官** 被動察覺 14<br>
+**語言** 無<br>
+**挑戰等級** 8（經驗值 3,900；熟練加值 +3）
+
+### 動作
+
+<hr>
+
+**_多重攻擊。_** 暴龍進行一次咬擊攻擊和一次尾擊攻擊。
+
+**_咬擊。_** _近戰攻擊擲骰：_ +10，觸及 10 呎。_命中：_ 33 (4d12 + 7) 點穿刺傷害。如果目標是大型或更小的生物，則陷入擒抱狀態（逃脫 DC 17）。目標處於擒抱狀態期間會陷入束縛狀態，且不能成為暴龍尾擊的目標。
+
+**_尾擊。_** _近戰攻擊擲骰：_ +10，觸及 15 呎。_命中：_ 25 (4d8 + 7) 點鈍擊傷害。如果目標是巨型或更小的生物，則陷入倒地狀態。
+
+## 毒蛇（Venomous Snake）
+
+_微型野獸，無陣營_
+
+**護甲等級** 12 **先攻** +2 (12) <br>
+**生命值** 5 (2d4) <br>
+**速度** 30 呎，游泳 30 呎 <br>
+
+<table>
+  <thead>
+    <tr>
+      <th></th>
+      <th></th>
+      <th>調整值</th>
+      <th>豁免</th>
+      <th></th>
+      <th></th>
+      <th>調整值</th>
+      <th>豁免</th>
+      <th></th>
+      <th></th>
+      <th>調整值</th>
+      <th>豁免</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>力量</strong></td>
+      <td>2</td>
+      <td>−4</td>
+      <td>−4</td>
+      <td><strong>敏捷</strong></td>
+      <td>15</td>
+      <td>+2</td>
+      <td>+2</td>
+      <td><strong>體質</strong></td>
+      <td>11</td>
+      <td>+0</td>
+      <td>+0</td>
+    </tr>
+    <tr>
+      <td><strong>智力</strong></td>
+      <td>1</td>
+      <td>−5</td>
+      <td>−5</td>
+      <td><strong>感知</strong></td>
+      <td>10</td>
+      <td>+0</td>
+      <td>+0</td>
+      <td><strong>魅力</strong></td>
+      <td>3</td>
+      <td>−4</td>
+      <td>−4</td>
+    </tr>
+  </tbody>
+</table>
+
+**感官** 盲視 10 呎；被動察覺 10<br>
+**語言** 無<br>
+**挑戰等級** 1/8（經驗值 25；熟練加值 +2）
+
+### 動作
+
+<hr>
+
+**_咬擊。_** _近戰攻擊擲骰：_ +4，觸及 5 呎。_命中：_ 4 (1d4 + 2) 點穿刺傷害，外加 3 (1d6) 點毒素傷害。
+
+## 兀鷲（Vulture）
+
+_中型野獸，無陣營_
+
+**護甲等級** 10 **先攻** +0 (10) <br>
+**生命值** 5 (1d8 + 1) <br>
+**速度** 10 呎，飛行 50 呎 <br>
+
+<table>
+  <thead>
+    <tr>
+      <th></th>
+      <th></th>
+      <th>調整值</th>
+      <th>豁免</th>
+      <th></th>
+      <th></th>
+      <th>調整值</th>
+      <th>豁免</th>
+      <th></th>
+      <th></th>
+      <th>調整值</th>
+      <th>豁免</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>力量</strong></td>
+      <td>7</td>
+      <td>−2</td>
+      <td>−2</td>
+      <td><strong>敏捷</strong></td>
+      <td>10</td>
+      <td>+0</td>
+      <td>+0</td>
+      <td><strong>體質</strong></td>
+      <td>13</td>
+      <td>+1</td>
+      <td>+1</td>
+    </tr>
+    <tr>
+      <td><strong>智力</strong></td>
+      <td>2</td>
+      <td>−4</td>
+      <td>−4</td>
+      <td><strong>感知</strong></td>
+      <td>12</td>
+      <td>+1</td>
+      <td>+1</td>
+      <td><strong>魅力</strong></td>
+      <td>4</td>
+      <td>−3</td>
+      <td>−3</td>
+    </tr>
+  </tbody>
+</table>
+
+**技能** 察覺 +3<br>
+**感官** 被動察覺 13<br>
+**語言** 無<br>
+**挑戰等級** 0（經驗值 10；熟練加值 +2）
+
+### 特徵
+
+<hr>
+
+**_群體戰術。_** 如果兀鷲至少有一個盟友在目標 5 呎範圍內，且該盟友沒有失能狀態，則兀鷲對該生物的攻擊擲骰具有優勢。
+
+### 動作
+
+<hr>
+
+**_喙擊。_** _近戰攻擊擲骰：_ +2，觸及 5 呎。_命中：_ 2 (1d4) 點穿刺傷害。
+
+## 戰馬（Warhorse）
+
+_大型野獸，無陣營_
+
+**護甲等級** 11 **先攻** +1 (11) <br>
+**生命值** 19 (3d10 + 3) <br>
+**速度** 60 呎 <br>
+
+<table>
+  <thead>
+    <tr>
+      <th></th>
+      <th></th>
+      <th>調整值</th>
+      <th>豁免</th>
+      <th></th>
+      <th></th>
+      <th>調整值</th>
+      <th>豁免</th>
+      <th></th>
+      <th></th>
+      <th>調整值</th>
+      <th>豁免</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>力量</strong></td>
+      <td>18</td>
+      <td>+4</td>
+      <td>+4</td>
+      <td><strong>敏捷</strong></td>
+      <td>12</td>
+      <td>+1</td>
+      <td>+1</td>
+      <td><strong>體質</strong></td>
+      <td>13</td>
+      <td>+1</td>
+      <td>+1</td>
+    </tr>
+    <tr>
+      <td><strong>智力</strong></td>
+      <td>2</td>
+      <td>−4</td>
+      <td>−4</td>
+      <td><strong>感知</strong></td>
+      <td>12</td>
+      <td>+1</td>
+      <td>+3</td>
+      <td><strong>魅力</strong></td>
+      <td>7</td>
+      <td>−2</td>
+      <td>−2</td>
+    </tr>
+  </tbody>
+</table>
+
+**感官** 被動察覺 11<br>
+**語言** 無<br>
+**挑戰等級** 1/2（經驗值 100；熟練加值 +2）
+
+### 動作
+
+<hr>
+
+**_蹄擊。_** _近戰攻擊擲骰：_ +6，觸及 5 呎。_命中：_ 9 (2d4 + 4) 點鈍擊傷害。如果目標是大型或更小的生物，且該馬在命中前直線移動了至少 20 呎朝向目標，則目標額外受到 5 (2d4) 點鈍擊傷害，並陷入倒地狀態。
+
+## 鼬鼠（Weasel）
+
+_微型野獸，無陣營_
+
+**護甲等級** 13 **先攻** +3 (13) <br>
+**生命值** 1 (1d4 − 1) <br>
+**速度** 30 呎，攀爬 30 呎 <br>
+
+<table>
+  <thead>
+    <tr>
+      <th></th>
+      <th></th>
+      <th>調整值</th>
+      <th>豁免</th>
+      <th></th>
+      <th></th>
+      <th>調整值</th>
+      <th>豁免</th>
+      <th></th>
+      <th></th>
+      <th>調整值</th>
+      <th>豁免</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>力量</strong></td>
+      <td>3</td>
+      <td>−4</td>
+      <td>−4</td>
+      <td><strong>敏捷</strong></td>
+      <td>16</td>
+      <td>+3</td>
+      <td>+3</td>
+      <td><strong>體質</strong></td>
+      <td>8</td>
+      <td>−1</td>
+      <td>−1</td>
+    </tr>
+    <tr>
+      <td><strong>智力</strong></td>
+      <td>2</td>
+      <td>−4</td>
+      <td>−4</td>
+      <td><strong>感知</strong></td>
+      <td>12</td>
+      <td>+1</td>
+      <td>+1</td>
+      <td><strong>魅力</strong></td>
+      <td>3</td>
+      <td>−4</td>
+      <td>−4</td>
+    </tr>
+  </tbody>
+</table>
+
+**技能** 特技 +5、察覺 +3、隱匿 +5<br>
+**感官** 黑暗視覺 60 呎；被動察覺 13<br>
+**語言** 無<br>
+**挑戰等級** 0（經驗值 10；熟練加值 +2）
+
+### 動作
+
+<hr>
+
+**_咬擊。_** _近戰攻擊擲骰：_ +5，觸及 5 呎。_命中：_ 1 點穿刺傷害。
+
+## 狼（Wolf）
+
+_中型野獸，無陣營_
+
+**護甲等級** 12 **先攻** +2 (12) <br>
+**生命值** 11 (2d8 + 2) <br>
+**速度** 40 呎 <br>
+
+<table>
+  <thead>
+    <tr>
+      <th></th>
+      <th></th>
+      <th>調整值</th>
+      <th>豁免</th>
+      <th></th>
+      <th></th>
+      <th>調整值</th>
+      <th>豁免</th>
+      <th></th>
+      <th></th>
+      <th>調整值</th>
+      <th>豁免</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>力量</strong></td>
+      <td>14</td>
+      <td>+2</td>
+      <td>+2</td>
+      <td><strong>敏捷</strong></td>
+      <td>15</td>
+      <td>+2</td>
+      <td>+2</td>
+      <td><strong>體質</strong></td>
+      <td>12</td>
+      <td>+1</td>
+      <td>+1</td>
+    </tr>
+    <tr>
+      <td><strong>智力</strong></td>
+      <td>3</td>
+      <td>−4</td>
+      <td>−4</td>
+      <td><strong>感知</strong></td>
+      <td>12</td>
+      <td>+1</td>
+      <td>+1</td>
+      <td><strong>魅力</strong></td>
+      <td>6</td>
+      <td>−2</td>
+      <td>−2</td>
+    </tr>
+  </tbody>
+</table>
+
+**技能** 察覺 +5、隱匿 +4<br>
+**感官** 黑暗視覺 60 呎；被動察覺 15<br>
+**語言** 無<br>
+**挑戰等級** 1/4（經驗值 50；熟練加值 +2）
+
+### 特徵
+
+<hr>
+
+**_群體戰術。_** 如果狼至少有一個盟友在目標 5 呎範圍內，且該盟友沒有失能狀態，則狼對該生物的攻擊擲骰具有優勢。
+
+### 動作
+
+<hr>
+
+**_咬擊。_** _近戰攻擊擲骰：_ +4，觸及 5 呎。_命中：_ 5 (1d6 + 2) 點穿刺傷害。如果目標是中型或更小的生物，則陷入倒地狀態。
