@@ -13016,5 +13016,27 @@
     "status": "approved",
     "is_term": true,
     "notes": "平民等 NPC 常見特徵。"
+  },
+  "Giggling Magic": {
+    "zh": "咯咯魔法",
+    "status": "approved",
+    "notes": "紅銅龍傳奇動作。"
+  },
+  "Mind Jolt": {
+    "zh": "心靈震盪",
+    "status": "approved",
+    "notes": "紅銅龍傳奇動作。"
+  },
+  "Shielded Mind": {
+    "zh": "心靈屏障",
+    "status": "approved",
+    "is_term": true,
+    "notes": "怪物特徵，防止思維被讀取。"
+  },
+  "Divine Aid": {
+    "zh": "神聖援助",
+    "status": "approved",
+    "is_term": true,
+    "notes": "天界生物常見附贈動作。"
   }
 }
