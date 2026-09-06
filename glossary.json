@@ -12813,5 +12813,39 @@
     "status": "approved",
     "is_term": true,
     "notes": "龍齡分類。"
+  },
+  "Cloaked Flight": {
+    "zh": "隱匿飛行",
+    "status": "approved",
+    "is_term": true,
+    "notes": "藍龍傳奇動作。"
+  },
+  "Sonic Boom": {
+    "zh": "音爆",
+    "status": "approved",
+    "is_term": true,
+    "notes": "藍龍傳奇動作。"
+  },
+  "Tail Swipe": {
+    "zh": "尾掃",
+    "status": "approved",
+    "is_term": true,
+    "notes": "龍類傳奇動作。"
+  },
+  "telepathy": {
+    "zh": "心電感應",
+    "status": "approved",
+    "is_term": true
+  },
+  "Legendary Action Uses": {
+    "zh": "傳奇動作次數",
+    "status": "approved",
+    "is_term": true
+  },
+  "Infernal Sting": {
+    "zh": "煉獄螫刺",
+    "status": "approved",
+    "is_term": true,
+    "notes": "骨魔（Bone Devil）攻擊名稱。"
   }
 }
