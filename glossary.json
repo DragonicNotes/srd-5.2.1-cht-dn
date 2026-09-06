@@ -12407,5 +12407,30 @@
     "zh": "學者包",
     "status": "approved",
     "is_term": true
+  },
+  "Ritual Adept": {
+    "zh": "儀式精通",
+    "status": "approved",
+    "is_term": true
+  },
+  "Scholar": {
+    "zh": "學者",
+    "status": "approved",
+    "is_term": true
+  },
+  "Memorize Spell": {
+    "zh": "記憶法術",
+    "status": "approved",
+    "is_term": true
+  },
+  "Signature Spells": {
+    "zh": "招牌法術",
+    "status": "approved",
+    "is_term": true
+  },
+  "Evoker": {
+    "zh": "塑能師",
+    "status": "approved",
+    "is_term": true
   }
 }
