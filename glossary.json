@@ -13641,5 +13641,22 @@
     "zh": "尾刺",
     "status": "approved",
     "is_term": true
+  },
+  "Heat Aura": {
+    "zh": "熱能光環",
+    "status": "approved",
+    "is_term": true,
+    "notes": "雷莫拉茲（Remorhaz）特徵。"
+  },
+  "Reel": {
+    "zh": "拉扯",
+    "status": "approved",
+    "is_term": true,
+    "notes": "繩魔（Roper）動作。"
+  },
+  "Regurgitate": {
+    "zh": "吐出",
+    "status": "approved",
+    "is_term": true
   }
 }
