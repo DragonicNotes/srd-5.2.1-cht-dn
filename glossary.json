@@ -10973,5 +10973,11 @@
     "status": "approved",
     "is_term": true,
     "notes": "怪物特徵，可穿過極窄空間。"
+  },
+  "Nimble Escape": {
+    "zh": "靈巧逃脫",
+    "status": "approved",
+    "is_term": true,
+    "notes": "怪物特徵，可用附贈動作採取脫離或躲藏動作。"
   }
 }

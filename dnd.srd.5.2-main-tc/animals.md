@@ -4730,3 +4730,369 @@ _小型野獸，無陣營_
 <hr>
 
 **_墨雲（每天 1 次）。_** _觸發：_ 一個生物在水中、於章魚 5 呎內結束其回合。_回應：_ 章魚釋放墨汁，填滿一個以自身為中心、邊長 5 呎的立方體，並移動最多其游泳速度的距離。該立方體在 1 分鐘內、或直到強力水流等效果驅散墨汁前，處於重度遮蔽狀態。
+
+## 貓頭鷹（Owl）
+
+_微型野獸，無陣營_
+
+**護甲等級** 11 **先攻** +1 (11) <br>
+**生命值** 1 (1d4 − 1) <br>
+**速度** 5 呎，飛行 60 呎 <br>
+
+<table>
+  <thead>
+    <tr>
+      <th></th>
+      <th></th>
+      <th>調整值</th>
+      <th>豁免</th>
+      <th></th>
+      <th></th>
+      <th>調整值</th>
+      <th>豁免</th>
+      <th></th>
+      <th></th>
+      <th>調整值</th>
+      <th>豁免</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>力量</strong></td>
+      <td>3</td>
+      <td>−4</td>
+      <td>−4</td>
+      <td><strong>敏捷</strong></td>
+      <td>13</td>
+      <td>+1</td>
+      <td>+1</td>
+      <td><strong>體質</strong></td>
+      <td>8</td>
+      <td>−1</td>
+      <td>−1</td>
+    </tr>
+    <tr>
+      <td><strong>智力</strong></td>
+      <td>2</td>
+      <td>−4</td>
+      <td>−4</td>
+      <td><strong>感知</strong></td>
+      <td>12</td>
+      <td>+1</td>
+      <td>+1</td>
+      <td><strong>魅力</strong></td>
+      <td>7</td>
+      <td>−2</td>
+      <td>−2</td>
+    </tr>
+  </tbody>
+</table>
+
+**技能** 察覺 +5，隱匿 +5<br>
+**感官** 黑暗視覺 120 呎；被動察覺 15<br>
+**語言** 無<br>
+**挑戰等級** 0（經驗值 10；熟練加值 +2）
+
+### 特徵
+
+<hr>
+
+**_掠飛。_** 貓頭鷹飛出敵人的觸及範圍時，不會引發借機攻擊（Opportunity Attack）。
+
+### 動作
+
+<hr>
+
+**_爪擊。_** _近戰攻擊擲骰：_ +3，觸及 5 呎。_命中：_ 1 點揮砍傷害。
+
+## 黑豹（Panther）
+
+_中型野獸，無陣營_
+
+**護甲等級** 13 **先攻** +3 (13) <br>
+**生命值** 13 (3d8) <br>
+**速度** 50 呎，攀爬 40 呎 <br>
+
+<table>
+  <thead>
+    <tr>
+      <th></th>
+      <th></th>
+      <th>調整值</th>
+      <th>豁免</th>
+      <th></th>
+      <th></th>
+      <th>調整值</th>
+      <th>豁免</th>
+      <th></th>
+      <th></th>
+      <th>調整值</th>
+      <th>豁免</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>力量</strong></td>
+      <td>14</td>
+      <td>+2</td>
+      <td>+2</td>
+      <td><strong>敏捷</strong></td>
+      <td>16</td>
+      <td>+3</td>
+      <td>+3</td>
+      <td><strong>體質</strong></td>
+      <td>10</td>
+      <td>+0</td>
+      <td>+0</td>
+    </tr>
+    <tr>
+      <td><strong>智力</strong></td>
+      <td>3</td>
+      <td>−4</td>
+      <td>−4</td>
+      <td><strong>感知</strong></td>
+      <td>14</td>
+      <td>+2</td>
+      <td>+2</td>
+      <td><strong>魅力</strong></td>
+      <td>7</td>
+      <td>−2</td>
+      <td>−2</td>
+    </tr>
+  </tbody>
+</table>
+
+**技能** 察覺 +4，隱匿 +7<br>
+**感官** 黑暗視覺 60 呎；被動察覺 14<br>
+**語言** 無<br>
+**挑戰等級** 1/4（經驗值 50；熟練加值 +2）
+
+### 動作
+
+<hr>
+
+**_撕裂。_** _近戰攻擊擲骰：_ +5，觸及 5 呎。_命中：_ 6 (1d6 + 3) 點揮砍傷害。
+
+### 附贈動作
+
+<hr>
+
+**_靈巧逃脫。_** 黑豹採取脫離或躲藏動作。
+
+## 食人魚（Piranha）
+
+_微型野獸，無陣營_
+
+**護甲等級** 13 **先攻** +3 (13) <br>
+**生命值** 1 (1d4 − 1) <br>
+**速度** 5 呎，游泳 40 呎 <br>
+
+<table>
+  <thead>
+    <tr>
+      <th></th>
+      <th></th>
+      <th>調整值</th>
+      <th>豁免</th>
+      <th></th>
+      <th></th>
+      <th>調整值</th>
+      <th>豁免</th>
+      <th></th>
+      <th></th>
+      <th>調整值</th>
+      <th>豁免</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>力量</strong></td>
+      <td>2</td>
+      <td>−4</td>
+      <td>−4</td>
+      <td><strong>敏捷</strong></td>
+      <td>16</td>
+      <td>+3</td>
+      <td>+3</td>
+      <td><strong>體質</strong></td>
+      <td>9</td>
+      <td>−1</td>
+      <td>−1</td>
+    </tr>
+    <tr>
+      <td><strong>智力</strong></td>
+      <td>1</td>
+      <td>−5</td>
+      <td>−5</td>
+      <td><strong>感知</strong></td>
+      <td>7</td>
+      <td>−2</td>
+      <td>−2</td>
+      <td><strong>魅力</strong></td>
+      <td>2</td>
+      <td>−4</td>
+      <td>−4</td>
+    </tr>
+  </tbody>
+</table>
+
+**感官** 黑暗視覺 60 呎；被動察覺 8<br>
+**語言** 無<br>
+**挑戰等級** 0（經驗值 10；熟練加值 +2）
+
+### 特徵
+
+<hr>
+
+**_水中呼吸。_** 食人魚只能在水中呼吸。
+
+### 動作
+
+<hr>
+
+**_咬擊。_** _近戰攻擊擲骰：_ +5（如果目標的生命值未滿，則具有優勢），觸及 5 呎。_命中：_ 1 點穿刺傷害。
+
+## 蛇頸龍（Plesiosaurus）
+
+_大型野獸（恐龍），無陣營_
+
+**護甲等級** 13 **先攻** +2 (12) <br>
+**生命值** 68 (8d10 + 24) <br>
+**速度** 20 呎，游泳 40 呎 <br>
+
+<table>
+  <thead>
+    <tr>
+      <th></th>
+      <th></th>
+      <th>調整值</th>
+      <th>豁免</th>
+      <th></th>
+      <th></th>
+      <th>調整值</th>
+      <th>豁免</th>
+      <th></th>
+      <th></th>
+      <th>調整值</th>
+      <th>豁免</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>力量</strong></td>
+      <td>18</td>
+      <td>+4</td>
+      <td>+4</td>
+      <td><strong>敏捷</strong></td>
+      <td>15</td>
+      <td>+2</td>
+      <td>+2</td>
+      <td><strong>體質</strong></td>
+      <td>16</td>
+      <td>+3</td>
+      <td>+3</td>
+    </tr>
+    <tr>
+      <td><strong>智力</strong></td>
+      <td>2</td>
+      <td>−4</td>
+      <td>−4</td>
+      <td><strong>感知</strong></td>
+      <td>12</td>
+      <td>+1</td>
+      <td>+1</td>
+      <td><strong>魅力</strong></td>
+      <td>5</td>
+      <td>−3</td>
+      <td>−3</td>
+    </tr>
+  </tbody>
+</table>
+
+**技能** 察覺 +3，隱匿 +4<br>
+**感官** 被動察覺 13<br>
+**語言** 無<br>
+**挑戰等級** 2（經驗值 450；熟練加值 +2）
+
+### 特徵
+
+<hr>
+
+**_閉氣。_** 蛇頸龍可以閉氣 1 小時。
+
+### 動作
+
+<hr>
+
+**_咬擊。_** _近戰攻擊擲骰：_ +6，觸及 10 呎。_命中：_ 11 (2d6 + 4) 點穿刺傷害。
+
+## 北極熊（Polar Bear）
+
+_大型野獸，無陣營_
+
+**護甲等級** 12 **先攻** +2 (12) <br>
+**生命值** 42 (5d10 + 15) <br>
+**速度** 40 呎，游泳 40 呎 <br>
+
+<table>
+  <thead>
+    <tr>
+      <th></th>
+      <th></th>
+      <th>調整值</th>
+      <th>豁免</th>
+      <th></th>
+      <th></th>
+      <th>調整值</th>
+      <th>豁免</th>
+      <th></th>
+      <th></th>
+      <th>調整值</th>
+      <th>豁免</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>力量</strong></td>
+      <td>20</td>
+      <td>+5</td>
+      <td>+5</td>
+      <td><strong>敏捷</strong></td>
+      <td>14</td>
+      <td>+2</td>
+      <td>+2</td>
+      <td><strong>體質</strong></td>
+      <td>16</td>
+      <td>+3</td>
+      <td>+3</td>
+    </tr>
+    <tr>
+      <td><strong>智力</strong></td>
+      <td>2</td>
+      <td>−4</td>
+      <td>−4</td>
+      <td><strong>感知</strong></td>
+      <td>13</td>
+      <td>+1</td>
+      <td>+1</td>
+      <td><strong>魅力</strong></td>
+      <td>7</td>
+      <td>−2</td>
+      <td>−2</td>
+    </tr>
+  </tbody>
+</table>
+
+**技能** 察覺 +5，隱匿 +4<br>
+**抗性** 冷凍<br>
+**感官** 黑暗視覺 60 呎；被動察覺 15<br>
+**語言** 無<br>
+**挑戰等級** 2（經驗值 450；熟練加值 +2）
+
+### 動作
+
+<hr>
+
+**_多重攻擊。_** 熊進行兩次撕裂攻擊。
+
+**_撕裂。_** _近戰攻擊擲骰：_ +7，觸及 5 呎。_命中：_ 9 (1d8 + 5) 點揮砍傷害。
