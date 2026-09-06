@@ -13122,5 +13122,57 @@
     "status": "approved",
     "is_term": true,
     "notes": "不死生物常見特徵名。"
+  },
+  "Glabrezu": {
+    "zh": "格拉布雷祖",
+    "status": "approved",
+    "is_term": true,
+    "notes": "惡魔怪物名。"
+  },
+  "Ethereal Sight": {
+    "zh": "以太視覺",
+    "status": "approved",
+    "is_term": true
+  },
+  "Withering Touch": {
+    "zh": "凋朽觸",
+    "status": "approved",
+    "is_term": true
+  },
+  "Etherealness (spell)": {
+    "zh": "以太化術",
+    "status": "approved",
+    "is_term": true,
+    "notes": "法術；與一般狀態「以太化」（Etherealness）分開。"
+  },
+  "Horrific Visage": {
+    "zh": "駭人容顏",
+    "status": "approved",
+    "is_term": true
+  },
+  "Aberrant Ground": {
+    "zh": "異怪地面",
+    "status": "approved",
+    "is_term": true
+  },
+  "Gibbering": {
+    "zh": "喋喋不休",
+    "status": "approved",
+    "is_term": true
+  },
+  "Blinding Spittle": {
+    "zh": "致盲唾沫",
+    "status": "approved",
+    "is_term": true
+  },
+  "Demonic Restoration": {
+    "zh": "惡魔重生",
+    "status": "approved",
+    "is_term": true
+  },
+  "Pummel": {
+    "zh": "痛擊",
+    "status": "approved",
+    "is_term": true
   }
 }
