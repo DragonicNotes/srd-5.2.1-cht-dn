@@ -10916,5 +10916,56 @@
     "status": "approved",
     "is_term": true,
     "notes": "生物名。"
+  },
+  "Piranha": {
+    "zh": "食人魚",
+    "status": "approved",
+    "is_term": true
+  },
+  "Plesiosaurus": {
+    "zh": "蛇頸龍",
+    "status": "approved",
+    "is_term": true
+  },
+  "Pteranodon": {
+    "zh": "無齒翼龍",
+    "status": "approved",
+    "is_term": true
+  },
+  "Seahorse": {
+    "zh": "海馬",
+    "status": "approved",
+    "is_term": true
+  },
+  "Swarm of Piranhas": {
+    "zh": "食人魚群",
+    "status": "approved",
+    "is_term": true
+  },
+  "Swarm of Venomous Snakes": {
+    "zh": "毒蛇群",
+    "status": "approved",
+    "is_term": true
+  },
+  "Triceratops": {
+    "zh": "三角龍",
+    "status": "approved",
+    "is_term": true
+  },
+  "Tyrannosaurus Rex": {
+    "zh": "暴龍",
+    "status": "approved",
+    "is_term": true
+  },
+  "Venomous Snake": {
+    "zh": "毒蛇",
+    "status": "approved",
+    "is_term": true
+  },
+  "Frenzy": {
+    "zh": "狂暴",
+    "status": "approved",
+    "is_term": true,
+    "notes": "怪物特徵，如殺人鯨的狂暴。"
   }
 }
