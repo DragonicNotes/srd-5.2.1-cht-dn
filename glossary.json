@@ -13681,5 +13681,71 @@
     "zh": "法術儲存",
     "status": "approved",
     "is_term": true
+  },
+  "Solar": {
+    "zh": "光耀天使",
+    "status": "approved",
+    "is_term": true,
+    "notes": "天界生物（Celestial）。"
+  },
+  "Sphinx": {
+    "zh": "人面獅身獸",
+    "status": "approved",
+    "is_term": true
+  },
+  "Sphinx of Lore": {
+    "zh": "博識人面獅身獸",
+    "status": "approved",
+    "is_term": true
+  },
+  "Sphinx of Valor": {
+    "zh": "英勇人面獅身獸",
+    "status": "approved",
+    "is_term": true
+  },
+  "Flying Sword": {
+    "zh": "飛劍",
+    "status": "approved",
+    "is_term": true
+  },
+  "Slaying Bow": {
+    "zh": "誅殺弓",
+    "status": "approved",
+    "is_term": true
+  },
+  "Blinding Gaze": {
+    "zh": "目盲凝視",
+    "status": "approved",
+    "is_term": true
+  },
+  "Radiant Teleport": {
+    "zh": "光耀傳送",
+    "status": "approved",
+    "is_term": true
+  },
+  "Life Drain": {
+    "zh": "生命汲取",
+    "status": "approved",
+    "is_term": true
+  },
+  "Inscrutable": {
+    "zh": "高深莫測",
+    "status": "approved",
+    "is_term": true
+  },
+  "Mind-Rending Roar": {
+    "zh": "裂心咆哮",
+    "status": "approved",
+    "is_term": true
+  },
+  "Arcane Prowl": {
+    "zh": "秘法巡獵",
+    "status": "approved",
+    "is_term": true
+  },
+  "Weight of Years": {
+    "zh": "歲月之重",
+    "status": "approved",
+    "is_term": true
   }
 }
