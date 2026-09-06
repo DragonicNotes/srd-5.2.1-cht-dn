@@ -12884,5 +12884,47 @@
     "zh": "灼熱流沙",
     "status": "approved",
     "is_term": true
+  },
+  "Goblinoid": {
+    "zh": "哥布林類",
+    "status": "approved",
+    "is_term": true,
+    "notes": "生物類型標籤。"
+  },
+  "Grab": {
+    "zh": "抓握",
+    "status": "approved",
+    "is_term": true,
+    "notes": "怪物動作名。"
+  },
+  "Abduct": {
+    "zh": "擄劫",
+    "status": "approved",
+    "is_term": true,
+    "notes": "怪物特徵名。"
+  },
+  "Deadly Leap": {
+    "zh": "致命躍擊",
+    "status": "approved",
+    "is_term": true,
+    "notes": "怪物動作名。"
+  },
+  "Quick Grapple": {
+    "zh": "迅捷擒抱",
+    "status": "approved",
+    "is_term": true,
+    "notes": "怪物附贈動作名。"
+  },
+  "Thunderclap": {
+    "zh": "雷鳴掌",
+    "status": "approved",
+    "is_term": true,
+    "notes": "怪物傳奇動作名。"
+  },
+  "Guiding Light": {
+    "zh": "引導之光",
+    "status": "approved",
+    "is_term": true,
+    "notes": "怪物傳奇動作名。"
   }
 }
