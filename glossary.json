@@ -13316,5 +13316,22 @@
     "status": "approved",
     "is_term": true,
     "notes": "半獸哥布林隊長特徵。"
+  },
+  "Shape-Shift": {
+    "zh": "變形",
+    "status": "approved",
+    "is_term": true,
+    "notes": "怪物特徵，與變化形體（Shapechanger）分開。"
+  },
+  "Fire Absorption": {
+    "zh": "火焰吸收",
+    "status": "approved",
+    "is_term": true
+  },
+  "hover": {
+    "zh": "懸停",
+    "status": "approved",
+    "is_term": true,
+    "notes": "飛行速度附註（Fly Speed (hover)）。"
   }
 }
