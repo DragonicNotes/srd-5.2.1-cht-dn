@@ -13846,5 +13846,17 @@
     "status": "approved",
     "is_term": true,
     "notes": "虎人（Weretiger）特有動作。"
+  },
+  "Ice Walk": {
+    "zh": "冰上行走",
+    "status": "approved",
+    "is_term": true,
+    "notes": "白龍系列特徵。"
+  },
+  "Freezing Burst": {
+    "zh": "冰凍爆發",
+    "status": "approved",
+    "is_term": true,
+    "notes": "成年白龍傳奇動作。"
   }
 }
