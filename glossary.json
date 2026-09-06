@@ -986,7 +986,7 @@
     "zh": "哥布林語",
     "status": "approved",
     "is_term": true,
-    "notes": "語言名；與怪物「哥布林」（Goblin）分開。"
+    "notes": "語言名；與生物「哥布林」（Goblin）分開。"
   },
   "Halfling (language)": {
     "zh": "半身人語",
@@ -13174,5 +13174,29 @@
     "zh": "痛擊",
     "status": "approved",
     "is_term": true
+  },
+  "Shield Bash": {
+    "zh": "盾擊",
+    "status": "approved",
+    "is_term": true,
+    "notes": "角鬥士（Gladiator）動作。"
+  },
+  "Redirect Attack": {
+    "zh": "轉移攻擊",
+    "status": "approved",
+    "is_term": true,
+    "notes": "哥布林頭目（Goblin Boss）反應。"
+  },
+  "Bone Bow": {
+    "zh": "骨弓",
+    "status": "approved",
+    "is_term": true,
+    "notes": "諾爾（Gnoll）武器。"
+  },
+  "Gnoll (language)": {
+    "zh": "諾爾語",
+    "status": "approved",
+    "is_term": true,
+    "notes": "語言名；與生物「諾爾」（Gnoll）分開。"
   }
 }
