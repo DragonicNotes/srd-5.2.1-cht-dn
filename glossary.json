@@ -13558,5 +13558,54 @@
     "zh": "海盜船長",
     "status": "approved",
     "is_term": true
+  },
+  "Pit Fiend": {
+    "zh": "深淵魔",
+    "status": "approved",
+    "is_term": true,
+    "notes": "魔鬼（Devil）中最高階者。"
+  },
+  "Planetar": {
+    "zh": "星界天使",
+    "status": "approved",
+    "is_term": true,
+    "notes": "天使（Angel）階級之一。"
+  },
+  "Priest Acolyte": {
+    "zh": "見習祭司",
+    "status": "approved",
+    "is_term": true,
+    "notes": "怪物數據欄名稱，與背景「侍僧（Acolyte）」不同語境。"
+  },
+  "Fear Aura": {
+    "zh": "恐懼光環",
+    "status": "approved",
+    "is_term": true
+  },
+  "Radiant Flame": {
+    "zh": "光耀火焰",
+    "status": "approved",
+    "is_term": true
+  },
+  "Divine Awareness": {
+    "zh": "神聖感知",
+    "status": "approved",
+    "is_term": true
+  },
+  "Exalted Restoration": {
+    "zh": "崇高重生",
+    "status": "approved",
+    "is_term": true,
+    "notes": "天使版本的重生特徵，與魔鬼版本「魔鬼復生（Diabolical Restoration）」對應。"
+  },
+  "Radiant Sword": {
+    "zh": "光耀劍",
+    "status": "approved",
+    "is_term": true
+  },
+  "Holy Burst": {
+    "zh": "聖光爆",
+    "status": "approved",
+    "is_term": true
   }
 }
