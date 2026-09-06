@@ -13879,5 +13879,11 @@
     "zh": "吞噬生命",
     "status": "approved",
     "is_term": true
+  },
+  "Create Specter": {
+    "zh": "創造幽魂",
+    "status": "approved",
+    "is_term": true,
+    "notes": "幻影（Wraith）特有動作。"
   }
 }
