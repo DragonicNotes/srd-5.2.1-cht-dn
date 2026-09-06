@@ -13062,5 +13062,23 @@
     "status": "approved",
     "is_term": true,
     "notes": "元素位面生物類別標籤（Djinni/Efreeti/Marid/Dao 等）。"
+  },
+  "Dretch": {
+    "zh": "德雷奇",
+    "status": "approved",
+    "is_term": true,
+    "notes": "低等惡魔（Demon）類型。"
+  },
+  "Demon": {
+    "zh": "惡魔",
+    "status": "approved",
+    "is_term": true,
+    "notes": "邪魔（Fiend）子類型，與魔鬼（Devil）區分。"
+  },
+  "Devil": {
+    "zh": "魔鬼",
+    "status": "approved",
+    "is_term": true,
+    "notes": "邪魔（Fiend）子類型，與惡魔（Demon）區分；與小寫 devil 共用譯名。"
   }
 }
