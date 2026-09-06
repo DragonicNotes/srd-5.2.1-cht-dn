@@ -12741,5 +12741,77 @@
     "status": "approved",
     "is_term": true,
     "notes": "龍的分類標籤，與 Chromatic（彩色龍）對應。"
+  },
+  "Wyrmling": {
+    "zh": "幼龍",
+    "status": "approved",
+    "is_term": true
+  },
+  "Acid Breath": {
+    "zh": "酸液吐息",
+    "status": "approved",
+    "is_term": true
+  },
+  "Cloud of Insects": {
+    "zh": "蟲雲",
+    "status": "approved",
+    "is_term": true
+  },
+  "Frightful Presence": {
+    "zh": "駭人威儀",
+    "status": "approved",
+    "is_term": true
+  },
+  "Pounce": {
+    "zh": "撲擊",
+    "status": "approved",
+    "is_term": true
+  },
+  "Amorphous": {
+    "zh": "無定形",
+    "status": "approved",
+    "is_term": true
+  },
+  "Corrosive Form": {
+    "zh": "腐蝕形軀",
+    "status": "approved",
+    "is_term": true
+  },
+  "Dissolving Pseudopod": {
+    "zh": "溶解偽足",
+    "status": "approved",
+    "is_term": true
+  },
+  "Split": {
+    "zh": "分裂",
+    "status": "approved",
+    "is_term": true
+  },
+  "Lawful Good": {
+    "zh": "守序善良",
+    "status": "approved",
+    "is_term": true
+  },
+  "Lawful Evil": {
+    "zh": "守序邪惡",
+    "status": "approved",
+    "is_term": true
+  },
+  "Lightning Breath": {
+    "zh": "閃電吐息",
+    "status": "approved",
+    "is_term": true
+  },
+  "Young": {
+    "zh": "年輕",
+    "status": "approved",
+    "is_term": true,
+    "notes": "龍齡分類。"
+  },
+  "Ancient": {
+    "zh": "遠古",
+    "status": "approved",
+    "is_term": true,
+    "notes": "龍齡分類。"
   }
 }
