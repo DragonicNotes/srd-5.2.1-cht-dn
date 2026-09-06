@@ -12187,5 +12187,225 @@
     "status": "approved",
     "is_term": true,
     "notes": "史詩恩賜專長。"
+  },
+  "Magical Cunning": {
+    "zh": "魔法機巧",
+    "status": "approved",
+    "is_term": true
+  },
+  "Contact Patron": {
+    "zh": "聯繫贊助者",
+    "status": "approved",
+    "is_term": true
+  },
+  "Mystic Arcanum": {
+    "zh": "玄秘奧義",
+    "status": "approved",
+    "is_term": true
+  },
+  "Eldritch Master": {
+    "zh": "秘法宗師",
+    "status": "approved",
+    "is_term": true
+  },
+  "Fiend Patron": {
+    "zh": "邪魔贊助者",
+    "status": "approved",
+    "is_term": true
+  },
+  "Dark One's Blessing": {
+    "zh": "黑暗尊者的祝福",
+    "status": "approved",
+    "is_term": true
+  },
+  "Fiend Spells": {
+    "zh": "邪魔法術",
+    "status": "approved",
+    "is_term": true
+  },
+  "Dark One's Own Luck": {
+    "zh": "黑暗尊者的幸運",
+    "status": "approved",
+    "is_term": true
+  },
+  "Fiendish Resilience": {
+    "zh": "邪魔韌性",
+    "status": "approved",
+    "is_term": true
+  },
+  "Hurl Through Hell": {
+    "zh": "打入地獄",
+    "status": "approved",
+    "is_term": true
+  },
+  "Agonizing Blast": {
+    "zh": "痛苦爆發",
+    "status": "approved",
+    "is_term": true
+  },
+  "Armor of Shadows": {
+    "zh": "暗影護甲",
+    "status": "approved",
+    "is_term": true
+  },
+  "Ascendant Step": {
+    "zh": "飛升之步",
+    "status": "approved",
+    "is_term": true
+  },
+  "Devil's Sight": {
+    "zh": "魔鬼之眼",
+    "status": "approved",
+    "is_term": true
+  },
+  "Devouring Blade": {
+    "zh": "吞噬之刃",
+    "status": "approved",
+    "is_term": true
+  },
+  "Eldritch Mind": {
+    "zh": "秘法心神",
+    "status": "approved",
+    "is_term": true
+  },
+  "Eldritch Smite": {
+    "zh": "秘法重擊",
+    "status": "approved",
+    "is_term": true
+  },
+  "Eldritch Spear": {
+    "zh": "秘法長矛",
+    "status": "approved",
+    "is_term": true
+  },
+  "Fiendish Vigor": {
+    "zh": "邪魔活力",
+    "status": "approved",
+    "is_term": true
+  },
+  "Gaze of Two Minds": {
+    "zh": "雙心之視",
+    "status": "approved",
+    "is_term": true
+  },
+  "Gift of the Depths": {
+    "zh": "深淵之贈",
+    "status": "approved",
+    "is_term": true
+  },
+  "Gift of the Protectors": {
+    "zh": "守護者之贈",
+    "status": "approved",
+    "is_term": true
+  },
+  "Investment of the Chain Master": {
+    "zh": "鎖鏈掌控者的授予",
+    "status": "approved",
+    "is_term": true
+  },
+  "Lessons of the First Ones": {
+    "zh": "初代者的教誨",
+    "status": "approved",
+    "is_term": true
+  },
+  "Lifedrinker": {
+    "zh": "噬命者",
+    "status": "approved",
+    "is_term": true
+  },
+  "Mask of Many Faces": {
+    "zh": "千面之面具",
+    "status": "approved",
+    "is_term": true
+  },
+  "Master of Myriad Forms": {
+    "zh": "萬形之主",
+    "status": "approved",
+    "is_term": true
+  },
+  "Misty Visions": {
+    "zh": "迷霧幻象",
+    "status": "approved",
+    "is_term": true
+  },
+  "One with Shadows": {
+    "zh": "與暗影合一",
+    "status": "approved",
+    "is_term": true
+  },
+  "Otherworldly Leap": {
+    "zh": "異界躍動",
+    "status": "approved",
+    "is_term": true
+  },
+  "Pact of the Blade": {
+    "zh": "利刃之約",
+    "status": "approved",
+    "is_term": true
+  },
+  "Pact of the Chain": {
+    "zh": "鎖鏈之約",
+    "status": "approved",
+    "is_term": true
+  },
+  "Pact of the Tome": {
+    "zh": "典籍之約",
+    "status": "approved",
+    "is_term": true
+  },
+  "Repelling Blast": {
+    "zh": "擊退爆發",
+    "status": "approved",
+    "is_term": true
+  },
+  "Visions of Distant Realms": {
+    "zh": "遠界視野",
+    "status": "approved",
+    "is_term": true
+  },
+  "Whispers of the Grave": {
+    "zh": "墓中低語",
+    "status": "approved",
+    "is_term": true
+  },
+  "Witch Sight": {
+    "zh": "巫視",
+    "status": "approved",
+    "is_term": true
+  },
+  "Mind Spike": {
+    "zh": "心靈尖刺",
+    "status": "approved",
+    "is_term": true
+  },
+  "Book of Shadows": {
+    "zh": "暗影之書",
+    "status": "approved",
+    "is_term": true
+  },
+  "Sphinx of Wonder": {
+    "zh": "奇蹟人面獅身獸",
+    "status": "approved",
+    "is_term": true
+  },
+  "Imp": {
+    "zh": "小惡魔",
+    "status": "approved",
+    "is_term": true
+  },
+  "Quasit": {
+    "zh": "夸西特",
+    "status": "approved",
+    "is_term": true
+  },
+  "Hex": {
+    "zh": "詛咒術",
+    "status": "approved",
+    "is_term": true
+  },
+  "Scholar's Pack": {
+    "zh": "學者包",
+    "status": "approved",
+    "is_term": true
   }
 }
