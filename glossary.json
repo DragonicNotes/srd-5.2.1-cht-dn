@@ -13658,5 +13658,28 @@
     "zh": "吐出",
     "status": "approved",
     "is_term": true
+  },
+  "Sunlight Weakness": {
+    "zh": "陽光脆弱性",
+    "status": "approved",
+    "is_term": true,
+    "notes": "不死生物特徵，陽光下擲骰劣勢。"
+  },
+  "Cold Breath": {
+    "zh": "冷凍吐息",
+    "status": "approved",
+    "is_term": true,
+    "notes": "龍類吐息武器，傷害類型模式沿用 Fire/Poison/Acid/Lightning Breath。"
+  },
+  "Paralyzing Breath": {
+    "zh": "麻痺吐息",
+    "status": "approved",
+    "is_term": true,
+    "notes": "龍類吐息武器。"
+  },
+  "Spell Storing": {
+    "zh": "法術儲存",
+    "status": "approved",
+    "is_term": true
   }
 }
