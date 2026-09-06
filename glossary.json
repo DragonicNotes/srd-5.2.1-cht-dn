@@ -11569,5 +11569,179 @@
     "zh": "地下城探索者包",
     "status": "approved",
     "is_term": true
+  },
+  "Martial Arts": {
+    "zh": "武術",
+    "status": "approved",
+    "is_term": true,
+    "notes": "武僧（Monk）職業特性。"
+  },
+  "Focus Points": {
+    "zh": "專注點數",
+    "status": "approved",
+    "is_term": true,
+    "notes": "武僧（Monk）職業特性。"
+  },
+  "Monk's Focus": {
+    "zh": "武僧專注",
+    "status": "approved",
+    "is_term": true,
+    "notes": "武僧（Monk）職業特性。"
+  },
+  "Flurry of Blows": {
+    "zh": "連擊",
+    "status": "approved",
+    "is_term": true,
+    "notes": "武僧（Monk）職業特性。"
+  },
+  "Patient Defense": {
+    "zh": "耐心防禦",
+    "status": "approved",
+    "is_term": true,
+    "notes": "武僧（Monk）職業特性。"
+  },
+  "Step of the Wind": {
+    "zh": "疾風步",
+    "status": "approved",
+    "is_term": true,
+    "notes": "武僧（Monk）職業特性。"
+  },
+  "Deflect Attacks": {
+    "zh": "格擋攻擊",
+    "status": "approved",
+    "is_term": true,
+    "notes": "武僧（Monk）職業特性。"
+  },
+  "Slow Fall": {
+    "zh": "緩降",
+    "status": "approved",
+    "is_term": true,
+    "notes": "武僧（Monk）職業特性。"
+  },
+  "Stunning Strike": {
+    "zh": "昏擊",
+    "status": "approved",
+    "is_term": true,
+    "notes": "武僧（Monk）職業特性。"
+  },
+  "Empowered Strikes": {
+    "zh": "強化打擊",
+    "status": "approved",
+    "is_term": true,
+    "notes": "武僧（Monk）職業特性。"
+  },
+  "Acrobatic Movement": {
+    "zh": "特技移動",
+    "status": "approved",
+    "is_term": true,
+    "notes": "武僧（Monk）職業特性。"
+  },
+  "Heightened Focus": {
+    "zh": "專注強化",
+    "status": "approved",
+    "is_term": true,
+    "notes": "武僧（Monk）職業特性。"
+  },
+  "Self-Restoration": {
+    "zh": "自我修復",
+    "status": "approved",
+    "is_term": true,
+    "notes": "武僧（Monk）職業特性。"
+  },
+  "Deflect Energy": {
+    "zh": "格擋能量",
+    "status": "approved",
+    "is_term": true,
+    "notes": "武僧（Monk）職業特性。"
+  },
+  "Disciplined Survivor": {
+    "zh": "修行倖存者",
+    "status": "approved",
+    "is_term": true,
+    "notes": "武僧（Monk）職業特性。"
+  },
+  "Perfect Focus": {
+    "zh": "完美專注",
+    "status": "approved",
+    "is_term": true,
+    "notes": "武僧（Monk）職業特性。"
+  },
+  "Superior Defense": {
+    "zh": "超凡防禦",
+    "status": "approved",
+    "is_term": true,
+    "notes": "武僧（Monk）職業特性。"
+  },
+  "Body and Mind": {
+    "zh": "身心合一",
+    "status": "approved",
+    "is_term": true,
+    "notes": "武僧（Monk）職業特性。"
+  },
+  "Warrior of the Open Hand": {
+    "zh": "開手武士",
+    "status": "approved",
+    "is_term": true,
+    "notes": "武僧（Monk）職業特性。"
+  },
+  "Open Hand Technique": {
+    "zh": "開手技巧",
+    "status": "approved",
+    "is_term": true,
+    "notes": "武僧（Monk）職業特性。"
+  },
+  "Wholeness of Body": {
+    "zh": "身心完滿",
+    "status": "approved",
+    "is_term": true,
+    "notes": "武僧（Monk）職業特性。"
+  },
+  "Fleet Step": {
+    "zh": "疾步",
+    "status": "approved",
+    "is_term": true,
+    "notes": "武僧（Monk）職業特性。"
+  },
+  "Quivering Palm": {
+    "zh": "震顫手",
+    "status": "approved",
+    "is_term": true,
+    "notes": "武僧（Monk）職業特性。"
+  },
+  "Uncanny Metabolism": {
+    "zh": "異能代謝",
+    "status": "approved",
+    "is_term": true,
+    "notes": "武僧（Monk）職業特性。"
+  },
+  "Unarmored Movement": {
+    "zh": "無甲機動",
+    "status": "approved",
+    "is_term": true,
+    "notes": "武僧（Monk）職業特性。"
+  },
+  "Monk weapon": {
+    "zh": "武僧武器",
+    "status": "approved",
+    "is_term": true,
+    "notes": "武僧（Monk）職業特性。"
+  },
+  "Martial Arts Die": {
+    "zh": "武術骰",
+    "status": "approved",
+    "is_term": true,
+    "notes": "武僧（Monk）職業特性。"
+  },
+  "Bonus Unarmed Strike": {
+    "zh": "附贈徒手攻擊",
+    "status": "approved",
+    "is_term": true,
+    "notes": "武僧（Monk）職業特性。"
+  },
+  "Dexterous Attacks": {
+    "zh": "靈巧打擊",
+    "status": "approved",
+    "is_term": true,
+    "notes": "武僧（Monk）職業特性。"
   }
 }
