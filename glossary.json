@@ -12992,5 +12992,29 @@
     "status": "approved",
     "is_term": true,
     "notes": "泥巨像附贈動作。"
+  },
+  "Chaotic Neutral": {
+    "zh": "混亂中立",
+    "status": "approved",
+    "is_term": true,
+    "notes": "陣營。"
+  },
+  "Light Sensitivity": {
+    "zh": "光敏感",
+    "status": "approved",
+    "is_term": true,
+    "notes": "怪物特徵。"
+  },
+  "Attach": {
+    "zh": "附身",
+    "status": "approved",
+    "is_term": true,
+    "notes": "怪物動作（如潛伏者）。"
+  },
+  "Training": {
+    "zh": "訓練",
+    "status": "approved",
+    "is_term": true,
+    "notes": "平民等 NPC 常見特徵。"
   }
 }
