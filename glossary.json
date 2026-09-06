@@ -13448,5 +13448,35 @@
     "status": "approved",
     "is_term": true,
     "notes": "元素生物類別總稱。"
+  },
+  "Harpoon": {
+    "zh": "魚叉",
+    "status": "approved",
+    "is_term": true,
+    "notes": "武器/怪物攻擊名稱。"
+  },
+  "Object Form": {
+    "zh": "物體形態",
+    "status": "approved",
+    "is_term": true,
+    "notes": "擬態怪（Mimic）特徵用語。"
+  },
+  "Cursed": {
+    "zh": "受詛咒",
+    "status": "approved",
+    "is_term": true,
+    "notes": "狀態效果，與 curse（詛咒）同源。"
+  },
+  "Dreadful Glare": {
+    "zh": "駭人凝視",
+    "status": "approved",
+    "is_term": true,
+    "notes": "木乃伊（Mummy）動作名稱，與怪物專屬招式「駭人凝視」共用譯名（同義巧合）。"
+  },
+  "Adhesive": {
+    "zh": "黏著",
+    "status": "approved",
+    "is_term": true,
+    "notes": "擬態怪（Mimic）特徵名稱。"
   }
 }
