@@ -10967,5 +10967,11 @@
     "status": "approved",
     "is_term": true,
     "notes": "怪物特徵，如殺人鯨的狂暴。"
+  },
+  "Compression": {
+    "zh": "壓縮",
+    "status": "approved",
+    "is_term": true,
+    "notes": "怪物特徵，可穿過極窄空間。"
   }
 }
