@@ -13478,5 +13478,62 @@
     "status": "approved",
     "is_term": true,
     "notes": "擬態怪（Mimic）特徵名稱。"
+  },
+  "Nalfeshnee": {
+    "zh": "納弗申尼",
+    "status": "approved",
+    "is_term": true,
+    "notes": "惡魔（Demon）名。"
+  },
+  "Ochre Jelly": {
+    "zh": "赭黃膠怪",
+    "status": "approved",
+    "is_term": true,
+    "notes": "怪物名。"
+  },
+  "Undead Restoration": {
+    "zh": "不死重生",
+    "status": "approved",
+    "is_term": true
+  },
+  "Channel Negative Energy": {
+    "zh": "引導負能量",
+    "status": "approved",
+    "is_term": true
+  },
+  "Whirlwind of Sand": {
+    "zh": "沙旋風",
+    "status": "approved",
+    "is_term": true
+  },
+  "Horror Nimbus": {
+    "zh": "恐怖光環",
+    "status": "approved",
+    "is_term": true
+  },
+  "Pursuit": {
+    "zh": "追擊",
+    "status": "approved",
+    "is_term": true
+  },
+  "Soul Bag": {
+    "zh": "靈魂袋",
+    "status": "approved",
+    "is_term": true
+  },
+  "Nightmare Haunting": {
+    "zh": "夢魘糾纏",
+    "status": "approved",
+    "is_term": true
+  },
+  "Confer Fire Resistance": {
+    "zh": "賦予火焰抗性",
+    "status": "approved",
+    "is_term": true
+  },
+  "Ethereal Stride": {
+    "zh": "以太行者步",
+    "status": "approved",
+    "is_term": true
   }
 }
