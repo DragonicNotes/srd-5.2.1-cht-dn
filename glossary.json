@@ -13753,5 +13753,17 @@
     "status": "approved",
     "is_term": true,
     "notes": "怪物遠程攻擊招式名，沿用「[傷害類型]射線」命名模式。"
+  },
+  "Force Bolt": {
+    "zh": "力場箭",
+    "status": "approved",
+    "is_term": true,
+    "notes": "怪物遠程攻擊招式名，沿用「[傷害類型]箭」命名模式（比照 Fire Bolt→火焰箭）。"
+  },
+  "Tough": {
+    "zh": "悍漢",
+    "status": "approved",
+    "is_term": true,
+    "notes": "NPC 數據欄名稱。"
   }
 }
