@@ -13747,5 +13747,11 @@
     "zh": "歲月之重",
     "status": "approved",
     "is_term": true
+  },
+  "Necrotic Ray": {
+    "zh": "死靈射線",
+    "status": "approved",
+    "is_term": true,
+    "notes": "怪物遠程攻擊招式名，沿用「[傷害類型]射線」命名模式。"
   }
 }
