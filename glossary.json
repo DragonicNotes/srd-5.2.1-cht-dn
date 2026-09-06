@@ -12699,5 +12699,47 @@
     "status": "approved",
     "is_term": true,
     "notes": "擒抱狀態的掙脫 DC（escape DC）。"
+  },
+  "Petrifying Gaze": {
+    "zh": "石化凝視",
+    "status": "approved",
+    "is_term": true,
+    "notes": "怪物特殊動作。"
+  },
+  "Infernal Glaive": {
+    "zh": "煉獄闊劍",
+    "status": "approved",
+    "is_term": true,
+    "notes": "鬍鬚魔鬼武器攻擊名。"
+  },
+  "Bloodied Frenzy": {
+    "zh": "濺血狂暴",
+    "status": "approved",
+    "is_term": true,
+    "notes": "怪物特徵名。"
+  },
+  "Beard": {
+    "zh": "鬍鬚",
+    "status": "approved",
+    "is_term": true,
+    "notes": "鬍鬚魔鬼攻擊名。"
+  },
+  "Chromatic": {
+    "zh": "彩色龍",
+    "status": "approved",
+    "is_term": true,
+    "notes": "龍的分類標籤，與 Metallic（金屬龍）對應。"
+  },
+  "Chaotic Evil": {
+    "zh": "混亂邪惡",
+    "status": "approved",
+    "is_term": true,
+    "notes": "陣營。"
+  },
+  "Metallic": {
+    "zh": "金屬龍",
+    "status": "approved",
+    "is_term": true,
+    "notes": "龍的分類標籤，與 Chromatic（彩色龍）對應。"
   }
 }
