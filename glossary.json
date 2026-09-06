@@ -12669,5 +12669,35 @@
     "status": "approved",
     "is_term": true,
     "notes": "反應（Reaction）敘述格式中的「Response:」標籤，與 Trigger 配對。"
+  },
+  "Barbed Hide": {
+    "zh": "尖刺外皮",
+    "status": "approved",
+    "is_term": true,
+    "notes": "棘刺魔鬼（Barbed Devil）特徵。"
+  },
+  "Diabolical Restoration": {
+    "zh": "魔鬼復生",
+    "status": "approved",
+    "is_term": true,
+    "notes": "魔鬼（Devil）類邪魔的復生特徵。"
+  },
+  "Claws": {
+    "zh": "爪擊",
+    "status": "approved",
+    "is_term": true,
+    "notes": "與既有 Claw 共用譯名。"
+  },
+  "Hurl Flame": {
+    "zh": "投擲火焰",
+    "status": "approved",
+    "is_term": true,
+    "notes": "怪物遠程攻擊動作。"
+  },
+  "Escape": {
+    "zh": "掙脫",
+    "status": "approved",
+    "is_term": true,
+    "notes": "擒抱狀態的掙脫 DC（escape DC）。"
   }
 }
