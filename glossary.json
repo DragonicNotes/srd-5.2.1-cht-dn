@@ -13436,5 +13436,11 @@
     "status": "approved",
     "is_term": true,
     "notes": "巫妖／法師反應。"
+  },
+  "Marilith": {
+    "zh": "瑪瑞莉斯",
+    "status": "approved",
+    "is_term": true,
+    "notes": "惡魔（Demon）類型怪物名。"
   }
 }
