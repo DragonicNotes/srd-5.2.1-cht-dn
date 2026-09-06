@@ -13198,5 +13198,32 @@
     "status": "approved",
     "is_term": true,
     "notes": "語言名；與生物「諾爾」（Gnoll）分開。"
+  },
+  "Legendary Action": {
+    "zh": "傳奇動作",
+    "status": "approved",
+    "is_term": true
+  },
+  "Weakening Breath": {
+    "zh": "衰弱吐息",
+    "status": "approved",
+    "is_term": true,
+    "notes": "金龍吐息招式。"
+  },
+  "Banish": {
+    "zh": "放逐",
+    "status": "approved",
+    "is_term": true
+  },
+  "Gold Dragon": {
+    "zh": "金龍",
+    "status": "approved",
+    "is_term": true
+  },
+  "Pseudopod": {
+    "zh": "偽足",
+    "status": "approved",
+    "is_term": true,
+    "notes": "泥怪類攻擊名稱。"
   }
 }
