@@ -13885,5 +13885,20 @@
     "status": "approved",
     "is_term": true,
     "notes": "幻影（Wraith）特有動作。"
+  },
+  "Earth Glide": {
+    "zh": "掘地潛行",
+    "status": "approved",
+    "is_term": true
+  },
+  "Treasure Sense": {
+    "zh": "寶藏感知",
+    "status": "approved",
+    "is_term": true
+  },
+  "Undead Fortitude": {
+    "zh": "不死韌性",
+    "status": "approved",
+    "is_term": true
   }
 }
