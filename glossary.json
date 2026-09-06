@@ -10979,5 +10979,17 @@
     "status": "approved",
     "is_term": true,
     "notes": "怪物特徵，可用附贈動作採取脫離或躲藏動作。"
+  },
+  "Swarm": {
+    "zh": "群集",
+    "status": "approved",
+    "is_term": true,
+    "notes": "怪物特徵，群集生物共用同一空間。"
+  },
+  "Cacophony": {
+    "zh": "喧鬧",
+    "status": "approved",
+    "is_term": true,
+    "notes": "渡鴉群的特殊動作。"
   }
 }
