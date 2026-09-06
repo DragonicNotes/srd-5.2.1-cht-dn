@@ -5461,3 +5461,360 @@ _中型野獸，無陣營_
 <hr>
 
 **_咬擊。_** _近戰攻擊擲骰：_ +4，觸及 5 呎。_命中：_ 7 (2d4 + 2) 點穿刺傷害。
+
+## 犀牛（Rhinoceros）
+
+_大型野獸，無陣營_
+
+**護甲等級** 13 **先攻** −1 (9) <br>
+**生命值** 45 (6d10 + 12) <br>
+**速度** 40 呎 <br>
+
+<table>
+  <thead>
+    <tr>
+      <th></th>
+      <th></th>
+      <th>調整值</th>
+      <th>豁免</th>
+      <th></th>
+      <th></th>
+      <th>調整值</th>
+      <th>豁免</th>
+      <th></th>
+      <th></th>
+      <th>調整值</th>
+      <th>豁免</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>力量</strong></td>
+      <td>21</td>
+      <td>+5</td>
+      <td>+5</td>
+      <td><strong>敏捷</strong></td>
+      <td>8</td>
+      <td>−1</td>
+      <td>−1</td>
+      <td><strong>體質</strong></td>
+      <td>15</td>
+      <td>+2</td>
+      <td>+2</td>
+    </tr>
+    <tr>
+      <td><strong>智力</strong></td>
+      <td>2</td>
+      <td>−4</td>
+      <td>−4</td>
+      <td><strong>感知</strong></td>
+      <td>12</td>
+      <td>+1</td>
+      <td>+1</td>
+      <td><strong>魅力</strong></td>
+      <td>6</td>
+      <td>−2</td>
+      <td>−2</td>
+    </tr>
+  </tbody>
+</table>
+
+**感官** 被動察覺 11<br>
+**語言** 無<br>
+**挑戰等級** 2（經驗值 450；熟練加值 +2）
+
+### 動作
+
+<hr>
+
+**_頂撞。_** _近戰攻擊擲骰：_ +7，觸及 5 呎。_命中：_ 14 (2d8 + 5) 點穿刺傷害。如果目標是大型或更小的生物，且犀牛在命中前直線朝目標移動了至少 20 呎，則目標額外受到 9 (2d8) 點穿刺傷害，並陷入倒地狀態。
+
+## 騎乘馬（Riding Horse）
+
+_大型野獸，無陣營_
+
+**護甲等級** 11 **先攻** +1 (11) <br>
+**生命值** 13 (2d10 + 2) <br>
+**速度** 60 呎 <br>
+
+<table>
+  <thead>
+    <tr>
+      <th></th>
+      <th></th>
+      <th>調整值</th>
+      <th>豁免</th>
+      <th></th>
+      <th></th>
+      <th>調整值</th>
+      <th>豁免</th>
+      <th></th>
+      <th></th>
+      <th>調整值</th>
+      <th>豁免</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>力量</strong></td>
+      <td>16</td>
+      <td>+3</td>
+      <td>+3</td>
+      <td><strong>敏捷</strong></td>
+      <td>13</td>
+      <td>+1</td>
+      <td>+1</td>
+      <td><strong>體質</strong></td>
+      <td>12</td>
+      <td>+1</td>
+      <td>+1</td>
+    </tr>
+    <tr>
+      <td><strong>智力</strong></td>
+      <td>2</td>
+      <td>−4</td>
+      <td>−4</td>
+      <td><strong>感知</strong></td>
+      <td>11</td>
+      <td>+0</td>
+      <td>+0</td>
+      <td><strong>魅力</strong></td>
+      <td>7</td>
+      <td>−2</td>
+      <td>−2</td>
+    </tr>
+  </tbody>
+</table>
+
+**感官** 被動察覺 10<br>
+**語言** 無<br>
+**挑戰等級** 1/4（經驗值 50；熟練加值 +2）
+
+### 動作
+
+<hr>
+
+**_蹄擊。_** _近戰攻擊擲骰：_ +5，觸及 5 呎。_命中：_ 7 (1d8 + 3) 點鈍擊傷害。
+
+## 劍齒虎（Saber-Toothed Tiger）
+
+_大型野獸，無陣營_
+
+**護甲等級** 13 **先攻** +3 (13) <br>
+**生命值** 52 (7d10 + 14) <br>
+**速度** 40 呎 <br>
+
+<table>
+  <thead>
+    <tr>
+      <th></th>
+      <th></th>
+      <th>調整值</th>
+      <th>豁免</th>
+      <th></th>
+      <th></th>
+      <th>調整值</th>
+      <th>豁免</th>
+      <th></th>
+      <th></th>
+      <th>調整值</th>
+      <th>豁免</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>力量</strong></td>
+      <td>18</td>
+      <td>+4</td>
+      <td>+6</td>
+      <td><strong>敏捷</strong></td>
+      <td>17</td>
+      <td>+3</td>
+      <td>+5</td>
+      <td><strong>體質</strong></td>
+      <td>15</td>
+      <td>+2</td>
+      <td>+2</td>
+    </tr>
+    <tr>
+      <td><strong>智力</strong></td>
+      <td>3</td>
+      <td>−4</td>
+      <td>−4</td>
+      <td><strong>感知</strong></td>
+      <td>12</td>
+      <td>+1</td>
+      <td>+1</td>
+      <td><strong>魅力</strong></td>
+      <td>8</td>
+      <td>−1</td>
+      <td>−1</td>
+    </tr>
+  </tbody>
+</table>
+
+**技能** 察覺 +5，隱匿 +7<br>
+**感官** 黑暗視覺 60 呎；被動察覺 15<br>
+**語言** 無<br>
+**挑戰等級** 2（經驗值 450；熟練加值 +2）
+
+### 特徵
+
+<hr>
+
+**_助跑跳躍。_** 有 10 呎的助跑距離時，劍齒虎可以遠跳（Long Jump）最多 25 呎。
+
+### 動作
+
+<hr>
+
+**_多重攻擊。_** 劍齒虎進行兩次撕裂攻擊。
+
+**_撕裂。_** _近戰攻擊擲骰：_ +6，觸及 5 呎。_命中：_ 11 (2d6 + 4) 點揮砍傷害。
+
+### 附贈動作
+
+<hr>
+
+**_靈巧逃脫。_** 劍齒虎採取脫離或躲藏動作。
+
+## 蠍子（Scorpion）
+
+_微型野獸，無陣營_
+
+**護甲等級** 11 **先攻** +0 (10) <br>
+**生命值** 1 (1d4 − 1) <br>
+**速度** 10 呎 <br>
+
+<table>
+  <thead>
+    <tr>
+      <th></th>
+      <th></th>
+      <th>調整值</th>
+      <th>豁免</th>
+      <th></th>
+      <th></th>
+      <th>調整值</th>
+      <th>豁免</th>
+      <th></th>
+      <th></th>
+      <th>調整值</th>
+      <th>豁免</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>力量</strong></td>
+      <td>2</td>
+      <td>−4</td>
+      <td>−4</td>
+      <td><strong>敏捷</strong></td>
+      <td>11</td>
+      <td>+0</td>
+      <td>+0</td>
+      <td><strong>體質</strong></td>
+      <td>8</td>
+      <td>−1</td>
+      <td>−1</td>
+    </tr>
+    <tr>
+      <td><strong>智力</strong></td>
+      <td>1</td>
+      <td>−5</td>
+      <td>−5</td>
+      <td><strong>感知</strong></td>
+      <td>8</td>
+      <td>−1</td>
+      <td>−1</td>
+      <td><strong>魅力</strong></td>
+      <td>2</td>
+      <td>−4</td>
+      <td>−4</td>
+    </tr>
+  </tbody>
+</table>
+
+**感官** 盲視 10 呎；被動察覺 9<br>
+**語言** 無<br>
+**挑戰等級** 0（經驗值 10；熟練加值 +2）
+
+### 動作
+
+<hr>
+
+**_螫刺。_** _近戰攻擊擲骰：_ +2，觸及 5 呎。_命中：_ 1 點穿刺傷害，外加 3 (1d6) 點毒素傷害。
+
+## 海馬（Seahorse）
+
+_微型野獸，無陣營_
+
+**護甲等級** 12 **先攻** +1 (11) <br>
+**生命值** 1 (1d4 − 1) <br>
+**速度** 5 呎，游泳 20 呎 <br>
+
+<table>
+  <thead>
+    <tr>
+      <th></th>
+      <th></th>
+      <th>調整值</th>
+      <th>豁免</th>
+      <th></th>
+      <th></th>
+      <th>調整值</th>
+      <th>豁免</th>
+      <th></th>
+      <th></th>
+      <th>調整值</th>
+      <th>豁免</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>力量</strong></td>
+      <td>1</td>
+      <td>−5</td>
+      <td>−5</td>
+      <td><strong>敏捷</strong></td>
+      <td>12</td>
+      <td>+1</td>
+      <td>+1</td>
+      <td><strong>體質</strong></td>
+      <td>8</td>
+      <td>−1</td>
+      <td>−1</td>
+    </tr>
+    <tr>
+      <td><strong>智力</strong></td>
+      <td>1</td>
+      <td>−5</td>
+      <td>−5</td>
+      <td><strong>感知</strong></td>
+      <td>10</td>
+      <td>+0</td>
+      <td>+0</td>
+      <td><strong>魅力</strong></td>
+      <td>2</td>
+      <td>−4</td>
+      <td>−4</td>
+    </tr>
+  </tbody>
+</table>
+
+**技能** 察覺 +2，隱匿 +5<br>
+**感官** 被動察覺 12<br>
+**語言** 無<br>
+**挑戰等級** 0（經驗值 0；熟練加值 +2）
+
+### 特徵
+
+<hr>
+
+**_水中呼吸。_** 海馬只能在水中呼吸。
+
+### 動作
+
+<hr>
+
+**_氣泡衝刺。_** 在水中時，海馬可以移動最多等同游泳速度的距離，且不會引發借機攻擊。
