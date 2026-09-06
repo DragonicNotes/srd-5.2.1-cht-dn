@@ -13807,5 +13807,22 @@
     "status": "approved",
     "is_term": true,
     "notes": "彩色龍。"
+  },
+  "Holy Water": {
+    "zh": "聖水",
+    "status": "approved",
+    "is_term": true
+  },
+  "Warrior Infantry": {
+    "zh": "步兵戰士",
+    "status": "approved",
+    "is_term": true,
+    "notes": "NPC 數據欄名。"
+  },
+  "Warrior Veteran": {
+    "zh": "老兵戰士",
+    "status": "approved",
+    "is_term": true,
+    "notes": "NPC 數據欄名。"
   }
 }
