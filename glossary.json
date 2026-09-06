@@ -11114,5 +11114,93 @@
     "status": "approved",
     "is_term": true,
     "notes": "野蠻人子職業。"
+  },
+  "Bardic Inspiration": {
+    "zh": "吟遊靈感",
+    "status": "approved",
+    "is_term": true
+  },
+  "Jack of All Trades": {
+    "zh": "萬事通",
+    "status": "approved",
+    "is_term": true
+  },
+  "Font of Inspiration": {
+    "zh": "靈感之泉",
+    "status": "approved",
+    "is_term": true
+  },
+  "Countercharm": {
+    "zh": "反制惑控",
+    "status": "approved",
+    "is_term": true
+  },
+  "Magical Secrets": {
+    "zh": "魔法奧秘",
+    "status": "approved",
+    "is_term": true
+  },
+  "Superior Inspiration": {
+    "zh": "卓越靈感",
+    "status": "approved",
+    "is_term": true
+  },
+  "Words of Creation": {
+    "zh": "創世真言",
+    "status": "approved",
+    "is_term": true
+  },
+  "College of Lore": {
+    "zh": "傳說學院",
+    "status": "approved",
+    "is_term": true,
+    "notes": "吟遊詩人子職業。"
+  },
+  "Bonus Proficiencies": {
+    "zh": "額外熟練",
+    "status": "approved",
+    "is_term": true
+  },
+  "Cutting Words": {
+    "zh": "刻薄言詞",
+    "status": "approved",
+    "is_term": true
+  },
+  "Magical Discoveries": {
+    "zh": "魔法發現",
+    "status": "approved",
+    "is_term": true
+  },
+  "Peerless Skill": {
+    "zh": "絕世技藝",
+    "status": "approved",
+    "is_term": true
+  },
+  "Bardic Die": {
+    "zh": "吟遊骰",
+    "status": "approved",
+    "is_term": true
+  },
+  "Entertainer's Pack": {
+    "zh": "藝人包",
+    "status": "approved",
+    "is_term": true
+  },
+  "Prepared Spells": {
+    "zh": "已準備法術",
+    "status": "approved",
+    "is_term": true
+  },
+  "Special": {
+    "zh": "特殊",
+    "status": "approved",
+    "is_term": true,
+    "notes": "法術列表表格欄位（Ritual/Concentration/Material 標記）。"
+  },
+  "Befuddlement": {
+    "zh": "惑亂",
+    "status": "approved",
+    "is_term": true,
+    "notes": "2024 新增法術，5.1 未匯入。"
   }
 }
