@@ -13080,5 +13080,11 @@
     "status": "approved",
     "is_term": true,
     "notes": "邪魔（Fiend）子類型，與惡魔（Demon）區分；與小寫 devil 共用譯名。"
+  },
+  "Speak with Beasts and Plants": {
+    "zh": "與野獸和植物交談",
+    "status": "approved",
+    "is_term": true,
+    "notes": "精類（Fey）常見特徵。"
   }
 }
