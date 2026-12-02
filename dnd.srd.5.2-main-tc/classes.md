@@ -19,7 +19,7 @@
       <td>力量與體質</td>
     </tr>
     <tr>
-      <td>技能熟練</td>
+      <td>技能熟練（Skill Proficiencies）</td>
       <td>選擇 2 項：馴獸、運動、威嚇、自然、察覺或生存</td>
     </tr>
     <tr>
@@ -95,7 +95,7 @@
     <tr>
       <td>4</td>
       <td>+2</td>
-      <td>屬性提升</td>
+      <td>屬性提升（Ability Score Improvement）</td>
       <td>3</td>
       <td>+2</td>
       <td>3</td>
@@ -127,7 +127,7 @@
     <tr>
       <td>8</td>
       <td>+3</td>
-      <td>屬性提升</td>
+      <td>屬性提升（Ability Score Improvement）</td>
       <td>4</td>
       <td>+2</td>
       <td>3</td>
@@ -159,7 +159,7 @@
     <tr>
       <td>12</td>
       <td>+4</td>
-      <td>屬性提升</td>
+      <td>屬性提升（Ability Score Improvement）</td>
       <td>5</td>
       <td>+3</td>
       <td>4</td>
@@ -191,7 +191,7 @@
     <tr>
       <td>16</td>
       <td>+5</td>
-      <td>屬性提升</td>
+      <td>屬性提升（Ability Score Improvement）</td>
       <td>5</td>
       <td>+4</td>
       <td>4</td>
@@ -389,7 +389,7 @@ _將狂怒引導為狂暴之力_
       <td>敏捷與魅力</td>
     </tr>
     <tr>
-      <td>技能熟練</td>
+      <td>技能熟練（Skill Proficiencies）</td>
       <td>任選 3 項技能（見「遊戲進行」）</td>
     </tr>
     <tr>
@@ -526,7 +526,7 @@ _將狂怒引導為狂暴之力_
     <tr>
       <td>4</td>
       <td>+2</td>
-      <td>屬性提升</td>
+      <td>屬性提升（Ability Score Improvement）</td>
       <td>D6</td>
       <td>3</td>
       <td>7</td>
@@ -602,7 +602,7 @@ _將狂怒引導為狂暴之力_
     <tr>
       <td>8</td>
       <td>+3</td>
-      <td>屬性提升</td>
+      <td>屬性提升（Ability Score Improvement）</td>
       <td>D8</td>
       <td>3</td>
       <td>12</td>
@@ -678,7 +678,7 @@ _將狂怒引導為狂暴之力_
     <tr>
       <td>12</td>
       <td>+4</td>
-      <td>屬性提升</td>
+      <td>屬性提升（Ability Score Improvement）</td>
       <td>D10</td>
       <td>4</td>
       <td>16</td>
@@ -754,7 +754,7 @@ _將狂怒引導為狂暴之力_
     <tr>
       <td>16</td>
       <td>+5</td>
-      <td>屬性提升</td>
+      <td>屬性提升（Ability Score Improvement）</td>
       <td>D12</td>
       <td>4</td>
       <td>18</td>
@@ -947,7 +947,7 @@ _施法法器。_ 你可以使用樂器作為吟遊詩人法術的施法法器�
   </thead>
   <tbody>
     <tr>
-      <td>舞光術</td>
+      <td>舞光術（Dancing Lights）</td>
       <td>幻術系</td>
       <td>C</td>
     </tr>
@@ -957,42 +957,42 @@ _施法法器。_ 你可以使用樂器作為吟遊詩人法術的施法法器�
       <td>—</td>
     </tr>
     <tr>
-      <td>法師之手</td>
+      <td>法師之手（Mage Hand）</td>
       <td>咒法系</td>
       <td>—</td>
     </tr>
     <tr>
-      <td>修復術</td>
+      <td>修復術（Mending）</td>
       <td>變化系</td>
       <td>—</td>
     </tr>
     <tr>
-      <td>傳話術</td>
+      <td>傳話術（Message）</td>
       <td>變化系</td>
       <td>—</td>
     </tr>
     <tr>
-      <td>次級幻象</td>
+      <td>次級幻象（Minor Illusion）</td>
       <td>幻術系</td>
       <td>—</td>
     </tr>
     <tr>
-      <td>魔法伎倆</td>
+      <td>魔法伎倆（Prestidigitation）</td>
       <td>變化系</td>
       <td>—</td>
     </tr>
     <tr>
-      <td>星芒微光</td>
+      <td>星芒微光（Starry Wisp）</td>
       <td>塑能系</td>
       <td>—</td>
     </tr>
     <tr>
-      <td>真實打擊</td>
+      <td>真實打擊（True Strike）</td>
       <td>預言系</td>
       <td>—</td>
     </tr>
     <tr>
-      <td>惡言相向</td>
+      <td>惡言相向（Vicious Mockery）</td>
       <td>惑控系</td>
       <td>—</td>
     </tr>
@@ -1011,117 +1011,117 @@ _施法法器。_ 你可以使用樂器作為吟遊詩人法術的施法法器�
   </thead>
   <tbody>
     <tr>
-      <td>馴獸術</td>
+      <td>馴獸術（Animal Friendship）</td>
       <td>惑控系</td>
       <td>—</td>
     </tr>
     <tr>
-      <td>禍根術</td>
+      <td>禍根術（Bane）</td>
       <td>惑控系</td>
       <td>C</td>
     </tr>
     <tr>
-      <td>魅惑人類</td>
+      <td>魅惑人類（Charm Person）</td>
       <td>惑控系</td>
       <td>—</td>
     </tr>
     <tr>
-      <td>眩光爆</td>
+      <td>眩光爆（Color Spray）</td>
       <td>幻術系</td>
       <td>—</td>
     </tr>
     <tr>
-      <td>命令術</td>
+      <td>命令術（Command）</td>
       <td>惑控系</td>
       <td>—</td>
     </tr>
     <tr>
-      <td>領悟語言</td>
+      <td>領悟語言（Comprehend Languages）</td>
       <td>預言系</td>
       <td>R</td>
     </tr>
     <tr>
-      <td>治療傷口</td>
+      <td>治療傷口（Cure Wounds）</td>
       <td>防護系</td>
       <td>—</td>
     </tr>
     <tr>
-      <td>探測魔法</td>
+      <td>探測魔法（Detect Magic）</td>
       <td>預言系</td>
       <td>C, R</td>
     </tr>
     <tr>
-      <td>易容術</td>
+      <td>易容術（Disguise Self）</td>
       <td>幻術系</td>
       <td>—</td>
     </tr>
     <tr>
-      <td>不和諧低語</td>
+      <td>不和諧低語（Dissonant Whispers）</td>
       <td>惑控系</td>
       <td>—</td>
     </tr>
     <tr>
-      <td>精靈之火</td>
+      <td>精靈之火（Faerie Fire）</td>
       <td>塑能系</td>
       <td>C</td>
     </tr>
     <tr>
-      <td>羽落術</td>
+      <td>羽落術（Feather Fall）</td>
       <td>變化系</td>
       <td>—</td>
     </tr>
     <tr>
-      <td>療癒真言</td>
+      <td>療癒真言（Healing Word）</td>
       <td>防護系</td>
       <td>—</td>
     </tr>
     <tr>
-      <td>英雄氣概</td>
+      <td>英雄氣概（Heroism）</td>
       <td>惑控系</td>
       <td>C</td>
     </tr>
     <tr>
-      <td>駭人大笑</td>
+      <td>駭人大笑（Hideous Laughter）</td>
       <td>惑控系</td>
       <td>C</td>
     </tr>
     <tr>
-      <td>鑑定術</td>
+      <td>鑑定術（Identify）</td>
       <td>預言系</td>
       <td>R, M</td>
     </tr>
     <tr>
-      <td>幻象密文</td>
+      <td>幻象密文（Illusory Script）</td>
       <td>幻術系</td>
       <td>R, M</td>
     </tr>
     <tr>
-      <td>大步疾行</td>
+      <td>大步疾行（Longstrider）</td>
       <td>變化系</td>
       <td>—</td>
     </tr>
     <tr>
-      <td>無聲幻影</td>
+      <td>無聲幻影（Silent Image）</td>
       <td>幻術系</td>
       <td>C</td>
     </tr>
     <tr>
-      <td>睡眠術</td>
+      <td>睡眠術（Sleep）</td>
       <td>惑控系</td>
       <td>C</td>
     </tr>
     <tr>
-      <td>與動物交談</td>
+      <td>與動物交談（Speak with Animals）</td>
       <td>預言系</td>
       <td>R</td>
     </tr>
     <tr>
-      <td>雷鳴波</td>
+      <td>雷鳴波（Thunderwave）</td>
       <td>塑能系</td>
       <td>—</td>
     </tr>
     <tr>
-      <td>隱形僕役</td>
+      <td>隱形僕役（Unseen Servant）</td>
       <td>咒法系</td>
       <td>R</td>
     </tr>
@@ -1140,112 +1140,112 @@ _施法法器。_ 你可以使用樂器作為吟遊詩人法術的施法法器�
   </thead>
   <tbody>
     <tr>
-      <td>援助術</td>
+      <td>援助術（Aid）</td>
       <td>防護系</td>
       <td>—</td>
     </tr>
     <tr>
-      <td>動物使者</td>
+      <td>動物使者（Animal Messenger）</td>
       <td>惑控系</td>
       <td>R</td>
     </tr>
     <tr>
-      <td>目盲／耳聾</td>
+      <td>目盲／耳聾（Blindness/Deafness）</td>
       <td>變化系</td>
       <td>—</td>
     </tr>
     <tr>
-      <td>情緒穩定</td>
+      <td>情緒穩定（Calm Emotions）</td>
       <td>惑控系</td>
       <td>C</td>
     </tr>
     <tr>
-      <td>探測思維</td>
+      <td>探測思維（Detect Thoughts）</td>
       <td>預言系</td>
       <td>C</td>
     </tr>
     <tr>
-      <td>增強屬性</td>
+      <td>增強屬性（Enhance Ability）</td>
       <td>變化系</td>
       <td>C</td>
     </tr>
     <tr>
-      <td>巨化/縮小</td>
+      <td>巨化/縮小（Enlarge/Reduce）</td>
       <td>變化系</td>
       <td>C</td>
     </tr>
     <tr>
-      <td>魅惑心神</td>
+      <td>魅惑心神（Enthrall）</td>
       <td>惑控系</td>
       <td>C</td>
     </tr>
     <tr>
-      <td>灼熱金屬</td>
+      <td>灼熱金屬（Heat Metal）</td>
       <td>變化系</td>
       <td>C</td>
     </tr>
     <tr>
-      <td>定身術</td>
+      <td>定身術（Hold Person）</td>
       <td>惑控系</td>
       <td>C</td>
     </tr>
     <tr>
-      <td>隱形術</td>
+      <td>隱形術（Invisibility）</td>
       <td>幻術系</td>
       <td>C</td>
     </tr>
     <tr>
-      <td>開鎖術</td>
+      <td>開鎖術（Knock）</td>
       <td>變化系</td>
       <td>—</td>
     </tr>
     <tr>
-      <td>次級復原術</td>
+      <td>次級復原術（Lesser Restoration）</td>
       <td>防護系</td>
       <td>—</td>
     </tr>
     <tr>
-      <td>定位動植物</td>
+      <td>定位動植物（Locate Animals or Plants）</td>
       <td>預言系</td>
       <td>R</td>
     </tr>
     <tr>
-      <td>定位物品</td>
+      <td>定位物品（Locate Object）</td>
       <td>預言系</td>
       <td>C</td>
     </tr>
     <tr>
-      <td>魔法之口</td>
+      <td>魔法之口（Magic Mouth）</td>
       <td>幻術系</td>
       <td>R, M</td>
     </tr>
     <tr>
-      <td>鏡影術</td>
+      <td>鏡影術（Mirror Image）</td>
       <td>幻術系</td>
       <td>—</td>
     </tr>
     <tr>
-      <td>洞悉隱形</td>
+      <td>洞悉隱形（See Invisibility）</td>
       <td>預言系</td>
       <td>—</td>
     </tr>
     <tr>
-      <td>碎裂術</td>
+      <td>碎裂術（Shatter）</td>
       <td>塑能系</td>
       <td>—</td>
     </tr>
     <tr>
-      <td>沉默術</td>
+      <td>沉默術（Silence）</td>
       <td>幻術系</td>
       <td>C, R</td>
     </tr>
     <tr>
-      <td>暗示術</td>
+      <td>暗示術（Suggestion）</td>
       <td>惑控系</td>
       <td>C</td>
     </tr>
     <tr>
-      <td>真言結界</td>
+      <td>真言結界（Zone of Truth）</td>
       <td>惑控系</td>
       <td>—</td>
     </tr>
@@ -1264,57 +1264,57 @@ _施法法器。_ 你可以使用樂器作為吟遊詩人法術的施法法器�
   </thead>
   <tbody>
     <tr>
-      <td>賦予詛咒</td>
+      <td>賦予詛咒（Bestow Curse）</td>
       <td>死靈系</td>
       <td>C</td>
     </tr>
     <tr>
-      <td>千里眼</td>
+      <td>千里眼（Clairvoyance）</td>
       <td>預言系</td>
       <td>C, M</td>
     </tr>
     <tr>
-      <td>驅散魔法</td>
+      <td>驅散魔法（Dispel Magic）</td>
       <td>防護系</td>
       <td>—</td>
     </tr>
     <tr>
-      <td>恐懼術</td>
+      <td>恐懼術（Fear）</td>
       <td>幻術系</td>
       <td>C</td>
     </tr>
     <tr>
-      <td>防護符文</td>
+      <td>防護符文（Glyph of Warding）</td>
       <td>防護系</td>
       <td>M</td>
     </tr>
     <tr>
-      <td>催眠圖紋</td>
+      <td>催眠圖紋（Hypnotic Pattern）</td>
       <td>幻術系</td>
       <td>C</td>
     </tr>
     <tr>
-      <td>高等幻影</td>
+      <td>高等幻影（Major Image）</td>
       <td>幻術系</td>
       <td>C</td>
     </tr>
     <tr>
-      <td>群體療癒真言</td>
+      <td>群體療癒真言（Mass Healing Word）</td>
       <td>防護系</td>
       <td>—</td>
     </tr>
     <tr>
-      <td>反探測術</td>
+      <td>反探測術（Nondetection）</td>
       <td>防護系</td>
       <td>M</td>
     </tr>
     <tr>
-      <td>植物生長</td>
+      <td>植物生長（Plant Growth）</td>
       <td>變化系</td>
       <td>—</td>
     </tr>
     <tr>
-      <td>傳訊術</td>
+      <td>傳訊術（Sending）</td>
       <td>預言系</td>
       <td>—</td>
     </tr>
@@ -1324,27 +1324,27 @@ _施法法器。_ 你可以使用樂器作為吟遊詩人法術的施法法器�
       <td>C</td>
     </tr>
     <tr>
-      <td>與死者交談</td>
+      <td>與死者交談（Speak with Dead）</td>
       <td>死靈系</td>
       <td>—</td>
     </tr>
     <tr>
-      <td>與植物交談</td>
+      <td>與植物交談（Speak with Plants）</td>
       <td>變化系</td>
       <td>—</td>
     </tr>
     <tr>
-      <td>惡臭雲霧</td>
+      <td>惡臭雲霧（Stinking Cloud）</td>
       <td>咒法系</td>
       <td>C</td>
     </tr>
     <tr>
-      <td>小屋術</td>
+      <td>小屋術（Tiny Hut）</td>
       <td>塑能系</td>
       <td>R</td>
     </tr>
     <tr>
-      <td>通曉語言</td>
+      <td>通曉語言（Tongues）</td>
       <td>預言系</td>
       <td>—</td>
     </tr>
@@ -1363,52 +1363,52 @@ _施法法器。_ 你可以使用樂器作為吟遊詩人法術的施法法器�
   </thead>
   <tbody>
     <tr>
-      <td>魅惑怪物</td>
+      <td>魅惑怪物（Charm Monster）</td>
       <td>惑控系</td>
       <td>—</td>
     </tr>
     <tr>
-      <td>強制驅使</td>
+      <td>強制驅使（Compulsion）</td>
       <td>惑控系</td>
       <td>C</td>
     </tr>
     <tr>
-      <td>混亂術</td>
+      <td>混亂術（Confusion）</td>
       <td>惑控系</td>
       <td>C</td>
     </tr>
     <tr>
-      <td>次元門</td>
+      <td>次元門（Dimension Door）</td>
       <td>咒法系</td>
       <td>—</td>
     </tr>
     <tr>
-      <td>自由行動</td>
+      <td>自由行動（Freedom of Movement）</td>
       <td>防護系</td>
       <td>—</td>
     </tr>
     <tr>
-      <td>高等隱形術</td>
+      <td>高等隱形術（Greater Invisibility）</td>
       <td>幻術系</td>
       <td>C</td>
     </tr>
     <tr>
-      <td>幻境地形</td>
+      <td>幻境地形（Hallucinatory Terrain）</td>
       <td>幻術系</td>
       <td>—</td>
     </tr>
     <tr>
-      <td>定位生物</td>
+      <td>定位生物（Locate Creature）</td>
       <td>預言系</td>
       <td>C</td>
     </tr>
     <tr>
-      <td>幻影殺手</td>
+      <td>幻影殺手（Phantasmal Killer）</td>
       <td>幻術系</td>
       <td>C</td>
     </tr>
     <tr>
-      <td>變形術</td>
+      <td>變形術（Polymorph）</td>
       <td>變化系</td>
       <td>C</td>
     </tr>
@@ -1427,87 +1427,87 @@ _施法法器。_ 你可以使用樂器作為吟遊詩人法術的施法法器�
   </thead>
   <tbody>
     <tr>
-      <td>器物復生術</td>
+      <td>器物復生術（Animate Objects）</td>
       <td>變化系</td>
       <td>C</td>
     </tr>
     <tr>
-      <td>喚醒術</td>
+      <td>喚醒術（Awaken）</td>
       <td>變化系</td>
       <td>M</td>
     </tr>
     <tr>
-      <td>支配人類</td>
+      <td>支配人類（Dominate Person）</td>
       <td>惑控系</td>
       <td>C</td>
     </tr>
     <tr>
-      <td>夢境術</td>
+      <td>夢境術（Dream）</td>
       <td>幻術系</td>
       <td>—</td>
     </tr>
     <tr>
-      <td>魔誓術</td>
+      <td>魔誓術（Geas）</td>
       <td>惑控系</td>
       <td>—</td>
     </tr>
     <tr>
-      <td>高等復原術</td>
+      <td>高等復原術（Greater Restoration）</td>
       <td>防護系</td>
       <td>M</td>
     </tr>
     <tr>
-      <td>定身怪物</td>
+      <td>定身怪物（Hold Monster）</td>
       <td>惑控系</td>
       <td>C</td>
     </tr>
     <tr>
-      <td>傳說知識</td>
+      <td>傳說知識（Legend Lore）</td>
       <td>預言系</td>
       <td>M</td>
     </tr>
     <tr>
-      <td>群體治療傷口</td>
+      <td>群體治療傷口（Mass Cure Wounds）</td>
       <td>防護系</td>
       <td>—</td>
     </tr>
     <tr>
-      <td>誤導術</td>
+      <td>誤導術（Mislead）</td>
       <td>幻術系</td>
       <td>C</td>
     </tr>
     <tr>
-      <td>修改記憶</td>
+      <td>修改記憶（Modify Memory）</td>
       <td>惑控系</td>
       <td>C</td>
     </tr>
     <tr>
-      <td>位面束縛</td>
+      <td>位面束縛（Planar Binding）</td>
       <td>防護系</td>
       <td>M</td>
     </tr>
     <tr>
-      <td>復生術</td>
+      <td>復生術（Raise Dead）</td>
       <td>死靈系</td>
       <td>M</td>
     </tr>
     <tr>
-      <td>探知術</td>
+      <td>探知術（Scrying）</td>
       <td>預言系</td>
       <td>C, M</td>
     </tr>
     <tr>
-      <td>偽裝術</td>
+      <td>偽裝術（Seeming）</td>
       <td>幻術系</td>
       <td>—</td>
     </tr>
     <tr>
-      <td>心靈感應羈絆</td>
+      <td>心靈感應羈絆（Telepathic Bond）</td>
       <td>預言系</td>
       <td>R</td>
     </tr>
     <tr>
-      <td>傳送法陣</td>
+      <td>傳送法陣（Teleportation Circle）</td>
       <td>咒法系</td>
       <td>M</td>
     </tr>
@@ -1526,42 +1526,42 @@ _施法法器。_ 你可以使用樂器作為吟遊詩人法術的施法法器�
   </thead>
   <tbody>
     <tr>
-      <td>惡眼之視</td>
+      <td>惡眼之視（Eyebite）</td>
       <td>死靈系</td>
       <td>C</td>
     </tr>
     <tr>
-      <td>尋徑術</td>
+      <td>尋徑術（Find the Path）</td>
       <td>預言系</td>
       <td>C, M</td>
     </tr>
     <tr>
-      <td>守衛結界</td>
+      <td>守衛結界（Guards and Wards）</td>
       <td>防護系</td>
       <td>M</td>
     </tr>
     <tr>
-      <td>英雄盛宴</td>
+      <td>英雄盛宴（Heroes' Feast）</td>
       <td>咒法系</td>
       <td>M</td>
     </tr>
     <tr>
-      <td>無法抗拒之舞</td>
+      <td>無法抗拒之舞（Irresistible Dance）</td>
       <td>惑控系</td>
       <td>C</td>
     </tr>
     <tr>
-      <td>群體暗示</td>
+      <td>群體暗示（Mass Suggestion）</td>
       <td>惑控系</td>
       <td>—</td>
     </tr>
     <tr>
-      <td>預設幻象</td>
+      <td>預設幻象（Programmed Illusion）</td>
       <td>幻術系</td>
       <td>M</td>
     </tr>
     <tr>
-      <td>真實視覺</td>
+      <td>真實視覺（True Seeing）</td>
       <td>預言系</td>
       <td>M</td>
     </tr>
@@ -1580,57 +1580,57 @@ _施法法器。_ 你可以使用樂器作為吟遊詩人法術的施法法器�
   </thead>
   <tbody>
     <tr>
-      <td>奧法之劍</td>
+      <td>奧法之劍（Arcane Sword）</td>
       <td>塑能系</td>
       <td>C, M</td>
     </tr>
     <tr>
-      <td>以太化</td>
+      <td>以太化（Etherealness）</td>
       <td>咒法系</td>
       <td>—</td>
     </tr>
     <tr>
-      <td>力場牢籠</td>
+      <td>力場牢籠（Forcecage）</td>
       <td>塑能系</td>
       <td>C, M</td>
     </tr>
     <tr>
-      <td>華麗宅邸</td>
+      <td>華麗宅邸（Magnificent Mansion）</td>
       <td>咒法系</td>
       <td>M</td>
     </tr>
     <tr>
-      <td>奧法幻境</td>
+      <td>奧法幻境（Mirage Arcane）</td>
       <td>幻術系</td>
       <td>—</td>
     </tr>
     <tr>
-      <td>稜彩噴射</td>
+      <td>稜彩噴射（Prismatic Spray）</td>
       <td>塑能系</td>
       <td>—</td>
     </tr>
     <tr>
-      <td>投影分身</td>
+      <td>投影分身（Project Image）</td>
       <td>幻術系</td>
       <td>C, M</td>
     </tr>
     <tr>
-      <td>再生術</td>
+      <td>再生術（Regenerate）</td>
       <td>變化系</td>
       <td>—</td>
     </tr>
     <tr>
-      <td>復活術</td>
+      <td>復活術（Resurrection）</td>
       <td>死靈系</td>
       <td>M</td>
     </tr>
     <tr>
-      <td>符文術</td>
+      <td>符文術（Symbol）</td>
       <td>防護系</td>
       <td>M</td>
     </tr>
     <tr>
-      <td>傳送術</td>
+      <td>傳送術（Teleport）</td>
       <td>咒法系</td>
       <td>—</td>
     </tr>
@@ -1649,32 +1649,32 @@ _施法法器。_ 你可以使用樂器作為吟遊詩人法術的施法法器�
   </thead>
   <tbody>
     <tr>
-      <td>厭惡／親近術</td>
+      <td>厭惡／親近術（Antipathy/Sympathy）</td>
       <td>惑控系</td>
       <td>—</td>
     </tr>
     <tr>
-      <td>惑亂</td>
+      <td>惑亂（Befuddlement）</td>
       <td>惑控系</td>
       <td>—</td>
     </tr>
     <tr>
-      <td>支配怪物</td>
+      <td>支配怪物（Dominate Monster）</td>
       <td>惑控系</td>
       <td>C</td>
     </tr>
     <tr>
-      <td>巧言術</td>
+      <td>巧言術（Glibness）</td>
       <td>惑控系</td>
       <td>—</td>
     </tr>
     <tr>
-      <td>心靈屏障</td>
+      <td>心靈屏障（Mind Blank）</td>
       <td>防護系</td>
       <td>—</td>
     </tr>
     <tr>
-      <td>律令震懾</td>
+      <td>律令震懾（Power Word Stun）</td>
       <td>惑控系</td>
       <td>—</td>
     </tr>
@@ -1693,27 +1693,27 @@ _施法法器。_ 你可以使用樂器作為吟遊詩人法術的施法法器�
   </thead>
   <tbody>
     <tr>
-      <td>先知術</td>
+      <td>先知術（Foresight）</td>
       <td>預言系</td>
       <td>—</td>
     </tr>
     <tr>
-      <td>律令治療</td>
+      <td>律令治療（Power Word Heal）</td>
       <td>惑控系</td>
       <td>—</td>
     </tr>
     <tr>
-      <td>律令死亡</td>
+      <td>律令死亡（Power Word Kill）</td>
       <td>惑控系</td>
       <td>—</td>
     </tr>
     <tr>
-      <td>稜彩之牆</td>
+      <td>稜彩之牆（Prismatic Wall）</td>
       <td>防護系</td>
       <td>—</td>
     </tr>
     <tr>
-      <td>真實變形</td>
+      <td>真實變形（True Polymorph）</td>
       <td>變化系</td>
       <td>C</td>
     </tr>
@@ -1762,7 +1762,7 @@ _探尋魔法知識的深淵_
       <td>感知與魅力</td>
     </tr>
     <tr>
-      <td>技能熟練</td>
+      <td>技能熟練（Skill Proficiencies）</td>
       <td>選擇 2 項：歷史、洞悉、醫藥、說服或宗教</td>
     </tr>
     <tr>
@@ -1888,7 +1888,7 @@ _探尋魔法知識的深淵_
     <tr>
       <td>4</td>
       <td>+2</td>
-      <td>屬性提升</td>
+      <td>屬性提升（Ability Score Improvement）</td>
       <td>2</td>
       <td>4</td>
       <td>7</td>
@@ -1956,7 +1956,7 @@ _探尋魔法知識的深淵_
     <tr>
       <td>8</td>
       <td>+3</td>
-      <td>屬性提升</td>
+      <td>屬性提升（Ability Score Improvement）</td>
       <td>3</td>
       <td>4</td>
       <td>12</td>
@@ -2024,7 +2024,7 @@ _探尋魔法知識的深淵_
     <tr>
       <td>12</td>
       <td>+4</td>
-      <td>屬性提升</td>
+      <td>屬性提升（Ability Score Improvement）</td>
       <td>3</td>
       <td>5</td>
       <td>16</td>
@@ -2092,7 +2092,7 @@ _探尋魔法知識的深淵_
     <tr>
       <td>16</td>
       <td>+5</td>
-      <td>屬性提升</td>
+      <td>屬性提升（Ability Score Improvement）</td>
       <td>3</td>
       <td>5</td>
       <td>18</td>
@@ -2177,7 +2177,7 @@ _探尋魔法知識的深淵_
   </tbody>
 </table>
 
-#### 1 級：施法
+#### 1 級：施法（Spellcasting）
 
 你已學會透過祈禱與冥想施展法術。施法規則見「法術」，以下內容詳述如何將這些規則套用於牧師法術，該職業敘述稍後會列出牧師法術列表。
 
@@ -2201,7 +2201,7 @@ _施法屬性。_ 感知是你施展牧師法術時的施法屬性。
 
 _施法法器。_ 你可以使用聖徽作為牧師法術的施法法器（Spellcasting Focus）。
 
-#### 1 級：神聖秩序
+#### 1 級：神聖秩序（Divine Order）
 
 你已將自己奉獻給以下神聖角色之一，由你選擇。
 
@@ -2209,7 +2209,7 @@ _護衛者（Protector）。_ 你受過戰鬥訓練，獲得軍用武器的熟�
 
 _奇術師（Thaumaturge）。_ 你從牧師法術列表中額外學會一個戲法。此外，你與神聖之間的神秘連結會為你的智力（奧秘或宗教）檢定帶來加值。此加值等於你的感知調整值（最低 +1）。
 
-#### 2 級：引導神力
+#### 2 級：引導神力（Channel Divinity）
 
 你可以直接從外層位面引導神聖能量，來驅動魔法效果。你一開始擁有兩種這樣的效果：神聖火花（Divine Spark）與驅逐不死（Turn Undead），詳述如下。每次你使用本職業的引導神力，選擇要創造本職業的哪一種引導神力效果。你在更高的牧師等級會獲得額外的效果選項。
 
@@ -2223,19 +2223,19 @@ _神聖火花。_ 作為施法動作，你將聖徽指向你能看見、且在 3
 
 _驅逐不死。_ 作為施法動作，你舉起聖徽，斥責不死生物。你選擇的每個在你 30 呎內的不死生物，都必須進行一次感知豁免。如果該生物豁免失敗，牠會獲得恐懼與失能狀態，持續 1 分鐘。在此期間，牠會在自己的回合中試圖盡可能遠離你。如果該生物受到任何傷害、你獲得失能狀態，或你死亡，此效果會提早結束。
 
-#### 3 級：牧師子職業
+#### 3 級：牧師子職業（Cleric Subclass）
 
 你獲得一個你選擇的牧師子職業。生命領域（Life Domain）子職業會在本職業敘述之後詳述。子職業是一種專精，會在特定牧師等級賦予你特性。在你此後的冒險生涯中，只要子職業特性的等級要求等於或低於你的牧師等級，你就會獲得該特性。
 
-#### 4 級：屬性提升
+#### 4 級：屬性提升（Ability Score Improvement）
 
 你獲得屬性提升專長（見「專長」），或另一個你符合資格的專長。你在牧師 8 級、12 級與 16 級時再次獲得此特性。
 
-#### 5 級：灼燒不死
+#### 5 級：灼燒不死（Sear Undead）
 
 每當你使用驅逐不死時，你可以擲數量等同於你感知調整值（最低 1d8）的 d8，並將擲骰結果加總。任何在該次驅逐不死中豁免失敗的不死生物，會受到等同於總和的光耀傷害。此傷害不會提早結束該驅逐效果。
 
-#### 7 級：蒙福打擊
+#### 7 級：蒙福打擊（Blessed Strikes）
 
 神聖力量在戰鬥中充滿你的全身。你獲得以下選項之一，由你選擇（如果你從較舊書籍的牧師子職業中獲得這兩個選項的其中之一，僅使用你為此特性所選的選項）。
 
@@ -2243,11 +2243,11 @@ _神聖打擊。_ 你在自己的每個回合中一次，當你以武器進行�
 
 _強效施法。_ 將你的感知調整值加到你以任何牧師戲法造成的傷害上。
 
-#### 10 級：神聖干預
+#### 10 級：神聖干預（Divine Intervention）
 
 你可以呼喚你的神祇或萬神殿代你介入。作為施法動作，選擇任何一個不需要反應來施放的 5 級或更低等級的牧師法術。作為同一個動作的一部分，你不消耗法術位、也不需要材料構成要素，直接施放該法術。在你完成一次長休之前，你不能再次使用此特性。
 
-#### 14 級：精進蒙福打擊
+#### 14 級：精進蒙福打擊（Improved Blessed Strikes）
 
 你為蒙福打擊所選的選項變得更加強大。
 
@@ -2255,11 +2255,11 @@ _神聖打擊。_ 你的神聖打擊的額外傷害提升為 2d8。
 
 _強效施法。_ 當你施放牧師戲法並以此對一個生物造成傷害時，你可以為自己或 60 呎內的另一個生物注入活力，賦予其等同於你感知調整值兩倍的暫時生命值。
 
-#### 19 級：史詩恩賜
+#### 19 級：史詩恩賜（Epic Boon）
 
 你獲得一個史詩恩賜專長（見「專長」），或另一個你符合資格的專長。建議選擇恩賜：天命（Boon of Fate）。
 
-#### 20 級：強化神聖干預
+#### 20 級：強化神聖干預（Greater Divine Intervention）
 
 你可以呼喚更強大的神聖干預。當你使用神聖干預特性時，你可以在選擇法術時選擇許願術（Wish）。如果你這麼做，在你完成 2d4 次長休之前，你不能再次使用神聖干預。
 
@@ -2279,7 +2279,7 @@ _強效施法。_ 當你施放牧師戲法並以此對一個生物造成傷害�
   </thead>
   <tbody>
     <tr>
-      <td>指引術</td>
+      <td>指引術（Guidance）</td>
       <td>預言系</td>
       <td>C</td>
     </tr>
@@ -2289,7 +2289,7 @@ _強效施法。_ 當你施放牧師戲法並以此對一個生物造成傷害�
       <td>—</td>
     </tr>
     <tr>
-      <td>修復術</td>
+      <td>修復術（Mending）</td>
       <td>變化系</td>
       <td>—</td>
     </tr>
@@ -2299,17 +2299,17 @@ _強效施法。_ 當你施放牧師戲法並以此對一個生物造成傷害�
       <td>C</td>
     </tr>
     <tr>
-      <td>聖光火花</td>
+      <td>聖光火花（Sacred Flame）</td>
       <td>塑能系</td>
       <td>—</td>
     </tr>
     <tr>
-      <td>苟延殘喘</td>
+      <td>苟延殘喘（Spare the Dying）</td>
       <td>死靈系</td>
       <td>—</td>
     </tr>
     <tr>
-      <td>奇術</td>
+      <td>奇術（Thaumaturgy）</td>
       <td>變化系</td>
       <td>—</td>
     </tr>
@@ -2328,77 +2328,77 @@ _強效施法。_ 當你施放牧師戲法並以此對一個生物造成傷害�
   </thead>
   <tbody>
     <tr>
-      <td>禍根術</td>
+      <td>禍根術（Bane）</td>
       <td>惑控系</td>
       <td>C</td>
     </tr>
     <tr>
-      <td>祝福術</td>
+      <td>祝福術（Bless）</td>
       <td>惑控系</td>
       <td>C, M</td>
     </tr>
     <tr>
-      <td>命令術</td>
+      <td>命令術（Command）</td>
       <td>惑控系</td>
       <td>—</td>
     </tr>
     <tr>
-      <td>創造或消滅水</td>
+      <td>創造或消滅水（Create or Destroy Water）</td>
       <td>變化系</td>
       <td>—</td>
     </tr>
     <tr>
-      <td>治療傷口</td>
+      <td>治療傷口（Cure Wounds）</td>
       <td>防護系</td>
       <td>—</td>
     </tr>
     <tr>
-      <td>探測善惡</td>
+      <td>探測善惡（Detect Evil and Good）</td>
       <td>預言系</td>
       <td>C</td>
     </tr>
     <tr>
-      <td>探測魔法</td>
+      <td>探測魔法（Detect Magic）</td>
       <td>預言系</td>
       <td>C, R</td>
     </tr>
     <tr>
-      <td>探測毒素與疾病</td>
+      <td>探測毒素與疾病（Detect Poison and Disease）</td>
       <td>預言系</td>
       <td>C, R</td>
     </tr>
     <tr>
-      <td>引導箭</td>
+      <td>引導箭（Guiding Bolt）</td>
       <td>塑能系</td>
       <td>—</td>
     </tr>
     <tr>
-      <td>療癒真言</td>
+      <td>療癒真言（Healing Word）</td>
       <td>防護系</td>
       <td>—</td>
     </tr>
     <tr>
-      <td>造成傷口</td>
+      <td>造成傷口（Inflict Wounds）</td>
       <td>死靈系</td>
       <td>—</td>
     </tr>
     <tr>
-      <td>防護善惡</td>
+      <td>防護善惡（Protection from Evil and Good）</td>
       <td>防護系</td>
       <td>C, M</td>
     </tr>
     <tr>
-      <td>淨化飲食</td>
+      <td>淨化飲食（Purify Food and Drink）</td>
       <td>變化系</td>
       <td>R</td>
     </tr>
     <tr>
-      <td>庇護所</td>
+      <td>庇護所（Sanctuary）</td>
       <td>防護系</td>
       <td>—</td>
     </tr>
     <tr>
-      <td>信仰護盾</td>
+      <td>信仰護盾（Shield of Faith）</td>
       <td>防護系</td>
       <td>C</td>
     </tr>
@@ -2417,87 +2417,87 @@ _強效施法。_ 當你施放牧師戲法並以此對一個生物造成傷害�
   </thead>
   <tbody>
     <tr>
-      <td>援助術</td>
+      <td>援助術（Aid）</td>
       <td>防護系</td>
       <td>—</td>
     </tr>
     <tr>
-      <td>占卜術</td>
+      <td>占卜術（Augury）</td>
       <td>預言系</td>
       <td>R, M</td>
     </tr>
     <tr>
-      <td>目盲／耳聾</td>
+      <td>目盲／耳聾（Blindness/Deafness）</td>
       <td>變化系</td>
       <td>—</td>
     </tr>
     <tr>
-      <td>情緒穩定</td>
+      <td>情緒穩定（Calm Emotions）</td>
       <td>惑控系</td>
       <td>C</td>
     </tr>
     <tr>
-      <td>恆常火焰</td>
+      <td>恆常火焰（Continual Flame）</td>
       <td>塑能系</td>
       <td>M</td>
     </tr>
     <tr>
-      <td>增強屬性</td>
+      <td>增強屬性（Enhance Ability）</td>
       <td>變化系</td>
       <td>C</td>
     </tr>
     <tr>
-      <td>尋找陷阱</td>
+      <td>尋找陷阱（Find Traps）</td>
       <td>預言系</td>
       <td>—</td>
     </tr>
     <tr>
-      <td>安詳長眠</td>
+      <td>安詳長眠（Gentle Repose）</td>
       <td>死靈系</td>
       <td>R, M</td>
     </tr>
     <tr>
-      <td>定身術</td>
+      <td>定身術（Hold Person）</td>
       <td>惑控系</td>
       <td>C</td>
     </tr>
     <tr>
-      <td>次級復原術</td>
+      <td>次級復原術（Lesser Restoration）</td>
       <td>防護系</td>
       <td>—</td>
     </tr>
     <tr>
-      <td>定位物品</td>
+      <td>定位物品（Locate Object）</td>
       <td>預言系</td>
       <td>C</td>
     </tr>
     <tr>
-      <td>治療禱言</td>
+      <td>治療禱言（Prayer of Healing）</td>
       <td>防護系</td>
       <td>—</td>
     </tr>
     <tr>
-      <td>防護毒素</td>
+      <td>防護毒素（Protection from Poison）</td>
       <td>防護系</td>
       <td>—</td>
     </tr>
     <tr>
-      <td>沉默術</td>
+      <td>沉默術（Silence）</td>
       <td>幻術系</td>
       <td>C, R</td>
     </tr>
     <tr>
-      <td>靈體武器</td>
+      <td>靈體武器（Spiritual Weapon）</td>
       <td>塑能系</td>
       <td>C</td>
     </tr>
     <tr>
-      <td>守護羈絆</td>
+      <td>守護羈絆（Warding Bond）</td>
       <td>防護系</td>
       <td>M</td>
     </tr>
     <tr>
-      <td>真言結界</td>
+      <td>真言結界（Zone of Truth）</td>
       <td>惑控系</td>
       <td>—</td>
     </tr>
@@ -2516,97 +2516,97 @@ _強效施法。_ 當你施放牧師戲法並以此對一個生物造成傷害�
   </thead>
   <tbody>
     <tr>
-      <td>屍體復生術</td>
+      <td>屍體復生術（Animate Dead）</td>
       <td>死靈系</td>
       <td>—</td>
     </tr>
     <tr>
-      <td>希望燈塔</td>
+      <td>希望燈塔（Beacon of Hope）</td>
       <td>防護系</td>
       <td>C</td>
     </tr>
     <tr>
-      <td>賦予詛咒</td>
+      <td>賦予詛咒（Bestow Curse）</td>
       <td>死靈系</td>
       <td>C</td>
     </tr>
     <tr>
-      <td>千里眼</td>
+      <td>千里眼（Clairvoyance）</td>
       <td>預言系</td>
       <td>C, M</td>
     </tr>
     <tr>
-      <td>創造食物與水</td>
+      <td>創造食物與水（Create Food and Water）</td>
       <td>咒法系</td>
       <td>—</td>
     </tr>
     <tr>
-      <td>日光術</td>
+      <td>日光術（Daylight）</td>
       <td>塑能系</td>
       <td>—</td>
     </tr>
     <tr>
-      <td>驅散魔法</td>
+      <td>驅散魔法（Dispel Magic）</td>
       <td>防護系</td>
       <td>—</td>
     </tr>
     <tr>
-      <td>防護符文</td>
+      <td>防護符文（Glyph of Warding）</td>
       <td>防護系</td>
       <td>M</td>
     </tr>
     <tr>
-      <td>魔法法陣</td>
+      <td>魔法法陣（Magic Circle）</td>
       <td>防護系</td>
       <td>M</td>
     </tr>
     <tr>
-      <td>群體療癒真言</td>
+      <td>群體療癒真言（Mass Healing Word）</td>
       <td>防護系</td>
       <td>—</td>
     </tr>
     <tr>
-      <td>融入岩石</td>
+      <td>融入岩石（Meld into Stone）</td>
       <td>變化系</td>
       <td>R</td>
     </tr>
     <tr>
-      <td>防護能量</td>
+      <td>防護能量（Protection from Energy）</td>
       <td>防護系</td>
       <td>C</td>
     </tr>
     <tr>
-      <td>移除詛咒</td>
+      <td>移除詛咒（Remove Curse）</td>
       <td>防護系</td>
       <td>—</td>
     </tr>
     <tr>
-      <td>復甦術</td>
+      <td>復甦術（Revivify）</td>
       <td>死靈系</td>
       <td>M</td>
     </tr>
     <tr>
-      <td>傳訊術</td>
+      <td>傳訊術（Sending）</td>
       <td>預言系</td>
       <td>—</td>
     </tr>
     <tr>
-      <td>與死者交談</td>
+      <td>與死者交談（Speak with Dead）</td>
       <td>死靈系</td>
       <td>—</td>
     </tr>
     <tr>
-      <td>靈體守衛</td>
+      <td>靈體守衛（Spirit Guardians）</td>
       <td>咒法系</td>
       <td>C</td>
     </tr>
     <tr>
-      <td>通曉語言</td>
+      <td>通曉語言（Tongues）</td>
       <td>預言系</td>
       <td>—</td>
     </tr>
     <tr>
-      <td>水上行走</td>
+      <td>水上行走（Water Walk）</td>
       <td>變化系</td>
       <td>R</td>
     </tr>
@@ -2625,22 +2625,22 @@ _強效施法。_ 當你施放牧師戲法並以此對一個生物造成傷害�
   </thead>
   <tbody>
     <tr>
-      <td>生命光環</td>
+      <td>生命光環（Aura of Life）</td>
       <td>防護系</td>
       <td>C</td>
     </tr>
     <tr>
-      <td>放逐術</td>
+      <td>放逐術（Banishment）</td>
       <td>防護系</td>
       <td>C</td>
     </tr>
     <tr>
-      <td>操控水流</td>
+      <td>操控水流（Control Water）</td>
       <td>變化系</td>
       <td>C</td>
     </tr>
     <tr>
-      <td>死亡守護</td>
+      <td>死亡守護（Death Ward）</td>
       <td>防護系</td>
       <td>—</td>
     </tr>
@@ -2650,22 +2650,22 @@ _強效施法。_ 當你施放牧師戲法並以此對一個生物造成傷害�
       <td>R, M</td>
     </tr>
     <tr>
-      <td>自由行動</td>
+      <td>自由行動（Freedom of Movement）</td>
       <td>防護系</td>
       <td>—</td>
     </tr>
     <tr>
-      <td>信仰守護者</td>
+      <td>信仰守護者（Guardian of Faith）</td>
       <td>咒法系</td>
       <td>—</td>
     </tr>
     <tr>
-      <td>定位生物</td>
+      <td>定位生物（Locate Creature）</td>
       <td>預言系</td>
       <td>C</td>
     </tr>
     <tr>
-      <td>石形術</td>
+      <td>石形術（Stone Shape）</td>
       <td>變化系</td>
       <td>—</td>
     </tr>
@@ -2684,67 +2684,67 @@ _強效施法。_ 當你施放牧師戲法並以此對一個生物造成傷害�
   </thead>
   <tbody>
     <tr>
-      <td>交流神諭</td>
+      <td>交流神諭（Commune）</td>
       <td>預言系</td>
       <td>R</td>
     </tr>
     <tr>
-      <td>疫病術</td>
+      <td>疫病術（Contagion）</td>
       <td>死靈系</td>
       <td>—</td>
     </tr>
     <tr>
-      <td>驅散善惡</td>
+      <td>驅散善惡（Dispel Evil and Good）</td>
       <td>防護系</td>
       <td>C</td>
     </tr>
     <tr>
-      <td>烈焰打擊</td>
+      <td>烈焰打擊（Flame Strike）</td>
       <td>塑能系</td>
       <td>—</td>
     </tr>
     <tr>
-      <td>魔誓術</td>
+      <td>魔誓術（Geas）</td>
       <td>惑控系</td>
       <td>—</td>
     </tr>
     <tr>
-      <td>高等復原術</td>
+      <td>高等復原術（Greater Restoration）</td>
       <td>防護系</td>
       <td>M</td>
     </tr>
     <tr>
-      <td>神聖化</td>
+      <td>神聖化（Hallow）</td>
       <td>防護系</td>
       <td>M</td>
     </tr>
     <tr>
-      <td>蟲群肆虐</td>
+      <td>蟲群肆虐（Insect Plague）</td>
       <td>咒法系</td>
       <td>C</td>
     </tr>
     <tr>
-      <td>傳說知識</td>
+      <td>傳說知識（Legend Lore）</td>
       <td>預言系</td>
       <td>M</td>
     </tr>
     <tr>
-      <td>群體治療傷口</td>
+      <td>群體治療傷口（Mass Cure Wounds）</td>
       <td>防護系</td>
       <td>—</td>
     </tr>
     <tr>
-      <td>位面束縛</td>
+      <td>位面束縛（Planar Binding）</td>
       <td>防護系</td>
       <td>M</td>
     </tr>
     <tr>
-      <td>復生術</td>
+      <td>復生術（Raise Dead）</td>
       <td>死靈系</td>
       <td>M</td>
     </tr>
     <tr>
-      <td>探知術</td>
+      <td>探知術（Scrying）</td>
       <td>預言系</td>
       <td>C, M</td>
     </tr>
@@ -2763,57 +2763,57 @@ _強效施法。_ 當你施放牧師戲法並以此對一個生物造成傷害�
   </thead>
   <tbody>
     <tr>
-      <td>劍刃屏障</td>
+      <td>劍刃屏障（Blade Barrier）</td>
       <td>塑能系</td>
       <td>C</td>
     </tr>
     <tr>
-      <td>創造不死生物</td>
+      <td>創造不死生物（Create Undead）</td>
       <td>死靈系</td>
       <td>M</td>
     </tr>
     <tr>
-      <td>尋徑術</td>
+      <td>尋徑術（Find the Path）</td>
       <td>預言系</td>
       <td>C, M</td>
     </tr>
     <tr>
-      <td>禁制結界</td>
+      <td>禁制結界（Forbiddance）</td>
       <td>防護系</td>
       <td>R, M</td>
     </tr>
     <tr>
-      <td>傷害術</td>
+      <td>傷害術（Harm）</td>
       <td>死靈系</td>
       <td>—</td>
     </tr>
     <tr>
-      <td>療癒術</td>
+      <td>療癒術（Heal）</td>
       <td>防護系</td>
       <td>—</td>
     </tr>
     <tr>
-      <td>英雄盛宴</td>
+      <td>英雄盛宴（Heroes' Feast）</td>
       <td>咒法系</td>
       <td>M</td>
     </tr>
     <tr>
-      <td>位面盟友</td>
+      <td>位面盟友（Planar Ally）</td>
       <td>咒法系</td>
       <td>—</td>
     </tr>
     <tr>
-      <td>陽光束</td>
+      <td>陽光束（Sunbeam）</td>
       <td>塑能系</td>
       <td>C</td>
     </tr>
     <tr>
-      <td>真實視覺</td>
+      <td>真實視覺（True Seeing）</td>
       <td>預言系</td>
       <td>M</td>
     </tr>
     <tr>
-      <td>返還真言</td>
+      <td>返還真言（Word of Recall）</td>
       <td>咒法系</td>
       <td>—</td>
     </tr>
@@ -2832,42 +2832,42 @@ _強效施法。_ 當你施放牧師戲法並以此對一個生物造成傷害�
   </thead>
   <tbody>
     <tr>
-      <td>招喚天界生物</td>
+      <td>招喚天界生物（Conjure Celestial）</td>
       <td>咒法系</td>
       <td>C</td>
     </tr>
     <tr>
-      <td>神言術</td>
+      <td>神言術（Divine Word）</td>
       <td>塑能系</td>
       <td>—</td>
     </tr>
     <tr>
-      <td>以太化</td>
+      <td>以太化（Etherealness）</td>
       <td>咒法系</td>
       <td>—</td>
     </tr>
     <tr>
-      <td>火焰風暴</td>
+      <td>火焰風暴（Fire Storm）</td>
       <td>塑能系</td>
       <td>—</td>
     </tr>
     <tr>
-      <td>位面轉換</td>
+      <td>位面轉換（Plane Shift）</td>
       <td>咒法系</td>
       <td>M</td>
     </tr>
     <tr>
-      <td>再生術</td>
+      <td>再生術（Regenerate）</td>
       <td>變化系</td>
       <td>—</td>
     </tr>
     <tr>
-      <td>復活術</td>
+      <td>復活術（Resurrection）</td>
       <td>死靈系</td>
       <td>M</td>
     </tr>
     <tr>
-      <td>符文術</td>
+      <td>符文術（Symbol）</td>
       <td>防護系</td>
       <td>M</td>
     </tr>
@@ -2886,27 +2886,27 @@ _強效施法。_ 當你施放牧師戲法並以此對一個生物造成傷害�
   </thead>
   <tbody>
     <tr>
-      <td>反魔法力場</td>
+      <td>反魔法力場（Antimagic Field）</td>
       <td>防護系</td>
       <td>C</td>
     </tr>
     <tr>
-      <td>操控天氣</td>
+      <td>操控天氣（Control Weather）</td>
       <td>變化系</td>
       <td>C</td>
     </tr>
     <tr>
-      <td>地震術</td>
+      <td>地震術（Earthquake）</td>
       <td>變化系</td>
       <td>C</td>
     </tr>
     <tr>
-      <td>神聖靈氣</td>
+      <td>神聖靈氣（Holy Aura）</td>
       <td>防護系</td>
       <td>C, M</td>
     </tr>
     <tr>
-      <td>陽炎爆</td>
+      <td>陽炎爆（Sunburst）</td>
       <td>塑能系</td>
       <td>—</td>
     </tr>
@@ -2925,27 +2925,27 @@ _強效施法。_ 當你施放牧師戲法並以此對一個生物造成傷害�
   </thead>
   <tbody>
     <tr>
-      <td>星界投影</td>
+      <td>星界投影（Astral Projection）</td>
       <td>死靈系</td>
       <td>M</td>
     </tr>
     <tr>
-      <td>傳送門</td>
+      <td>傳送門（Gate）</td>
       <td>咒法系</td>
       <td>C, M</td>
     </tr>
     <tr>
-      <td>群體療癒術</td>
+      <td>群體療癒術（Mass Heal）</td>
       <td>防護系</td>
       <td>—</td>
     </tr>
     <tr>
-      <td>律令治療</td>
+      <td>律令治療（Power Word Heal）</td>
       <td>惑控系</td>
       <td>—</td>
     </tr>
     <tr>
-      <td>真實復活</td>
+      <td>真實復活（True Resurrection）</td>
       <td>死靈系</td>
       <td>M</td>
     </tr>
@@ -2964,7 +2964,7 @@ _撫平世間傷痛_
 
 當你以法術位施放的法術為一個生物恢復生命值時，該生物在你施放法術的當回合會恢復額外的生命值。額外的生命值等於 2 加上該法術位的等級。
 
-#### 3 級：生命領域法術
+#### 3 級：生命領域法術（Life Domain Spells）
 
 你與此神聖領域的連結，確保你永遠準備好特定法術。當你達到「生命領域法術」表中指定的牧師等級時，你此後永遠準備該表所列的法術。
 
@@ -3028,7 +3028,7 @@ _撫平世間傷痛_
       <td>智力與感知</td>
     </tr>
     <tr>
-      <td>技能熟練</td>
+      <td>技能熟練（Skill Proficiencies）</td>
       <td>選擇 2 項：馴獸、奧秘、洞悉、醫藥、自然、察覺、宗教或生存</td>
     </tr>
     <tr>
@@ -3164,7 +3164,7 @@ _撫平世間傷痛_
     <tr>
       <td>4</td>
       <td>+2</td>
-      <td>屬性提升</td>
+      <td>屬性提升（Ability Score Improvement）</td>
       <td>2</td>
       <td>3</td>
       <td>7</td>
@@ -3240,7 +3240,7 @@ _撫平世間傷痛_
     <tr>
       <td>8</td>
       <td>+3</td>
-      <td>屬性提升</td>
+      <td>屬性提升（Ability Score Improvement）</td>
       <td>3</td>
       <td>3</td>
       <td>12</td>
@@ -3316,7 +3316,7 @@ _撫平世間傷痛_
     <tr>
       <td>12</td>
       <td>+4</td>
-      <td>屬性提升</td>
+      <td>屬性提升（Ability Score Improvement）</td>
       <td>3</td>
       <td>4</td>
       <td>16</td>
@@ -3392,7 +3392,7 @@ _撫平世間傷痛_
     <tr>
       <td>16</td>
       <td>+5</td>
-      <td>屬性提升</td>
+      <td>屬性提升（Ability Score Improvement）</td>
       <td>3</td>
       <td>4</td>
       <td>18</td>
@@ -3487,7 +3487,7 @@ _撫平世間傷痛_
   </tbody>
 </table>
 
-#### 1 級：施法
+#### 1 級：施法（Spellcasting）
 
 你已透過研究自然界的神祕力量，學會施放法術。施法規則請見「法術」；以下說明如何以這些規則搭配德魯伊法術使用，這些法術列於本職業敘述稍後的德魯伊法術列表中。
 
@@ -4593,7 +4593,7 @@ _慶頌與自然世界的連結_
       <td>力量與體質</td>
     </tr>
     <tr>
-      <td>技能熟練</td>
+      <td>技能熟練（Skill Proficiencies）</td>
       <td>選擇 2 項：特技、馴獸、運動、歷史、洞悉、威嚇、說服、察覺或生存</td>
     </tr>
     <tr>
@@ -4664,7 +4664,7 @@ _慶頌與自然世界的連結_
     <tr>
       <td>4</td>
       <td>+2</td>
-      <td>屬性提升</td>
+      <td>屬性提升（Ability Score Improvement）</td>
       <td>3</td>
       <td>4</td>
     </tr>
@@ -4678,7 +4678,7 @@ _慶頌與自然世界的連結_
     <tr>
       <td>6</td>
       <td>+3</td>
-      <td>屬性提升</td>
+      <td>屬性提升（Ability Score Improvement）</td>
       <td>3</td>
       <td>4</td>
     </tr>
@@ -4692,7 +4692,7 @@ _慶頌與自然世界的連結_
     <tr>
       <td>8</td>
       <td>+3</td>
-      <td>屬性提升</td>
+      <td>屬性提升（Ability Score Improvement）</td>
       <td>3</td>
       <td>4</td>
     </tr>
@@ -4720,7 +4720,7 @@ _慶頌與自然世界的連結_
     <tr>
       <td>12</td>
       <td>+4</td>
-      <td>屬性提升</td>
+      <td>屬性提升（Ability Score Improvement）</td>
       <td>4</td>
       <td>5</td>
     </tr>
@@ -4734,7 +4734,7 @@ _慶頌與自然世界的連結_
     <tr>
       <td>14</td>
       <td>+5</td>
-      <td>屬性提升</td>
+      <td>屬性提升（Ability Score Improvement）</td>
       <td>4</td>
       <td>5</td>
     </tr>
@@ -4748,7 +4748,7 @@ _慶頌與自然世界的連結_
     <tr>
       <td>16</td>
       <td>+5</td>
-      <td>屬性提升</td>
+      <td>屬性提升（Ability Score Improvement）</td>
       <td>4</td>
       <td>6</td>
     </tr>
@@ -4910,7 +4910,7 @@ _英勇振奮（Heroic Rally）。_ 在你每個回合開始時，如果你處�
       <td>力量與敏捷</td>
     </tr>
     <tr>
-      <td>技能熟練</td>
+      <td>技能熟練（Skill Proficiencies）</td>
       <td>選擇 2 項：特技、運動、歷史、洞悉、宗教或隱匿</td>
     </tr>
     <tr>
@@ -4969,15 +4969,15 @@ _英勇振奮（Heroic Rally）。_ 在你每個回合開始時，如果你處�
     <tr><td>5</td><td>+3</td><td>額外攻擊、昏擊</td><td>1d8</td><td>5</td><td>+10 呎</td></tr>
     <tr><td>6</td><td>+3</td><td>強化打擊、子職業特性</td><td>1d8</td><td>6</td><td>+15 呎</td></tr>
     <tr><td>7</td><td>+3</td><td>迴避</td><td>1d8</td><td>7</td><td>+15 呎</td></tr>
-    <tr><td>8</td><td>+3</td><td>屬性提升</td><td>1d8</td><td>8</td><td>+15 呎</td></tr>
+    <tr><td>8</td><td>+3</td><td>屬性提升（Ability Score Improvement）</td><td>1d8</td><td>8</td><td>+15 呎</td></tr>
     <tr><td>9</td><td>+4</td><td>特技移動</td><td>1d8</td><td>9</td><td>+15 呎</td></tr>
     <tr><td>10</td><td>+4</td><td>專注強化、自我修復</td><td>1d8</td><td>10</td><td>+20 呎</td></tr>
     <tr><td>11</td><td>+4</td><td>子職業特性</td><td>1d10</td><td>11</td><td>+20 呎</td></tr>
-    <tr><td>12</td><td>+4</td><td>屬性提升</td><td>1d10</td><td>12</td><td>+20 呎</td></tr>
+    <tr><td>12</td><td>+4</td><td>屬性提升（Ability Score Improvement）</td><td>1d10</td><td>12</td><td>+20 呎</td></tr>
     <tr><td>13</td><td>+5</td><td>格擋能量</td><td>1d10</td><td>13</td><td>+20 呎</td></tr>
     <tr><td>14</td><td>+5</td><td>修行倖存者</td><td>1d10</td><td>14</td><td>+25 呎</td></tr>
     <tr><td>15</td><td>+5</td><td>完美專注</td><td>1d10</td><td>15</td><td>+25 呎</td></tr>
-    <tr><td>16</td><td>+5</td><td>屬性提升</td><td>1d10</td><td>16</td><td>+25 呎</td></tr>
+    <tr><td>16</td><td>+5</td><td>屬性提升（Ability Score Improvement）</td><td>1d10</td><td>16</td><td>+25 呎</td></tr>
     <tr><td>17</td><td>+6</td><td>子職業特性</td><td>1d12</td><td>17</td><td>+25 呎</td></tr>
     <tr><td>18</td><td>+6</td><td>超凡防禦</td><td>1d12</td><td>18</td><td>+30 呎</td></tr>
     <tr><td>19</td><td>+6</td><td>史詩恩賜</td><td>1d12</td><td>19</td><td>+30 呎</td></tr>
@@ -5074,11 +5074,11 @@ _靈巧打擊（Dexterous Attacks）。_ 你可以用敏捷調整值取代力量
 
 你的連擊、耐心防禦與疾風步獲得以下益處。
 
-**_連擊。_** 你可以花費 1 個專注點數使用連擊，並以此進行三次徒手攻擊，而非兩次。
+**_連擊（Flurry of Blows）。_** 你可以花費 1 個專注點數使用連擊，並以此進行三次徒手攻擊，而非兩次。
 
-**_耐心防禦。_** 當你花費一個專注點數使用耐心防禦時，你獲得等同於兩次武術骰擲骰結果的暫時生命值。
+**_耐心防禦（Patient Defense）。_** 當你花費一個專注點數使用耐心防禦時，你獲得等同於兩次武術骰擲骰結果的暫時生命值。
 
-**_疾風步。_** 當你花費一個專注點數使用疾風步時，你可以選擇一個在自身 5 呎內、體型為大型或更小的自願生物。你移動時會帶著該生物一同移動，直到你的回合結束為止。該生物的移動不會引發借機攻擊。
+**_疾風步（Step of the Wind）。_** 當你花費一個專注點數使用疾風步時，你可以選擇一個在自身 5 呎內、體型為大型或更小的自願生物。你移動時會帶著該生物一同移動，直到你的回合結束為止。該生物的移動不會引發借機攻擊。
 
 #### 10 級：自我修復（Self-Restoration）
 
@@ -5163,7 +5163,7 @@ _精通徒手戰鬥技巧_
       <td>感知與魅力</td>
     </tr>
     <tr>
-      <td>技能熟練</td>
+      <td>技能熟練（Skill Proficiencies）</td>
       <td>選擇 2 項：運動、洞悉、威嚇、醫藥、說服或宗教</td>
     </tr>
     <tr>
@@ -5228,19 +5228,19 @@ _精通徒手戰鬥技巧_
     <tr><td>1</td><td>+2</td><td>按手療癒、施法、武器精通</td><td>—</td><td>2</td><td>2</td><td>—</td><td>—</td><td>—</td><td>—</td></tr>
     <tr><td>2</td><td>+2</td><td>戰鬥風格、聖騎士打擊</td><td>—</td><td>3</td><td>2</td><td>—</td><td>—</td><td>—</td><td>—</td></tr>
     <tr><td>3</td><td>+2</td><td>引導神力、聖騎士子職業</td><td>2</td><td>4</td><td>3</td><td>—</td><td>—</td><td>—</td><td>—</td></tr>
-    <tr><td>4</td><td>+2</td><td>屬性提升</td><td>2</td><td>5</td><td>3</td><td>—</td><td>—</td><td>—</td><td>—</td></tr>
+    <tr><td>4</td><td>+2</td><td>屬性提升（Ability Score Improvement）</td><td>2</td><td>5</td><td>3</td><td>—</td><td>—</td><td>—</td><td>—</td></tr>
     <tr><td>5</td><td>+3</td><td>額外攻擊、忠誠坐騎</td><td>2</td><td>6</td><td>4</td><td>2</td><td>—</td><td>—</td><td>—</td></tr>
     <tr><td>6</td><td>+3</td><td>守護光環</td><td>2</td><td>6</td><td>4</td><td>2</td><td>—</td><td>—</td><td>—</td></tr>
     <tr><td>7</td><td>+3</td><td>子職業特性</td><td>2</td><td>7</td><td>4</td><td>3</td><td>—</td><td>—</td><td>—</td></tr>
-    <tr><td>8</td><td>+3</td><td>屬性提升</td><td>2</td><td>7</td><td>4</td><td>3</td><td>—</td><td>—</td><td>—</td></tr>
+    <tr><td>8</td><td>+3</td><td>屬性提升（Ability Score Improvement）</td><td>2</td><td>7</td><td>4</td><td>3</td><td>—</td><td>—</td><td>—</td></tr>
     <tr><td>9</td><td>+4</td><td>驅逐仇敵</td><td>2</td><td>9</td><td>4</td><td>3</td><td>2</td><td>—</td><td>—</td></tr>
     <tr><td>10</td><td>+4</td><td>勇氣光環</td><td>2</td><td>9</td><td>4</td><td>3</td><td>2</td><td>—</td><td>—</td></tr>
     <tr><td>11</td><td>+4</td><td>光耀打擊</td><td>3</td><td>10</td><td>4</td><td>3</td><td>3</td><td>—</td><td>—</td></tr>
-    <tr><td>12</td><td>+4</td><td>屬性提升</td><td>3</td><td>10</td><td>4</td><td>3</td><td>3</td><td>—</td><td>—</td></tr>
+    <tr><td>12</td><td>+4</td><td>屬性提升（Ability Score Improvement）</td><td>3</td><td>10</td><td>4</td><td>3</td><td>3</td><td>—</td><td>—</td></tr>
     <tr><td>13</td><td>+5</td><td>—</td><td>3</td><td>11</td><td>4</td><td>3</td><td>3</td><td>1</td><td>—</td></tr>
     <tr><td>14</td><td>+5</td><td>復原之觸</td><td>3</td><td>11</td><td>4</td><td>3</td><td>3</td><td>1</td><td>—</td></tr>
     <tr><td>15</td><td>+5</td><td>子職業特性</td><td>3</td><td>12</td><td>4</td><td>3</td><td>3</td><td>2</td><td>—</td></tr>
-    <tr><td>16</td><td>+5</td><td>屬性提升</td><td>3</td><td>12</td><td>4</td><td>3</td><td>3</td><td>2</td><td>—</td></tr>
+    <tr><td>16</td><td>+5</td><td>屬性提升（Ability Score Improvement）</td><td>3</td><td>12</td><td>4</td><td>3</td><td>3</td><td>2</td><td>—</td></tr>
     <tr><td>17</td><td>+6</td><td>—</td><td>3</td><td>14</td><td>4</td><td>3</td><td>3</td><td>3</td><td>1</td></tr>
     <tr><td>18</td><td>+6</td><td>光環擴展</td><td>3</td><td>14</td><td>4</td><td>3</td><td>3</td><td>3</td><td>1</td></tr>
     <tr><td>19</td><td>+6</td><td>史詩恩賜</td><td>3</td><td>15</td><td>4</td><td>3</td><td>3</td><td>3</td><td>2</td></tr>
@@ -5307,15 +5307,15 @@ _精通徒手戰鬥技巧_
 
 _神聖感知。_ 你可以花費一個附贈動作，開啟自己的感知以偵測天界生物、邪魔與不死生物。在接下來 10 分鐘內，或直到你陷入失能狀態為止，你會知道自身 60 呎內任何這類生物的位置與其生物類型。在同樣的範圍內，你也能偵測任何被祝聖或褻瀆過的地點或物體的存在，如同神聖化（Hallow）法術一般。
 
-#### 3 級：聖騎士子職業
+#### 3 級：聖騎士子職業（Paladin Subclass）
 
 你獲得一個你選擇的聖騎士子職業。忠誠誓約子職業詳述於本職業敘述之後。子職業是一種專精化，會在特定聖騎士等級賦予你特性。在你往後的生涯中，你會獲得你的子職業中等同於或低於你聖騎士等級的每一項特性。
 
-#### 4 級：屬性提升
+#### 4 級：屬性提升（Ability Score Improvement）
 
 你獲得屬性提升專長（見「專長」），或另一個你符合資格的專長。你在聖騎士 8、12 與 16 級時再次獲得此特性。
 
-#### 5 級：額外攻擊
+#### 5 級：額外攻擊（Extra Attack）
 
 每當你在自己的回合中採取攻擊動作時，你可以攻擊兩次而非一次。
 
@@ -5353,7 +5353,7 @@ _神聖感知。_ 你可以花費一個附贈動作，開啟自己的感知以�
 
 你的守護光環現在是一個半徑 30 呎的湧現場。
 
-#### 19 級：史詩恩賜
+#### 19 級：史詩恩賜（Epic Boon）
 
 你獲得一個史詩恩賜專長（見「專長」），或另一個你符合資格的專長。建議選擇恩賜：真視（Boon of Truesight）。
 
@@ -5483,7 +5483,7 @@ _秉持正義與秩序的理想_
 - 保護弱者，永不畏懼行動。
 - 讓你的榮譽事蹟成為典範。
 
-#### 3 級：忠誠誓約法術
+#### 3 級：忠誠誓約法術（Oath of Devotion Spells）
 
 你的誓約之力確保你永遠準備好特定的法術；當你達到「忠誠誓約法術」表中指定的聖騎士等級時，你此後便永遠準備好表中列出的法術。
 
@@ -5550,7 +5550,7 @@ _日光（Sunlight）。_ 光環中充滿明亮光線，該光線為日光。
       <td>力量與敏捷</td>
     </tr>
     <tr>
-      <td>技能熟練</td>
+      <td>技能熟練（Skill Proficiencies）</td>
       <td>選擇 3 項：馴獸、運動、洞悉、調查、自然、察覺、隱匿或生存</td>
     </tr>
     <tr>
@@ -5605,19 +5605,19 @@ _日光（Sunlight）。_ 光環中充滿明亮光線，該光線為日光。
     <tr><td>1</td><td>+2</td><td>施法、宿敵、武器精通</td><td>2</td><td>2</td><td>2</td><td>—</td><td>—</td><td>—</td><td>—</td></tr>
     <tr><td>2</td><td>+2</td><td>靈巧探索者、戰鬥風格</td><td>2</td><td>3</td><td>2</td><td>—</td><td>—</td><td>—</td><td>—</td></tr>
     <tr><td>3</td><td>+2</td><td>遊俠子職業</td><td>2</td><td>4</td><td>3</td><td>—</td><td>—</td><td>—</td><td>—</td></tr>
-    <tr><td>4</td><td>+2</td><td>屬性提升</td><td>2</td><td>5</td><td>3</td><td>—</td><td>—</td><td>—</td><td>—</td></tr>
+    <tr><td>4</td><td>+2</td><td>屬性提升（Ability Score Improvement）</td><td>2</td><td>5</td><td>3</td><td>—</td><td>—</td><td>—</td><td>—</td></tr>
     <tr><td>5</td><td>+3</td><td>額外攻擊</td><td>3</td><td>6</td><td>4</td><td>2</td><td>—</td><td>—</td><td>—</td></tr>
     <tr><td>6</td><td>+3</td><td>漫遊</td><td>3</td><td>6</td><td>4</td><td>2</td><td>—</td><td>—</td><td>—</td></tr>
     <tr><td>7</td><td>+3</td><td>子職業特性</td><td>3</td><td>7</td><td>4</td><td>3</td><td>—</td><td>—</td><td>—</td></tr>
-    <tr><td>8</td><td>+3</td><td>屬性提升</td><td>3</td><td>7</td><td>4</td><td>3</td><td>—</td><td>—</td><td>—</td></tr>
+    <tr><td>8</td><td>+3</td><td>屬性提升（Ability Score Improvement）</td><td>3</td><td>7</td><td>4</td><td>3</td><td>—</td><td>—</td><td>—</td></tr>
     <tr><td>9</td><td>+4</td><td>專精</td><td>4</td><td>9</td><td>4</td><td>3</td><td>2</td><td>—</td><td>—</td></tr>
     <tr><td>10</td><td>+4</td><td>不倦</td><td>4</td><td>9</td><td>4</td><td>3</td><td>2</td><td>—</td><td>—</td></tr>
     <tr><td>11</td><td>+4</td><td>子職業特性</td><td>4</td><td>10</td><td>4</td><td>3</td><td>3</td><td>—</td><td>—</td></tr>
-    <tr><td>12</td><td>+4</td><td>屬性提升</td><td>4</td><td>10</td><td>4</td><td>3</td><td>3</td><td>—</td><td>—</td></tr>
+    <tr><td>12</td><td>+4</td><td>屬性提升（Ability Score Improvement）</td><td>4</td><td>10</td><td>4</td><td>3</td><td>3</td><td>—</td><td>—</td></tr>
     <tr><td>13</td><td>+5</td><td>不屈獵人</td><td>5</td><td>11</td><td>4</td><td>3</td><td>3</td><td>1</td><td>—</td></tr>
     <tr><td>14</td><td>+5</td><td>自然帷幕</td><td>5</td><td>11</td><td>4</td><td>3</td><td>3</td><td>1</td><td>—</td></tr>
     <tr><td>15</td><td>+5</td><td>子職業特性</td><td>5</td><td>12</td><td>4</td><td>3</td><td>3</td><td>2</td><td>—</td></tr>
-    <tr><td>16</td><td>+5</td><td>屬性提升</td><td>5</td><td>12</td><td>4</td><td>3</td><td>3</td><td>2</td><td>—</td></tr>
+    <tr><td>16</td><td>+5</td><td>屬性提升（Ability Score Improvement）</td><td>5</td><td>12</td><td>4</td><td>3</td><td>3</td><td>2</td><td>—</td></tr>
     <tr><td>17</td><td>+6</td><td>精準獵人</td><td>6</td><td>14</td><td>4</td><td>3</td><td>3</td><td>3</td><td>1</td></tr>
     <tr><td>18</td><td>+6</td><td>野性感官</td><td>6</td><td>14</td><td>4</td><td>3</td><td>3</td><td>3</td><td>1</td></tr>
     <tr><td>19</td><td>+6</td><td>史詩恩賜</td><td>6</td><td>15</td><td>4</td><td>3</td><td>3</td><td>3</td><td>2</td></tr>
@@ -5625,7 +5625,7 @@ _日光（Sunlight）。_ 光環中充滿明亮光線，該光線為日光。
   </tbody>
 </table>
 
-#### 1 級：施法
+#### 1 級：施法（Spellcasting）
 
 你已學會引導自然的魔法本質來施放法術。施法規則見「法術」。以下內容詳述你如何以此特性運用那些規則來施放遊俠法術，這些法術列於本職業敘述稍後的遊俠法術列表中。
 
@@ -5649,7 +5649,7 @@ _施法法器。_ 你可以使用德魯伊法器作為遊俠法術的施法法�
 
 當你達到特定遊俠等級時，你能不消耗法術位施放此法術的次數會增加，如「遊俠特性」表的宿敵欄所示。
 
-#### 1 級：武器精通
+#### 1 級：武器精通（Weapon Mastery）
 
 你的武器訓練，讓你能對兩種你擁有熟練的武器使用其精通特性，例如長弓與短劍。
 
@@ -5663,21 +5663,21 @@ _專精。_ 選擇你尚未擁有專精的一項技能熟練。你在該技能�
 
 _語言。_ 你從「角色創建」的語言表中，學會兩種你選擇的語言。
 
-#### 2 級：戰鬥風格
+#### 2 級：戰鬥風格（Fighting Style）
 
 你獲得一個你選擇的戰鬥風格專長（見「專長」）。你可以不選擇那些專長，改為選擇以下選項。
 
 _德魯伊武者（Druidic Warrior）。_ 你學會兩個你選擇的德魯伊戲法（德魯伊法術列表見德魯伊職業章節）。建議選擇指引術（Guidance）與星芒微光（Starry Wisp）。所選戲法對你而言視為遊俠法術，且感知是你施放它們時的施法屬性。每當你獲得遊俠等級時，你可以將其中一個戲法替換成另一個德魯伊戲法。
 
-#### 3 級：遊俠子職業
+#### 3 級：遊俠子職業（Ranger Subclass）
 
 你獲得一個你選擇的遊俠子職業。獵人子職業詳述於本職業敘述之後。子職業是一種專精化，會在特定遊俠等級賦予你特性。在你往後的生涯中，你會獲得你的子職業中等同於或低於你遊俠等級的每一項特性。
 
-#### 4 級：屬性提升
+#### 4 級：屬性提升（Ability Score Improvement）
 
 你獲得屬性提升專長（見「專長」），或另一個你符合資格的專長。你在遊俠 8、12 與 16 級時再次獲得此特性。
 
-#### 5 級：額外攻擊
+#### 5 級：額外攻擊（Extra Attack）
 
 每當你在自己的回合中採取攻擊動作時，你可以攻擊兩次而非一次。
 
@@ -5685,7 +5685,7 @@ _德魯伊武者（Druidic Warrior）。_ 你學會兩個你選擇的德魯伊�
 
 只要你未穿著重甲，你的速度就提升 10 呎。你也擁有等同於你速度的攀爬速度與游泳速度。
 
-#### 9 級：專精
+#### 9 級：專精（Expertise）
 
 選擇兩項你尚未擁有專精的技能熟練。你在這些技能上獲得專精。
 
@@ -5713,7 +5713,7 @@ _減少力竭。_ 每當你完成一次短休，你的力竭等級（如果有�
 
 你與自然力量的聯繫，賦予你範圍 30 呎的盲視。
 
-#### 19 級：史詩恩賜
+#### 19 級：史詩恩賜（Epic Boon）
 
 你獲得一個史詩恩賜專長（見「專長」），或另一個你符合資格的專長。建議選擇恩賜：次元旅行（Boon of Dimensional Travel）。
 
@@ -5866,7 +5866,7 @@ _多重攻擊防禦（Multiattack Defense）。_ 當一個生物以攻擊擲骰�
       <td>敏捷與智力</td>
     </tr>
     <tr>
-      <td>技能熟練</td>
+      <td>技能熟練（Skill Proficiencies）</td>
       <td>選擇 4 項：特技、運動、欺瞞、洞悉、威嚇、調查、察覺、說服、巧手或隱匿</td>
     </tr>
     <tr>
@@ -5919,19 +5919,19 @@ _多重攻擊防禦（Multiattack Defense）。_ 當一個生物以攻擊擲骰�
     <tr><td>1</td><td>+2</td><td>專精、偷襲、盜賊黑話、武器精通</td><td>1d6</td></tr>
     <tr><td>2</td><td>+2</td><td>詭詐動作</td><td>1d6</td></tr>
     <tr><td>3</td><td>+2</td><td>盜賊子職業、穩定瞄準</td><td>2d6</td></tr>
-    <tr><td>4</td><td>+2</td><td>屬性提升</td><td>2d6</td></tr>
+    <tr><td>4</td><td>+2</td><td>屬性提升（Ability Score Improvement）</td><td>2d6</td></tr>
     <tr><td>5</td><td>+3</td><td>詭詐打擊、超凡閃避</td><td>3d6</td></tr>
     <tr><td>6</td><td>+3</td><td>專精</td><td>3d6</td></tr>
     <tr><td>7</td><td>+3</td><td>迴避、可靠才能</td><td>4d6</td></tr>
-    <tr><td>8</td><td>+3</td><td>屬性提升</td><td>4d6</td></tr>
+    <tr><td>8</td><td>+3</td><td>屬性提升（Ability Score Improvement）</td><td>4d6</td></tr>
     <tr><td>9</td><td>+4</td><td>子職業特性</td><td>5d6</td></tr>
-    <tr><td>10</td><td>+4</td><td>屬性提升</td><td>5d6</td></tr>
+    <tr><td>10</td><td>+4</td><td>屬性提升（Ability Score Improvement）</td><td>5d6</td></tr>
     <tr><td>11</td><td>+4</td><td>精進詭詐打擊</td><td>6d6</td></tr>
-    <tr><td>12</td><td>+4</td><td>屬性提升</td><td>6d6</td></tr>
+    <tr><td>12</td><td>+4</td><td>屬性提升（Ability Score Improvement）</td><td>6d6</td></tr>
     <tr><td>13</td><td>+5</td><td>子職業特性</td><td>7d6</td></tr>
     <tr><td>14</td><td>+5</td><td>陰險打擊</td><td>7d6</td></tr>
     <tr><td>15</td><td>+5</td><td>難以捉摸之心</td><td>8d6</td></tr>
-    <tr><td>16</td><td>+5</td><td>屬性提升</td><td>8d6</td></tr>
+    <tr><td>16</td><td>+5</td><td>屬性提升（Ability Score Improvement）</td><td>8d6</td></tr>
     <tr><td>17</td><td>+6</td><td>子職業特性</td><td>9d6</td></tr>
     <tr><td>18</td><td>+6</td><td>靈活迴避</td><td>9d6</td></tr>
     <tr><td>19</td><td>+6</td><td>史詩恩賜</td><td>10d6</td></tr>
@@ -5939,7 +5939,7 @@ _多重攻擊防禦（Multiattack Defense）。_ 當一個生物以攻擊擲骰�
   </tbody>
 </table>
 
-#### 1 級：專精
+#### 1 級：專精（Expertise）
 
 你在兩項你選擇的技能熟練上獲得專精。如果你擁有巧手與隱匿的熟練，建議選擇這兩項。
 
@@ -5955,7 +5955,7 @@ _多重攻擊防禦（Multiattack Defense）。_ 當一個生物以攻擊擲骰�
 
 你在施展盜賊技藝的社群中學會了各種語言。你知曉盜賊黑話，以及另一種你從「角色創建」語言表中選擇的語言。
 
-#### 1 級：武器精通
+#### 1 級：武器精通（Weapon Mastery）
 
 你的武器訓練，讓你能對兩種你擁有熟練的武器使用其精通特性，例如匕首與短弓。
 
@@ -5965,7 +5965,7 @@ _多重攻擊防禦（Multiattack Defense）。_ 當一個生物以攻擊擲骰�
 
 你的敏捷思維與矯健身手，讓你能夠迅速移動與行動。在自己的回合中，你可以將以下其中一個動作作為附贈動作採取：疾走、脫離或躲藏。
 
-#### 3 級：盜賊子職業
+#### 3 級：盜賊子職業（Rogue Subclass）
 
 你獲得一個你選擇的盜賊子職業。飛賊子職業詳述於本職業敘述之後。子職業是一種專精化，會在特定盜賊等級賦予你特性。在你往後的生涯中，你會獲得你的子職業中等同於或低於你盜賊等級的每一項特性。
 
@@ -5973,7 +5973,7 @@ _多重攻擊防禦（Multiattack Defense）。_ 當一個生物以攻擊擲骰�
 
 你可以花費一個附贈動作，使自己在本回合的下一次攻擊擲骰上獲得優勢。你只能在本回合尚未移動時使用此特性，且使用後，直到本回合結束為止，你的速度為 0。
 
-#### 4 級：屬性提升
+#### 4 級：屬性提升（Ability Score Improvement）
 
 你獲得屬性提升專長（見「專長」），或另一個你符合資格的專長。你在盜賊 8、10、12 與 16 級時再次獲得此特性。
 
@@ -5995,7 +5995,7 @@ _撤退（代價：1d6）。_ 攻擊後，你可以立即移動至多一半的�
 
 當一個你能看見的攻擊者以攻擊擲骰命中你時，你可以花費一個反應，將該次攻擊對你造成的傷害減半（無條件捨去）。
 
-#### 7 級：迴避
+#### 7 級：迴避（Evasion）
 
 你能靈巧地閃避某些危險。當你受到一個允許你進行敏捷豁免以只承受一半傷害的效果時，你改為：豁免成功時不受到傷害，豁免失敗時只受到一半傷害。如果你陷入失能狀態，你不能使用此特性。
 
@@ -6025,7 +6025,7 @@ _遮蔽（代價：3d6）。_ 目標必須成功進行敏捷豁免，否則陷�
 
 你極為擅長迴避，攻擊者很少能佔到你的上風。除非你陷入失能狀態，否則沒有任何攻擊擲骰能對你具有優勢。
 
-#### 19 級：史詩恩賜
+#### 19 級：史詩恩賜（Epic Boon）
 
 你獲得一個史詩恩賜專長（見「專長」），或另一個你符合資格的專長。建議選擇恩賜：夜魂（Boon of the Night Spirit）。
 
@@ -6095,7 +6095,7 @@ _卷軸。_ 你可以使用任何法術卷軸（Spell Scroll），並以智力�
       <td>體質與魅力</td>
     </tr>
     <tr>
-      <td>技能熟練</td>
+      <td>技能熟練（Skill Proficiencies）</td>
       <td>選擇 2 項：奧秘、欺瞞、洞悉、威嚇、說服或宗教</td>
     </tr>
     <tr>
@@ -6221,7 +6221,7 @@ _卷軸。_ 你可以使用任何法術卷軸（Spell Scroll），並以智力�
     <tr>
       <td>4</td>
       <td>+2</td>
-      <td>屬性提升</td>
+      <td>屬性提升（Ability Score Improvement）</td>
       <td>4</td>
       <td>5</td>
       <td>7</td>
@@ -6289,7 +6289,7 @@ _卷軸。_ 你可以使用任何法術卷軸（Spell Scroll），並以智力�
     <tr>
       <td>8</td>
       <td>+3</td>
-      <td>屬性提升</td>
+      <td>屬性提升（Ability Score Improvement）</td>
       <td>8</td>
       <td>5</td>
       <td>12</td>
@@ -6357,7 +6357,7 @@ _卷軸。_ 你可以使用任何法術卷軸（Spell Scroll），並以智力�
     <tr>
       <td>12</td>
       <td>+4</td>
-      <td>屬性提升</td>
+      <td>屬性提升（Ability Score Improvement）</td>
       <td>12</td>
       <td>6</td>
       <td>16</td>
@@ -6425,7 +6425,7 @@ _卷軸。_ 你可以使用任何法術卷軸（Spell Scroll），並以智力�
     <tr>
       <td>16</td>
       <td>+5</td>
-      <td>屬性提升</td>
+      <td>屬性提升（Ability Score Improvement）</td>
       <td>16</td>
       <td>6</td>
       <td>18</td>
@@ -6510,7 +6510,7 @@ _卷軸。_ 你可以使用任何法術卷軸（Spell Scroll），並以智力�
   </tbody>
 </table>
 
-#### 1 級：施法
+#### 1 級：施法（Spellcasting）
 
 藉由你與生俱來的魔力，你可以施放法術。施法規則詳見「法術」。以下資訊詳述你如何以術士法術套用這些規則，術士法術列表列於本職業敘述稍後的部分。
 
@@ -6601,11 +6601,11 @@ _創造法術位。_ 你可以花費一個附贈動作，將未消耗的術法�
 
 每當你獲得一個術士等級時，你可以將你的一個超魔選項替換成一個你尚未學會的選項。你在術士 10 級時再獲得兩個選項，在 17 級時再獲得兩個選項。
 
-#### 3 級：術士子職業
+#### 3 級：術士子職業（Sorcerer Subclass）
 
 你獲得一個你選擇的術士子職業。龍裔術法（Draconic Sorcery）子職業詳述於本職業敘述之後。子職業是一種專精方向，會在特定的術士等級賦予你特性。在你之後的生涯中，你會獲得所有等於或低於你術士等級的子職業特性。
 
-#### 4 級：屬性提升
+#### 4 級：屬性提升（Ability Score Improvement）
 
 你獲得屬性提升專長（見「專長」），或另一個你符合資格的你選擇的專長。你在術士 8 級、12 級與 16 級時再次獲得本特性。
 
@@ -6619,7 +6619,7 @@ _創造法術位。_ 你可以花費一個附贈動作，將未消耗的術法�
 
 此外，當你的先天術法特性生效時，你對每個施放的法術最多可以使用兩個超魔選項。
 
-#### 19 級：史詩恩賜
+#### 19 級：史詩恩賜（Epic Boon）
 
 你獲得一個史詩恩賜專長（見「專長」），或另一個你符合資格的專長。建議選擇恩賜：次元旅行（Boon of Dimensional Travel）。
 
@@ -7613,7 +7613,7 @@ _吐納巨龍的魔力_
       <td>感知與魅力</td>
     </tr>
     <tr>
-      <td>技能熟練</td>
+      <td>技能熟練（Skill Proficiencies）</td>
       <td>選擇 2 項：奧秘、欺瞞、歷史、威嚇、調查、自然或宗教</td>
     </tr>
     <tr>
@@ -7666,19 +7666,19 @@ _吐納巨龍的魔力_
     <tr><td>1</td><td>+2</td><td>秘法引導、契約魔法</td><td>1</td><td>2</td><td>2</td><td>1</td><td>1</td></tr>
     <tr><td>2</td><td>+2</td><td>魔法機巧</td><td>3</td><td>2</td><td>3</td><td>2</td><td>1</td></tr>
     <tr><td>3</td><td>+2</td><td>契術師子職業</td><td>3</td><td>2</td><td>4</td><td>2</td><td>2</td></tr>
-    <tr><td>4</td><td>+2</td><td>屬性提升</td><td>3</td><td>3</td><td>5</td><td>2</td><td>2</td></tr>
+    <tr><td>4</td><td>+2</td><td>屬性提升（Ability Score Improvement）</td><td>3</td><td>3</td><td>5</td><td>2</td><td>2</td></tr>
     <tr><td>5</td><td>+3</td><td>—</td><td>5</td><td>3</td><td>6</td><td>2</td><td>3</td></tr>
     <tr><td>6</td><td>+3</td><td>子職業特性</td><td>5</td><td>3</td><td>7</td><td>2</td><td>3</td></tr>
     <tr><td>7</td><td>+3</td><td>—</td><td>6</td><td>3</td><td>8</td><td>2</td><td>4</td></tr>
-    <tr><td>8</td><td>+3</td><td>屬性提升</td><td>6</td><td>3</td><td>9</td><td>2</td><td>4</td></tr>
+    <tr><td>8</td><td>+3</td><td>屬性提升（Ability Score Improvement）</td><td>6</td><td>3</td><td>9</td><td>2</td><td>4</td></tr>
     <tr><td>9</td><td>+4</td><td>聯繫贊助者</td><td>7</td><td>3</td><td>10</td><td>2</td><td>5</td></tr>
     <tr><td>10</td><td>+4</td><td>子職業特性</td><td>7</td><td>4</td><td>10</td><td>2</td><td>5</td></tr>
     <tr><td>11</td><td>+4</td><td>玄秘奧義（6 級法術）</td><td>7</td><td>4</td><td>11</td><td>3</td><td>5</td></tr>
-    <tr><td>12</td><td>+4</td><td>屬性提升</td><td>8</td><td>4</td><td>11</td><td>3</td><td>5</td></tr>
+    <tr><td>12</td><td>+4</td><td>屬性提升（Ability Score Improvement）</td><td>8</td><td>4</td><td>11</td><td>3</td><td>5</td></tr>
     <tr><td>13</td><td>+5</td><td>玄秘奧義（7 級法術）</td><td>8</td><td>4</td><td>12</td><td>3</td><td>5</td></tr>
     <tr><td>14</td><td>+5</td><td>子職業特性</td><td>8</td><td>4</td><td>12</td><td>3</td><td>5</td></tr>
     <tr><td>15</td><td>+5</td><td>玄秘奧義（8 級法術）</td><td>9</td><td>4</td><td>13</td><td>3</td><td>5</td></tr>
-    <tr><td>16</td><td>+5</td><td>屬性提升</td><td>9</td><td>4</td><td>13</td><td>3</td><td>5</td></tr>
+    <tr><td>16</td><td>+5</td><td>屬性提升（Ability Score Improvement）</td><td>9</td><td>4</td><td>13</td><td>3</td><td>5</td></tr>
     <tr><td>17</td><td>+6</td><td>玄秘奧義（9 級法術）</td><td>9</td><td>4</td><td>14</td><td>4</td><td>5</td></tr>
     <tr><td>18</td><td>+6</td><td>—</td><td>10</td><td>4</td><td>14</td><td>4</td><td>5</td></tr>
     <tr><td>19</td><td>+6</td><td>史詩恩賜</td><td>10</td><td>4</td><td>15</td><td>4</td><td>5</td></tr>
@@ -7686,7 +7686,7 @@ _吐納巨龍的魔力_
   </tbody>
 </table>
 
-#### 1 級：秘法引導
+#### 1 級：秘法引導（Eldritch Invocations）
 
 你已挖掘出秘法引導（Eldritch Invocation）——賦予你恆常魔法能力或其他知識的禁忌知識碎片。你獲得一項你選擇的引導，例如典籍之約（Pact of the Tome）。引導詳述於本職業敘述後段的「秘法引導選項」小節。
 
@@ -7698,7 +7698,7 @@ _替換與獲得引導。_ 每當你獲得契術師等級時，你可以將你�
 
 除非引導敘述另有說明，否則你不能選擇同一項引導超過一次。
 
-#### 1 級：契約魔法
+#### 1 級：契約魔法（Pact Magic）
 
 透過神秘的儀式，你與一個神秘的實體締結契約，藉此獲得魔法力量。這個實體是陰影中的一個聲音——其身分不明——但它給你的恩惠是具體的：施放法術的能力。施法規則見「法術」。以下內容詳述如何在契術師法術上運用這些規則，這些法術列在本職業敘述後段的契術師法術列表中。
 
@@ -7722,25 +7722,25 @@ _施法屬性。_ 魅力是你施放契術師法術時的施法屬性。
 
 _施法法器。_ 你可以使用奧法法器作為你契術師法術的施法法器（Spellcasting Focus）。
 
-#### 2 級：魔法機巧
+#### 2 級：魔法機巧（Magical Cunning）
 
 你可以進行一場持續 1 分鐘的神秘儀式。儀式結束時，你恢復已消耗的契約魔法法術位，但恢復數量不超過你上限的一半（無條件進位）。使用此特性後，直到你完成一次長休前，你不能再次使用。
 
-#### 3 級：契術師子職業
+#### 3 級：契術師子職業（Warlock Subclass）
 
 你獲得一個你選擇的契術師子職業。邪魔贊助者（Fiend Patron）子職業詳述於本職業敘述之後。子職業是一種專精，會在特定契術師等級賦予你特性。在你此後的冒險生涯中，你會獲得子職業中等級不高於你契術師等級的每項特性。
 
-#### 4 級：屬性提升
+#### 4 級：屬性提升（Ability Score Improvement）
 
 你獲得屬性提升專長（見「專長」），或另一個你符合資格的專長。你在契術師 8、12 與 16 級時再次獲得此特性。
 
-#### 9 級：聯繫贊助者
+#### 9 級：聯繫贊助者（Contact Patron）
 
 過去，你通常透過中間人聯繫你的贊助者。現在你可以直接溝通；你視為永遠準備接觸異界（Contact Other Plane）法術。使用此特性時，你可以不消耗法術位施放該法術以聯繫你的贊助者，並自動通過該法術的豁免。
 
 使用此特性施放該法術後，直到你完成一次長休前，你不能再以此方式施放。
 
-#### 11 級：玄秘奧義
+#### 11 級：玄秘奧義（Mystic Arcanum）
 
 你的贊助者授予你一個稱為奧義的魔法秘密。選擇一個 6 級契術師法術作為此奧義。
 
@@ -7750,11 +7750,11 @@ _施法法器。_ 你可以使用奧法法器作為你契術師法術的施法�
 
 每當你獲得契術師等級時，你可以將你的其中一個奧義法術替換成另一個同等級的契術師法術。
 
-#### 19 級：史詩恩賜
+#### 19 級：史詩恩賜（Epic Boon）
 
 你獲得一個史詩恩賜專長（見「專長」），或另一個你符合資格的專長。建議選擇恩賜：天命（Boon of Fate）。
 
-#### 20 級：秘法宗師
+#### 20 級：秘法宗師（Eldritch Master）
 
 當你使用魔法機巧特性時，你恢復所有已消耗的契約魔法法術位。
 
@@ -7762,7 +7762,7 @@ _施法法器。_ 你可以使用奧法法器作為你契術師法術的施法�
 
 秘法引導選項依字母順序排列。
 
-#### 痛苦爆發
+#### 痛苦爆發（Agonizing Blast）
 
 _先決條件：2 級以上契術師，一個會造成傷害的契術師戲法_
 
@@ -7770,39 +7770,39 @@ _先決條件：2 級以上契術師，一個會造成傷害的契術師戲法_
 
 _可重複選取。_ 你可以獲得此引導超過一次。每次這麼做時，選擇一個不同的符合資格戲法。
 
-#### 暗影護甲
+#### 暗影護甲（Armor of Shadows）
 
 你可以不消耗法術位對自己施放法師護甲（Mage Armor）。
 
-#### 飛升之步
+#### 飛升之步（Ascendant Step）
 
 _先決條件：5 級以上契術師_
 
 你可以不消耗法術位對自己施放懸浮術（Levitate）。
 
-#### 魔鬼之眼
+#### 魔鬼之眼（Devil's Sight）
 
 _先決條件：2 級以上契術師_
 
 你可以在自身 120 呎範圍內的昏暗光線與黑暗中正常視物——無論是魔法或非魔法造成的。
 
-#### 吞噬之刃
+#### 吞噬之刃（Devouring Blade）
 
 _先決條件：12 級以上契術師，嗜血之刃引導_
 
 你的嗜血之刃引導所賦予的額外攻擊特性，賦予兩次額外攻擊而非一次。
 
-#### 秘法心神
+#### 秘法心神（Eldritch Mind）
 
 你在用來維持專注的體質豁免上具有優勢。
 
-#### 秘法重擊
+#### 秘法重擊（Eldritch Smite）
 
 _先決條件：5 級以上契術師，利刃之約引導_
 
 每回合一次，當你以你的契約武器命中一個生物時，你可以消耗一個契約魔法法術位，對目標造成額外 1d8 點力場傷害，並每消耗一個法術位等級再增加 1d8 點傷害，如果目標是巨型或更小的體型，你還可以使其陷入倒地狀態。
 
-#### 秘法長矛
+#### 秘法長矛（Eldritch Spear）
 
 _先決條件：2 級以上契術師，一個會造成傷害的契術師戲法_
 
@@ -7810,13 +7810,13 @@ _先決條件：2 級以上契術師，一個會造成傷害的契術師戲法_
 
 _可重複選取。_ 你可以獲得此引導超過一次。每次這麼做時，選擇一個不同的符合資格戲法。
 
-#### 邪魔活力
+#### 邪魔活力（Fiendish Vigor）
 
 _先決條件：2 級以上契術師_
 
 你可以不消耗法術位對自己施放虛假生命（False Life）。以此特性施放該法術時，你不需擲骰決定暫時生命值，而是自動獲得該骰的最大值。
 
-#### 雙心之視
+#### 雙心之視（Gaze of Two Minds）
 
 _先決條件：5 級以上契術師_
 
@@ -7824,7 +7824,7 @@ _先決條件：5 級以上契術師_
 
 當你透過另一個生物的感官感知時，你能受益於該生物所擁有的任何特殊感官，並且如果你們兩者相距 60 呎以內，你可以視為身處自己的空間或該生物的空間來施放法術。
 
-#### 深淵之贈
+#### 深淵之贈（Gift of the Depths）
 
 _先決條件：5 級以上契術師_
 
@@ -7832,7 +7832,7 @@ _先決條件：5 級以上契術師_
 
 你也可以不消耗法術位施放一次水下呼吸（Water Breathing）。你在完成一次長休後恢復以此方式施放的能力。
 
-#### 守護者之贈
+#### 守護者之贈（Gift of the Protectors）
 
 _先決條件：9 級以上契術師，典籍之約引導_
 
@@ -7842,7 +7842,7 @@ _先決條件：9 級以上契術師，典籍之約引導_
 
 作為一個施法動作，你可以觸碰該頁上的一個名字將其擦除。
 
-#### 鎖鏈掌控者的授予
+#### 鎖鏈掌控者的授予（Investment of the Chain Master）
 
 _先決條件：5 級以上契術師，鎖鏈之約引導_
 
@@ -7858,7 +7858,7 @@ _你的豁免 DC。_ 如果使魔迫使一個生物進行豁免，該豁免使�
 
 _抗性。_ 當使魔受到傷害時，你可以花費一個反應，賦予其對該傷害的抗性。
 
-#### 初代者的教誨
+#### 初代者的教誨（Lessons of the First Ones）
 
 _先決條件：2 級以上契術師_
 
@@ -7866,43 +7866,43 @@ _先決條件：2 級以上契術師_
 
 _可重複選取。_ 你可以獲得此引導超過一次。每次這麼做時，選擇一個不同的起源專長。
 
-#### 噬命者
+#### 噬命者（Lifedrinker）
 
 _先決條件：9 級以上契術師，利刃之約引導_
 
 每回合一次，當你以你的契約武器命中一個生物時，你可以對該生物額外造成 1d6 點死靈、心靈或光耀傷害（你選擇其一），並可以消耗一個生命骰擲骰，恢復等同於擲骰結果加上你體質調整值的生命值（最少 1 點）。
 
-#### 千面之面具
+#### 千面之面具（Mask of Many Faces）
 
 _先決條件：2 級以上契術師_
 
 你可以不消耗法術位施放易容術（Disguise Self）。
 
-#### 萬形之主
+#### 萬形之主（Master of Myriad Forms）
 
 _先決條件：5 級以上契術師_
 
 你可以不消耗法術位施放變身術（Alter Self）。
 
-#### 迷霧幻象
+#### 迷霧幻象（Misty Visions）
 
 _先決條件：2 級以上契術師_
 
 你可以不消耗法術位施放無聲幻影（Silent Image）。
 
-#### 與暗影合一
+#### 與暗影合一（One with Shadows）
 
 _先決條件：5 級以上契術師_
 
 當你身處昏暗光線或黑暗區域時，你可以不消耗法術位對自己施放隱形術（Invisibility）。
 
-#### 異界躍動
+#### 異界躍動（Otherworldly Leap）
 
 _先決條件：2 級以上契術師_
 
 你可以不消耗法術位對自己施放跳躍術（Jump）。
 
-#### 利刃之約
+#### 利刃之約（Pact of the Blade）
 
 你可以花費一個附贈動作，在手中召喚一把契約武器——一把你選擇並與之締結羈絆的簡易或軍用近戰武器——或與你觸碰的一件魔法武器建立羈絆；如果某件魔法武器已有其他人對其調諧，或已與另一名契術師締結羈絆，你就不能與之締結羈絆。羈絆存續期間，你獲得該武器的熟練，並可以將其作為施法法器使用。
 
@@ -7910,7 +7910,7 @@ _先決條件：2 級以上契術師_
 
 如果你再次使用本特性的附贈動作、該武器與你相距超過 5 呎達 1 分鐘以上，或你死亡，你與該武器的羈絆就會結束。召喚出的武器會在羈絆結束時消失。
 
-#### 鎖鏈之約
+#### 鎖鏈之約（Pact of the Chain）
 
 你學會尋覓魔寵（Find Familiar），並可以不消耗法術位以施法動作施放它。
 
@@ -7918,7 +7918,7 @@ _先決條件：2 級以上契術師_
 
 此外，當你採取攻擊動作時，你可以放棄自己的一次攻擊，讓你的使魔以其反應進行一次攻擊。
 
-#### 典籍之約
+#### 典籍之約（Pact of the Tome）
 
 編織陰影的絲線，你在一次短休或長休結束時於手中召喚出一本書。這本暗影之書（其外觀由你決定）蘊含只有你能取用的奧法魔法，賦予你以下益處。當你以本特性召喚另一本書，或你死亡時，這本書就會消失。
 
@@ -7926,7 +7926,7 @@ _戲法與儀式法術。_ 當這本書出現時，選擇三個戲法，並選�
 
 _施法法器。_ 你可以將這本書作為施法法器使用。
 
-#### 擊退爆發
+#### 擊退爆發（Repelling Blast）
 
 _先決條件：2 級以上契術師，一個透過攻擊擲骰造成傷害的契術師戲法_
 
@@ -7934,25 +7934,25 @@ _先決條件：2 級以上契術師，一個透過攻擊擲骰造成傷害的�
 
 _可重複選取。_ 你可以獲得此引導超過一次。每次這麼做時，選擇一個不同的符合資格戲法。
 
-#### 嗜血之刃
+#### 嗜血之刃（Thirsting Blade）
 
 _先決條件：5 級以上契術師，利刃之約引導_
 
 你獲得僅適用於你契約武器的額外攻擊特性。有了此特性，當你在自己的回合中採取攻擊動作時，你可以用該武器攻擊兩次而非一次。
 
-#### 遠界視野
+#### 遠界視野（Visions of Distant Realms）
 
 _先決條件：9 級以上契術師_
 
 你可以不消耗法術位施放奧法之眼（Arcane Eye）。
 
-#### 墓中低語
+#### 墓中低語（Whispers of the Grave）
 
 _先決條件：7 級以上契術師_
 
 你可以不消耗法術位施放與死者交談（Speak with Dead）。
 
-#### 巫視
+#### 巫視（Witch Sight）
 
 _先決條件：15 級以上契術師_
 
@@ -8462,17 +8462,17 @@ _先決條件：15 級以上契術師_
   </tbody>
 </table>
 
-### 契術師子職業：邪魔贊助者
+### 契術師子職業：邪魔贊助者（Fiend Patron）
 
 _與下界勢力立約_
 
 你的契約汲取自下界，即報應的領域。你可能與一位惡魔領主、大魔王，或另一個格外強大的邪魔締結了盟約。該贊助者的目標是邪惡的——腐化或毀滅萬物，最終也包括你——而你的道路，就取決於你在多大程度上抗拒這些目標。
 
-#### 3 級：黑暗尊者的祝福
+#### 3 級：黑暗尊者的祝福（Dark One's Blessing）
 
 當你將一個敵人降到 0 生命值時，你獲得等同於你魅力調整值加上契術師等級的暫時生命值（最少 1 點）。如果別人將你 10 呎內的一個敵人降到 0 生命值，你也獲得此益處。
 
-#### 3 級：邪魔法術
+#### 3 級：邪魔法術（Fiend Spells）
 
 你贊助者的魔法確保你永遠準備好特定法術；當你達到「邪魔法術」表中指定的契術師等級時，你此後便永遠準備該表所列的法術。
 
@@ -8505,17 +8505,17 @@ _與下界勢力立約_
   </tbody>
 </table>
 
-#### 6 級：黑暗尊者的幸運
+#### 6 級：黑暗尊者的幸運（Dark One's Own Luck）
 
 你可以召喚你的邪魔贊助者，扭轉對你有利的命運。當你進行屬性檢定或豁免時，你可以使用此特性將 1d10 加到你的擲骰上。你可以在看到擲骰結果後、任何擲骰效果發生前這麼做。
 
 你可以使用此特性的次數等於你的魅力調整值（最少一次），但每次擲骰最多只能使用一次。你在完成一次長休後恢復所有已用次數。
 
-#### 10 級：邪魔韌性
+#### 10 級：邪魔韌性（Fiendish Resilience）
 
 每當你完成一次短休或長休時，選擇一種傷害類型（力場除外）。在你以此特性選擇不同的傷害類型之前，你對該傷害類型具有抗性。
 
-#### 14 級：打入地獄
+#### 14 級：打入地獄（Hurl Through Hell）
 
 每回合一次，當你以攻擊擲骰命中一個生物時，你可以嘗試將目標瞬間傳送穿越下界。目標必須成功通過對抗你的法術豁免 DC 的魅力豁免，否則目標會消失並墜入一片夢魘般的地景。如果目標不是邪魔，它會受到 8d10 點心靈傷害。無論如何，目標都會陷入失能狀態，直到你下一回合結束；屆時它會返回先前占據的空間或最近的無人占據空間。
 
@@ -8540,7 +8540,7 @@ _與下界勢力立約_
       <td>智力與感知</td>
     </tr>
     <tr>
-      <td>技能熟練</td>
+      <td>技能熟練（Skill Proficiencies）</td>
       <td>選擇 2 項：奧秘、歷史、洞悉、調查、醫藥、自然或宗教</td>
     </tr>
     <tr>
@@ -8607,19 +8607,19 @@ _與下界勢力立約_
     <tr><td>1</td><td>+2</td><td>施法、儀式精通、奧法回復</td><td>3</td><td>4</td><td>2</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td></tr>
     <tr><td>2</td><td>+2</td><td>學者</td><td>3</td><td>5</td><td>3</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td></tr>
     <tr><td>3</td><td>+2</td><td>法師子職業</td><td>3</td><td>6</td><td>4</td><td>2</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td></tr>
-    <tr><td>4</td><td>+2</td><td>屬性提升</td><td>4</td><td>7</td><td>4</td><td>3</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td></tr>
+    <tr><td>4</td><td>+2</td><td>屬性提升（Ability Score Improvement）</td><td>4</td><td>7</td><td>4</td><td>3</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td></tr>
     <tr><td>5</td><td>+3</td><td>記憶法術</td><td>4</td><td>9</td><td>4</td><td>3</td><td>2</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td></tr>
     <tr><td>6</td><td>+3</td><td>子職業特性</td><td>4</td><td>10</td><td>4</td><td>3</td><td>3</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td></tr>
     <tr><td>7</td><td>+3</td><td>—</td><td>4</td><td>11</td><td>4</td><td>3</td><td>3</td><td>1</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td></tr>
-    <tr><td>8</td><td>+3</td><td>屬性提升</td><td>4</td><td>12</td><td>4</td><td>3</td><td>3</td><td>2</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td></tr>
+    <tr><td>8</td><td>+3</td><td>屬性提升（Ability Score Improvement）</td><td>4</td><td>12</td><td>4</td><td>3</td><td>3</td><td>2</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td></tr>
     <tr><td>9</td><td>+4</td><td>—</td><td>4</td><td>14</td><td>4</td><td>3</td><td>3</td><td>3</td><td>1</td><td>—</td><td>—</td><td>—</td><td>—</td></tr>
     <tr><td>10</td><td>+4</td><td>子職業特性</td><td>5</td><td>15</td><td>4</td><td>3</td><td>3</td><td>3</td><td>2</td><td>—</td><td>—</td><td>—</td><td>—</td></tr>
     <tr><td>11</td><td>+4</td><td>—</td><td>5</td><td>16</td><td>4</td><td>3</td><td>3</td><td>3</td><td>2</td><td>1</td><td>—</td><td>—</td><td>—</td></tr>
-    <tr><td>12</td><td>+4</td><td>屬性提升</td><td>5</td><td>16</td><td>4</td><td>3</td><td>3</td><td>3</td><td>2</td><td>1</td><td>—</td><td>—</td><td>—</td></tr>
+    <tr><td>12</td><td>+4</td><td>屬性提升（Ability Score Improvement）</td><td>5</td><td>16</td><td>4</td><td>3</td><td>3</td><td>3</td><td>2</td><td>1</td><td>—</td><td>—</td><td>—</td></tr>
     <tr><td>13</td><td>+5</td><td>—</td><td>5</td><td>17</td><td>4</td><td>3</td><td>3</td><td>3</td><td>2</td><td>1</td><td>1</td><td>—</td><td>—</td></tr>
     <tr><td>14</td><td>+5</td><td>子職業特性</td><td>5</td><td>18</td><td>4</td><td>3</td><td>3</td><td>3</td><td>2</td><td>1</td><td>1</td><td>—</td><td>—</td></tr>
     <tr><td>15</td><td>+5</td><td>—</td><td>5</td><td>19</td><td>4</td><td>3</td><td>3</td><td>3</td><td>2</td><td>1</td><td>1</td><td>1</td><td>—</td></tr>
-    <tr><td>16</td><td>+5</td><td>屬性提升</td><td>5</td><td>21</td><td>4</td><td>3</td><td>3</td><td>3</td><td>2</td><td>1</td><td>1</td><td>1</td><td>—</td></tr>
+    <tr><td>16</td><td>+5</td><td>屬性提升（Ability Score Improvement）</td><td>5</td><td>21</td><td>4</td><td>3</td><td>3</td><td>3</td><td>2</td><td>1</td><td>1</td><td>1</td><td>—</td></tr>
     <tr><td>17</td><td>+6</td><td>—</td><td>5</td><td>22</td><td>4</td><td>3</td><td>3</td><td>3</td><td>2</td><td>1</td><td>1</td><td>1</td><td>1</td></tr>
     <tr><td>18</td><td>+6</td><td>法術精通</td><td>5</td><td>23</td><td>4</td><td>3</td><td>3</td><td>3</td><td>3</td><td>1</td><td>1</td><td>1</td><td>1</td></tr>
     <tr><td>19</td><td>+6</td><td>史詩恩賜</td><td>5</td><td>24</td><td>4</td><td>3</td><td>3</td><td>3</td><td>3</td><td>2</td><td>1</td><td>1</td><td>1</td></tr>
@@ -8627,7 +8627,7 @@ _與下界勢力立約_
   </tbody>
 </table>
 
-#### 1 級：施法
+#### 1 級：施法（Spellcasting）
 
 身為奧法魔法的學徒，你已學會施放法術。施法規則見「法術」。以下內容詳述如何在法師法術上運用這些規則，這些法術列在本職業敘述後段的法師法術列表中。
 
@@ -8655,21 +8655,21 @@ _施法屬性。_ 智力是你施放法師法術時的施法屬性。
 
 _施法法器。_ 你可以使用奧法法器或你的法術書，作為你法師法術的施法法器。
 
-#### 1 級：儀式精通
+#### 1 級：儀式精通（Ritual Adept）
 
 如果一個法術帶有儀式標籤，且該法術在你的法術書中，你就可以將其作為儀式施放。你不需要已準備該法術，但必須翻閱法術書才能以此方式施放法術。
 
-#### 1 級：奧法回復
+#### 1 級：奧法回復（Arcane Recovery）
 
 你可以透過鑽研你的法術書，恢復部分魔法能量。當你完成一次短休時，你可以選擇要恢復的已消耗法術位。這些法術位的等級總和不能超過你法師等級的一半（無條件進位），且其中任何法術位都不能是 6 級以上。舉例來說，如果你是 4 級法師，你最多可以恢復總值 2 級的法術位，恢復方式可以是一個 2 級法術位，或兩個 1 級法術位。
 
 使用此特性後，直到你完成一次長休前，你不能再次使用。
 
-#### 2 級：學者
+#### 2 級：學者（Scholar）
 
 在鑽研魔法的同時，你也專精於另一個研究領域。從以下技能中選擇一項你已具有熟練的技能：奧秘、歷史、調查、醫藥、自然或宗教。你在所選技能上獲得專精（Expertise）。
 
-#### 3 級：法師子職業
+#### 3 級：法師子職業（Wizard Subclass）
 
 你獲得一個你選擇的法師子職業。塑能師（Evoker）子職業詳述於本職業敘述之後。子職業是一種專精，會在特定法師等級賦予你特性。在你此後的冒險生涯中，你會獲得子職業中等級不高於你法師等級的每項特性。
 
@@ -8683,25 +8683,25 @@ _施法法器。_ 你可以使用奧法法器或你的法術書，作為你法�
 >
 > 如果你遺失了法術書，你可以用相同的程序，將你已準備的法師法術抄錄進一本新的法術書。要填滿新書的其餘部分，你需要另外尋找新的法術。基於這個原因，許多法師會保留一本備用法術書。
 
-#### 4 級：屬性提升
+#### 4 級：屬性提升（Ability Score Improvement）
 
 你獲得屬性提升專長（見「專長」），或另一個你符合資格的專長。你在法師 8、12 與 16 級時再次獲得此特性。
 
-#### 5 級：記憶法術
+#### 5 級：記憶法術（Memorize Spell）
 
 每當你完成一次短休，你可以鑽研你的法術書，將你為施法特性所準備的一個 1 級以上法師法術，替換成書中的另一個 1 級以上法術。
 
-#### 18 級：法術精通
+#### 18 級：法術精通（Spell Mastery）
 
 你已對特定法術達到如此精通的程度，可以隨意施放它們。在你的法術書中選擇一個 1 級法術與一個 2 級法術，兩者的施法時間都必須為一個動作。你視為永遠準備這些法術，並可以不消耗法術位以其最低等級施放它們。若要以更高等級施放其中任一法術，你必須消耗法術位。
 
 每當你完成一次長休，你可以鑽研你的法術書，將其中一個法術替換成書中另一個同等級的符合資格法術。
 
-#### 19 級：史詩恩賜
+#### 19 級：史詩恩賜（Epic Boon）
 
 你獲得一個史詩恩賜專長（見「專長」），或另一個你符合資格的專長。建議選擇恩賜：法術回溯（Boon of Spell Recall）。
 
-#### 20 級：招牌法術
+#### 20 級：招牌法術（Signature Spells）
 
 在你的法術書中選擇兩個 3 級法術作為你的招牌法術。你視為永遠準備這些法術，並可以各自以 3 級不消耗法術位施放一次。這麼做之後，直到你完成一次短休或長休前，你不能再以此方式施放該法術。若要以更高等級施放其中任一法術，你必須消耗法術位。
 
@@ -9934,31 +9934,31 @@ _施法法器。_ 你可以使用奧法法器或你的法術書，作為你法�
   </tbody>
 </table>
 
-### 法師子職業：塑能師
+### 法師子職業：塑能師（Evoker）
 
 _創造爆發性的元素效果_
 
 你的研究專注於能創造強大元素效果的魔法，例如刺骨的寒冷、灼燒的烈焰、滾滾的雷鳴、劈啪作響的閃電，以及灼蝕的酸液。有些塑能師在軍隊中謀職，充當從遠處轟炸敵軍的砲兵。其他人則運用他們的力量保護他人，也有些人只為了追求自身的利益。
 
-#### 3 級：塑能學者
+#### 3 級：塑能學者（Evocation Savant）
 
 從塑能系中選擇兩個法師法術，每個等級都不能高於 2 級，並將它們免費加入你的法術書。
 
 此外，每當你獲得本職業新等級的法術位時，你可以將塑能系的一個法師法術免費加入你的法術書。所選法術的等級必須是你擁有法術位的等級。
 
-#### 3 級：強效戲法
+#### 3 級：強效戲法（Potent Cantrip）
 
 你造成傷害的戲法，即使對躲過主要效果的生物也有影響。當你對一個生物施放戲法，而你的攻擊擲骰未命中，或目標成功通過對抗該戲法的豁免時，目標會受到該戲法一半的傷害（如果有的話），但不會受到該戲法的任何額外效果。
 
-#### 6 級：塑形法術
+#### 6 級：塑形法術（Sculpt Spells）
 
 你可以在你的塑能系法術效果範圍內，創造出相對安全的空間。當你施放一個會影響其他你能看見的生物的塑能系法術時，你可以選擇數量等於 1 加上該法術等級的生物。所選生物自動通過對抗該法術的豁免，並且如果他們在豁免成功時通常只會受到一半傷害，他們就不會受到任何傷害。
 
-#### 10 級：強化塑能
+#### 10 級：強化塑能（Empowered Evocation）
 
 每當你施放一個塑能系的法師法術時，你可以將你的智力調整值加到該法術的一次傷害擲骰上。
 
-#### 14 級：超載引導
+#### 14 級：超載引導（Overchannel）
 
 你可以增強你法術的威力。當你以 1 至 5 級的法術位施放一個會造成傷害的法師法術時，你可以在施放的當回合，讓該法術造成最大傷害。
 
