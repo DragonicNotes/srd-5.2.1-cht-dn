@@ -67,6 +67,11 @@ uv run python scripts/term_edit.py --term "<英文>" --set-zh "<中文>" --statu
 發現誤譯、漏譯或譯名不一致，歡迎開 issue 告訴我們，並附上檔名與原文段落。
 譯名的修改請先對照 `glossary.json`，同一個詞在全部檔案裡要一起改。
 
+## 致謝
+
+英文原文的 Markdown 檔來自 [downfallx/dnd-5e-srd-markdown][upstream]，由該專案的維護者與貢獻者把官方 SRD 5.2.1 PDF 整理成 Markdown。
+本專案的譯文以那份整理成果為底稿，謝謝他們的工作。
+
 ## 授權
 
 本作品包含取自 Wizards of the Coast LLC 的 System Reference Document 5.2.1（「SRD 5.2.1」）的內容，該文件可於 <https://www.dndbeyond.com/srd> 取得。
