@@ -10513,7 +10513,7 @@
     "notes": "法術名，5.1 未匯入此條。"
   },
   "Ghast": {
-    "zh": "尸鬼",
+    "zh": "妖鬼",
     "status": "approved",
     "is_term": true,
     "notes": "不死生物，比食屍鬼（Ghoul）更強的變種。"
@@ -11272,7 +11272,7 @@
     "notes": "蒙福打擊（Blessed Strikes）選項之一。"
   },
   "Improved Blessed Strikes": {
-    "zh": "進階蒙福打擊",
+    "zh": "精進蒙福打擊",
     "status": "approved",
     "is_term": true
   },
@@ -11370,7 +11370,7 @@
     "notes": "德魯伊特性。"
   },
   "Improved Elemental Fury": {
-    "zh": "強化元素之怒",
+    "zh": "精進元素之怒",
     "status": "approved",
     "is_term": true,
     "notes": "德魯伊特性。"
@@ -11521,7 +11521,7 @@
     "notes": "戰士子職業。"
   },
   "Improved Critical": {
-    "zh": "強化重擊",
+    "zh": "精進重擊",
     "status": "approved",
     "is_term": true
   },
