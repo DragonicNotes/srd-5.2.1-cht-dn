@@ -1,7 +1,7 @@
 {
   "_meta": {
     "description": "SRD 5.2（D&D 2024）術語表 - 英文遊戲術語對照繁體中文翻譯。已匯入 5e-srd-v51-md-tc 審過的 1374 筆術語（proper-nouns.json 987 筆 + glossary.json terms 387 筆），翻譯過程中如發現機制敘述隨 5.2 改版而變，逐條更新。",
-    "updated": "2026-09-06"
+    "updated": "2026-12-02"
   },
   "ability score": {
     "zh": "屬性值",
@@ -44,7 +44,7 @@
     "notes": "沿用自 5e-srd-v51-md-tc（已審）；匯入時未逐條複核 5.2 機制敘述是否變動，翻譯時如發現與 5.1 不同請更新本條。"
   },
   "saving throw": {
-    "zh": "豁免檢定",
+    "zh": "豁免",
     "status": "approved",
     "notes": "沿用自 5e-srd-v51-md-tc（已審）；匯入時未逐條複核 5.2 機制敘述是否變動，翻譯時如發現與 5.1 不同請更新本條。"
   },
@@ -249,7 +249,7 @@
     "notes": "沿用自 5e-srd-v51-md-tc（已審）；匯入時未逐條複核 5.2 機制敘述是否變動，翻譯時如發現與 5.1 不同請更新本條。"
   },
   "Evocation Savant": {
-    "zh": "塑能通才",
+    "zh": "塑能學者",
     "status": "approved",
     "notes": "沿用自 5e-srd-v51-md-tc（已審）；匯入時未逐條複核 5.2 機制敘述是否變動，翻譯時如發現與 5.1 不同請更新本條。"
   },
@@ -269,7 +269,7 @@
     "notes": "沿用自 5e-srd-v51-md-tc（已審）；匯入時未逐條複核 5.2 機制敘述是否變動，翻譯時如發現與 5.1 不同請更新本條。"
   },
   "Overchannel": {
-    "zh": "超頻施法",
+    "zh": "超載引導",
     "status": "approved",
     "notes": "沿用自 5e-srd-v51-md-tc（已審）；匯入時未逐條複核 5.2 機制敘述是否變動，翻譯時如發現與 5.1 不同請更新本條。"
   },
@@ -289,7 +289,7 @@
     "notes": "沿用自 5e-srd-v51-md-tc（已審）；匯入時未逐條複核 5.2 機制敘述是否變動，翻譯時如發現與 5.1 不同請更新本條。"
   },
   "Components": {
-    "zh": "成分",
+    "zh": "構成要素",
     "status": "approved",
     "notes": "沿用自 5e-srd-v51-md-tc（已審）；匯入時未逐條複核 5.2 機制敘述是否變動，翻譯時如發現與 5.1 不同請更新本條。"
   },
@@ -1477,9 +1477,9 @@
     "notes": "沿用自 5e-srd-v51-md-tc（已審）；匯入時未逐條複核 5.2 機制敘述是否變動，翻譯時如發現與 5.1 不同請更新本條。"
   },
   "Round": {
-    "zh": "回合",
+    "zh": "輪",
     "status": "approved",
-    "notes": "沿用自 5e-srd-v51-md-tc（已審）；匯入時未逐條複核 5.2 機制敘述是否變動，翻譯時如發現與 5.1 不同請更新本條。"
+    "notes": "2026-12-02 使用者決定：turn＝回合、round＝輪（不用「輪次」）。"
   },
   "Turn (initiative order)": {
     "zh": "輪次",
@@ -1492,12 +1492,12 @@
     "notes": "沿用自 5e-srd-v51-md-tc（已審）；匯入時未逐條複核 5.2 機制敘述是否變動，翻譯時如發現與 5.1 不同請更新本條。"
   },
   "Death Saving Throw": {
-    "zh": "死亡豁免檢定",
+    "zh": "死亡豁免",
     "status": "approved",
     "notes": "沿用自 5e-srd-v51-md-tc（已審）；匯入時未逐條複核 5.2 機制敘述是否變動，翻譯時如發現與 5.1 不同請更新本條。"
   },
   "Temporary Hit Points": {
-    "zh": "臨時生命值",
+    "zh": "暫時生命值",
     "status": "approved",
     "notes": "沿用自 5e-srd-v51-md-tc（已審）；匯入時未逐條複核 5.2 機制敘述是否變動，翻譯時如發現與 5.1 不同請更新本條。"
   },
@@ -1572,7 +1572,7 @@
     "notes": "沿用自 5e-srd-v51-md-tc（已審）；匯入時未逐條複核 5.2 機制敘述是否變動，翻譯時如發現與 5.1 不同請更新本條。"
   },
   "eldritch invocations": {
-    "zh": "魔能咒印（與 Warlock.md 的 Eldritch Invocations 統一用字）",
+    "zh": "秘法引導",
     "status": "approved",
     "notes": "沿用自 5e-srd-v51-md-tc（已審）；匯入時未逐條複核 5.2 機制敘述是否變動，翻譯時如發現與 5.1 不同請更新本條。"
   },
@@ -4123,7 +4123,7 @@
     "notes": "沿用自 5e-srd-v51-md-tc（已審）；匯入時未逐條複核 5.2 機制敘述是否變動，翻譯時如發現與 5.1 不同請更新本條。 分類：magic_items。"
   },
   "Belt of Dwarvenkind": {
-    "zh": "矮人族腰帶",
+    "zh": "矮人族之帶",
     "status": "approved",
     "notes": "沿用自 5e-srd-v51-md-tc（已審）；匯入時未逐條複核 5.2 機制敘述是否變動，翻譯時如發現與 5.1 不同請更新本條。 分類：magic_items。"
   },
@@ -4133,7 +4133,7 @@
     "notes": "沿用自 5e-srd-v51-md-tc（已審）；匯入時未逐條複核 5.2 機制敘述是否變動，翻譯時如發現與 5.1 不同請更新本條。 分類：magic_items。"
   },
   "Berserker Axe": {
-    "zh": "狂戰士戰斧",
+    "zh": "狂暴戰斧",
     "status": "approved",
     "notes": "沿用自 5e-srd-v51-md-tc（已審）；匯入時未逐條複核 5.2 機制敘述是否變動，翻譯時如發現與 5.1 不同請更新本條。 分類：magic_items。"
   },
@@ -4148,12 +4148,12 @@
     "notes": "沿用自 5e-srd-v51-md-tc（已審）；匯入時未逐條複核 5.2 機制敘述是否變動，翻譯時如發現與 5.1 不同請更新本條。 分類：magic_items。"
   },
   "Boots of Speed": {
-    "zh": "疾速之靴",
+    "zh": "疾行之靴",
     "status": "approved",
     "notes": "沿用自 5e-srd-v51-md-tc（已審）；匯入時未逐條複核 5.2 機制敘述是否變動，翻譯時如發現與 5.1 不同請更新本條。 分類：magic_items。"
   },
   "Boots of Striding and Springing": {
-    "zh": "大步輕躍之靴",
+    "zh": "疾走跳躍之靴",
     "status": "approved",
     "notes": "沿用自 5e-srd-v51-md-tc（已審）；匯入時未逐條複核 5.2 機制敘述是否變動，翻譯時如發現與 5.1 不同請更新本條。 分類：magic_items。"
   },
@@ -4163,12 +4163,12 @@
     "notes": "沿用自 5e-srd-v51-md-tc（已審）；匯入時未逐條複核 5.2 機制敘述是否變動，翻譯時如發現與 5.1 不同請更新本條。 分類：magic_items。"
   },
   "Bowl of Commanding Water Elementals": {
-    "zh": "號令水元素之碗",
+    "zh": "掌控水元素之碗",
     "status": "approved",
     "notes": "沿用自 5e-srd-v51-md-tc（已審）；匯入時未逐條複核 5.2 機制敘述是否變動，翻譯時如發現與 5.1 不同請更新本條。 分類：magic_items。"
   },
   "Bracers of Archery": {
-    "zh": "弓術護腕",
+    "zh": "箭術護腕",
     "status": "approved",
     "notes": "沿用自 5e-srd-v51-md-tc（已審）；匯入時未逐條複核 5.2 機制敘述是否變動，翻譯時如發現與 5.1 不同請更新本條。 分類：magic_items。"
   },
@@ -4178,7 +4178,7 @@
     "notes": "沿用自 5e-srd-v51-md-tc（已審）；匯入時未逐條複核 5.2 機制敘述是否變動，翻譯時如發現與 5.1 不同請更新本條。 分類：magic_items。"
   },
   "Brazier of Commanding Fire Elementals": {
-    "zh": "號令火元素之火盆",
+    "zh": "掌控火元素之火盆",
     "status": "approved",
     "notes": "沿用自 5e-srd-v51-md-tc（已審）；匯入時未逐條複核 5.2 機制敘述是否變動，翻譯時如發現與 5.1 不同請更新本條。 分類：magic_items。"
   },
@@ -4188,47 +4188,47 @@
     "notes": "沿用自 5e-srd-v51-md-tc（已審）；匯入時未逐條複核 5.2 機制敘述是否變動，翻譯時如發現與 5.1 不同請更新本條。 分類：magic_items。"
   },
   "Broom of Flying": {
-    "zh": "飛行掃帚",
+    "zh": "飛天掃帚",
     "status": "approved",
     "notes": "沿用自 5e-srd-v51-md-tc（已審）；匯入時未逐條複核 5.2 機制敘述是否變動，翻譯時如發現與 5.1 不同請更新本條。 分類：magic_items。"
   },
   "Candle of Invocation": {
-    "zh": "感應蠟燭",
+    "zh": "祈請之燭",
     "status": "approved",
     "notes": "沿用自 5e-srd-v51-md-tc（已審）；匯入時未逐條複核 5.2 機制敘述是否變動，翻譯時如發現與 5.1 不同請更新本條。 分類：magic_items。"
   },
   "Cape of the Mountebank": {
-    "zh": "江湖術士斗篷",
+    "zh": "江湖術士之披風",
     "status": "approved",
     "notes": "沿用自 5e-srd-v51-md-tc（已審）；匯入時未逐條複核 5.2 機制敘述是否變動，翻譯時如發現與 5.1 不同請更新本條。 分類：magic_items。"
   },
   "Carpet of Flying": {
-    "zh": "飛行地毯",
+    "zh": "飛天地毯",
     "status": "approved",
     "notes": "沿用自 5e-srd-v51-md-tc（已審）；匯入時未逐條複核 5.2 機制敘述是否變動，翻譯時如發現與 5.1 不同請更新本條。 分類：magic_items。"
   },
   "Censer of Controlling Air Elementals": {
-    "zh": "操控風元素之香爐",
+    "zh": "掌控氣元素之香爐",
     "status": "approved",
     "notes": "沿用自 5e-srd-v51-md-tc（已審）；匯入時未逐條複核 5.2 機制敘述是否變動，翻譯時如發現與 5.1 不同請更新本條。 分類：magic_items。"
   },
   "Chime of Opening": {
-    "zh": "開啟鐘",
+    "zh": "開啟之鐘",
     "status": "approved",
     "notes": "沿用自 5e-srd-v51-md-tc（已審）；匯入時未逐條複核 5.2 機制敘述是否變動，翻譯時如發現與 5.1 不同請更新本條。 分類：magic_items。"
   },
   "Circlet of Blasting": {
-    "zh": "爆能額冠",
+    "zh": "轟擊頭環",
     "status": "approved",
     "notes": "沿用自 5e-srd-v51-md-tc（已審）；匯入時未逐條複核 5.2 機制敘述是否變動，翻譯時如發現與 5.1 不同請更新本條。 分類：magic_items。"
   },
   "Cloak of Arachnida": {
-    "zh": "蛛族斗篷",
+    "zh": "蛛族披風",
     "status": "approved",
     "notes": "沿用自 5e-srd-v51-md-tc（已審）；匯入時未逐條複核 5.2 機制敘述是否變動，翻譯時如發現與 5.1 不同請更新本條。 分類：magic_items。"
   },
   "Cloak of Displacement": {
-    "zh": "錯位斗篷",
+    "zh": "錯位披風",
     "status": "approved",
     "notes": "沿用自 5e-srd-v51-md-tc（已審）；匯入時未逐條複核 5.2 機制敘述是否變動，翻譯時如發現與 5.1 不同請更新本條。 分類：magic_items。"
   },
@@ -4408,12 +4408,12 @@
     "notes": "沿用自 5e-srd-v51-md-tc（已審）；匯入時未逐條複核 5.2 機制敘述是否變動，翻譯時如發現與 5.1 不同請更新本條。 分類：magic_items。"
   },
   "Gauntlets of Ogre Power": {
-    "zh": "食人妖之力手套",
+    "zh": "食人魔之力手套",
     "status": "approved",
     "notes": "沿用自 5e-srd-v51-md-tc（已審）；匯入時未逐條複核 5.2 機制敘述是否變動，翻譯時如發現與 5.1 不同請更新本條。 分類：magic_items。"
   },
   "Gem of Brightness": {
-    "zh": "明光寶石",
+    "zh": "光明寶石",
     "status": "approved",
     "notes": "沿用自 5e-srd-v51-md-tc（已審）；匯入時未逐條複核 5.2 機制敘述是否變動，翻譯時如發現與 5.1 不同請更新本條。 分類：magic_items。"
   },
@@ -4428,17 +4428,17 @@
     "notes": "沿用自 5e-srd-v51-md-tc（已審）；匯入時未逐條複核 5.2 機制敘述是否變動，翻譯時如發現與 5.1 不同請更新本條。 分類：magic_items。"
   },
   "Glamoured Studded Leather": {
-    "zh": "幻裝皮甲",
+    "zh": "幻裝鉚釘皮甲",
     "status": "approved",
     "notes": "沿用自 5e-srd-v51-md-tc（已審）；匯入時未逐條複核 5.2 機制敘述是否變動，翻譯時如發現與 5.1 不同請更新本條。 分類：magic_items。"
   },
   "Gloves of Missile Snaring": {
-    "zh": "接箭手套",
+    "zh": "攫矢手套",
     "status": "approved",
     "notes": "沿用自 5e-srd-v51-md-tc（已審）；匯入時未逐條複核 5.2 機制敘述是否變動，翻譯時如發現與 5.1 不同請更新本條。 分類：magic_items。"
   },
   "Gloves of Swimming and Climbing": {
-    "zh": "游泳攀爬手套",
+    "zh": "泅泳攀爬手套",
     "status": "approved",
     "notes": "沿用自 5e-srd-v51-md-tc（已審）；匯入時未逐條複核 5.2 機制敘述是否變動，翻譯時如發現與 5.1 不同請更新本條。 分類：magic_items。"
   },
@@ -4448,27 +4448,27 @@
     "notes": "沿用自 5e-srd-v51-md-tc（已審）；匯入時未逐條複核 5.2 機制敘述是否變動，翻譯時如發現與 5.1 不同請更新本條。 分類：magic_items。"
   },
   "Hammer of Thunderbolts": {
-    "zh": "雷霆之鎚",
+    "zh": "雷霆之錘",
     "status": "approved",
     "notes": "沿用自 5e-srd-v51-md-tc（已審）；匯入時未逐條複核 5.2 機制敘述是否變動，翻譯時如發現與 5.1 不同請更新本條。 分類：magic_items。"
   },
   "Handy Haversack": {
-    "zh": "妙用背包",
+    "zh": "好用背包",
     "status": "approved",
     "notes": "沿用自 5e-srd-v51-md-tc（已審）；匯入時未逐條複核 5.2 機制敘述是否變動，翻譯時如發現與 5.1 不同請更新本條。 分類：magic_items。"
   },
   "Hat of Disguise": {
-    "zh": "偽裝之帽",
+    "zh": "易容帽",
     "status": "approved",
     "notes": "沿用自 5e-srd-v51-md-tc（已審）；匯入時未逐條複核 5.2 機制敘述是否變動，翻譯時如發現與 5.1 不同請更新本條。 分類：magic_items。"
   },
   "Headband of Intellect": {
-    "zh": "智慧額帶",
+    "zh": "智力頭帶",
     "status": "approved",
     "notes": "沿用自 5e-srd-v51-md-tc（已審）；匯入時未逐條複核 5.2 機制敘述是否變動，翻譯時如發現與 5.1 不同請更新本條。 分類：magic_items。"
   },
   "Helm of Brilliance": {
-    "zh": "燦光頭盔",
+    "zh": "燦爛頭盔",
     "status": "approved",
     "notes": "沿用自 5e-srd-v51-md-tc（已審）；匯入時未逐條複核 5.2 機制敘述是否變動，翻譯時如發現與 5.1 不同請更新本條。 分類：magic_items。"
   },
@@ -4478,7 +4478,7 @@
     "notes": "沿用自 5e-srd-v51-md-tc（已審）；匯入時未逐條複核 5.2 機制敘述是否變動，翻譯時如發現與 5.1 不同請更新本條。 分類：magic_items。"
   },
   "Helm of Telepathy": {
-    "zh": "心電感應頭盔",
+    "zh": "心靈感應頭盔",
     "status": "approved",
     "notes": "沿用自 5e-srd-v51-md-tc（已審）；匯入時未逐條複核 5.2 機制敘述是否變動，翻譯時如發現與 5.1 不同請更新本條。 分類：magic_items。"
   },
@@ -4493,12 +4493,12 @@
     "notes": "沿用自 5e-srd-v51-md-tc（已審）；匯入時未逐條複核 5.2 機制敘述是否變動，翻譯時如發現與 5.1 不同請更新本條。 分類：magic_items。"
   },
   "Horn of Blasting": {
-    "zh": "爆能號角",
+    "zh": "爆音號角",
     "status": "approved",
     "notes": "沿用自 5e-srd-v51-md-tc（已審）；匯入時未逐條複核 5.2 機制敘述是否變動，翻譯時如發現與 5.1 不同請更新本條。 分類：magic_items。"
   },
   "Horn of Valhalla": {
-    "zh": "英靈殿號角",
+    "zh": "瓦爾哈拉號角",
     "status": "approved",
     "notes": "沿用自 5e-srd-v51-md-tc（已審）；匯入時未逐條複核 5.2 機制敘述是否變動，翻譯時如發現與 5.1 不同請更新本條。 分類：magic_items。"
   },
@@ -4508,17 +4508,17 @@
     "notes": "沿用自 5e-srd-v51-md-tc（已審）；匯入時未逐條複核 5.2 機制敘述是否變動，翻譯時如發現與 5.1 不同請更新本條。 分類：magic_items。"
   },
   "Horseshoes of a Zephyr": {
-    "zh": "微風蹄鐵",
+    "zh": "疾風蹄鐵",
     "status": "approved",
     "notes": "沿用自 5e-srd-v51-md-tc（已審）；匯入時未逐條複核 5.2 機制敘述是否變動，翻譯時如發現與 5.1 不同請更新本條。 分類：magic_items。"
   },
   "Immovable Rod": {
-    "zh": "不動權杖",
+    "zh": "不動桿",
     "status": "approved",
     "notes": "沿用自 5e-srd-v51-md-tc（已審）；匯入時未逐條複核 5.2 機制敘述是否變動，翻譯時如發現與 5.1 不同請更新本條。 分類：magic_items。"
   },
   "Instant Fortress": {
-    "zh": "瞬時堡壘",
+    "zh": "即時要塞",
     "status": "approved",
     "notes": "沿用自 5e-srd-v51-md-tc（已審）；匯入時未逐條複核 5.2 機制敘述是否變動，翻譯時如發現與 5.1 不同請更新本條。 分類：magic_items。"
   },
@@ -4533,7 +4533,7 @@
     "notes": "沿用自 5e-srd-v51-md-tc（已審）；匯入時未逐條複核 5.2 機制敘述是否變動，翻譯時如發現與 5.1 不同請更新本條。 分類：magic_items。"
   },
   "Iron Flask": {
-    "zh": "鐵封瓶",
+    "zh": "鐵瓶",
     "status": "approved",
     "notes": "沿用自 5e-srd-v51-md-tc（已審）；匯入時未逐條複核 5.2 機制敘述是否變動，翻譯時如發現與 5.1 不同請更新本條。 分類：magic_items。"
   },
@@ -4548,47 +4548,47 @@
     "notes": "沿用自 5e-srd-v51-md-tc（已審）；匯入時未逐條複核 5.2 機制敘述是否變動，翻譯時如發現與 5.1 不同請更新本條。 分類：magic_items。"
   },
   "Luck Blade": {
-    "zh": "幸運之劍",
+    "zh": "幸運之刃",
     "status": "approved",
     "notes": "沿用自 5e-srd-v51-md-tc（已審）；匯入時未逐條複核 5.2 機制敘述是否變動，翻譯時如發現與 5.1 不同請更新本條。 分類：magic_items。"
   },
   "Mace of Disruption": {
-    "zh": "破邪錘",
+    "zh": "崩解釘頭錘",
     "status": "approved",
     "notes": "沿用自 5e-srd-v51-md-tc（已審）；匯入時未逐條複核 5.2 機制敘述是否變動，翻譯時如發現與 5.1 不同請更新本條。 分類：magic_items。"
   },
   "Mace of Smiting": {
-    "zh": "神擊錘",
+    "zh": "制裁釘頭錘",
     "status": "approved",
     "notes": "沿用自 5e-srd-v51-md-tc（已審）；匯入時未逐條複核 5.2 機制敘述是否變動，翻譯時如發現與 5.1 不同請更新本條。 分類：magic_items。"
   },
   "Mace of Terror": {
-    "zh": "恐懼錘",
+    "zh": "恐懼釘頭錘",
     "status": "approved",
     "notes": "沿用自 5e-srd-v51-md-tc（已審）；匯入時未逐條複核 5.2 機制敘述是否變動，翻譯時如發現與 5.1 不同請更新本條。 分類：magic_items。"
   },
   "Mantle of Spell Resistance": {
-    "zh": "抗法斗篷",
+    "zh": "法術抗性斗篷",
     "status": "approved",
     "notes": "沿用自 5e-srd-v51-md-tc（已審）；匯入時未逐條複核 5.2 機制敘述是否變動，翻譯時如發現與 5.1 不同請更新本條。 分類：magic_items。"
   },
   "Manual of Bodily Health": {
-    "zh": "體健祕典",
+    "zh": "強身秘笈",
     "status": "approved",
     "notes": "沿用自 5e-srd-v51-md-tc（已審）；匯入時未逐條複核 5.2 機制敘述是否變動，翻譯時如發現與 5.1 不同請更新本條。 分類：magic_items。"
   },
   "Manual of Gainful Exercise": {
-    "zh": "鍛體祕典",
+    "zh": "健身秘笈",
     "status": "approved",
     "notes": "沿用自 5e-srd-v51-md-tc（已審）；匯入時未逐條複核 5.2 機制敘述是否變動，翻譯時如發現與 5.1 不同請更新本條。 分類：magic_items。"
   },
   "Manual of Golems": {
-    "zh": "魔像祕典",
+    "zh": "巨像製作秘笈",
     "status": "approved",
     "notes": "沿用自 5e-srd-v51-md-tc（已審）；匯入時未逐條複核 5.2 機制敘述是否變動，翻譯時如發現與 5.1 不同請更新本條。 分類：magic_items。"
   },
   "Manual of Quickness of Action": {
-    "zh": "敏行祕典",
+    "zh": "敏捷秘笈",
     "status": "approved",
     "notes": "沿用自 5e-srd-v51-md-tc（已審）；匯入時未逐條複核 5.2 機制敘述是否變動，翻譯時如發現與 5.1 不同請更新本條。 分類：magic_items。"
   },
@@ -4598,7 +4598,7 @@
     "notes": "沿用自 5e-srd-v51-md-tc（已審）；匯入時未逐條複核 5.2 機制敘述是否變動，翻譯時如發現與 5.1 不同請更新本條。 分類：magic_items。"
   },
   "Medallion of Thoughts": {
-    "zh": "思念徽章",
+    "zh": "思維護符",
     "status": "approved",
     "notes": "沿用自 5e-srd-v51-md-tc（已審）；匯入時未逐條複核 5.2 機制敘述是否變動，翻譯時如發現與 5.1 不同請更新本條。 分類：magic_items。"
   },
@@ -4608,7 +4608,7 @@
     "notes": "沿用自 5e-srd-v51-md-tc（已審）；匯入時未逐條複核 5.2 機制敘述是否變動，翻譯時如發現與 5.1 不同請更新本條。 分類：magic_items。"
   },
   "Mithral Armor": {
-    "zh": "秘銀護甲",
+    "zh": "秘銀甲",
     "status": "approved",
     "notes": "沿用自 5e-srd-v51-md-tc（已審）；匯入時未逐條複核 5.2 機制敘述是否變動，翻譯時如發現與 5.1 不同請更新本條。 分類：magic_items。"
   },
@@ -4728,12 +4728,12 @@
     "notes": "沿用自 5e-srd-v51-md-tc（已審）；匯入時未逐條複核 5.2 機制敘述是否變動，翻譯時如發現與 5.1 不同請更新本條。 分類：magic_items。"
   },
   "Potion of Giant Strength": {
-    "zh": "巨人之力藥水",
+    "zh": "巨人力量藥水",
     "status": "approved",
     "notes": "沿用自 5e-srd-v51-md-tc（已審）；匯入時未逐條複核 5.2 機制敘述是否變動，翻譯時如發現與 5.1 不同請更新本條。 分類：magic_items。"
   },
   "Potion of Growth": {
-    "zh": "成長藥水",
+    "zh": "生長藥水",
     "status": "approved",
     "notes": "沿用自 5e-srd-v51-md-tc（已審）；匯入時未逐條複核 5.2 機制敘述是否變動，翻譯時如發現與 5.1 不同請更新本條。 分類：magic_items。"
   },
@@ -4743,7 +4743,7 @@
     "notes": "沿用自 5e-srd-v51-md-tc（已審）；匯入時未逐條複核 5.2 機制敘述是否變動，翻譯時如發現與 5.1 不同請更新本條。 分類：magic_items。"
   },
   "Potion of Heroism": {
-    "zh": "英雄氣概藥水",
+    "zh": "英勇藥水",
     "status": "approved",
     "notes": "沿用自 5e-srd-v51-md-tc（已審）；匯入時未逐條複核 5.2 機制敘述是否變動，翻譯時如發現與 5.1 不同請更新本條。 分類：magic_items。"
   },
@@ -4758,7 +4758,7 @@
     "notes": "沿用自 5e-srd-v51-md-tc（已審）；匯入時未逐條複核 5.2 機制敘述是否變動，翻譯時如發現與 5.1 不同請更新本條。 分類：magic_items。"
   },
   "Potion of Poison": {
-    "zh": "毒藥",
+    "zh": "毒藥藥水",
     "status": "approved",
     "notes": "沿用自 5e-srd-v51-md-tc（已審）；匯入時未逐條複核 5.2 機制敘述是否變動，翻譯時如發現與 5.1 不同請更新本條。 分類：magic_items。"
   },
@@ -4768,7 +4768,7 @@
     "notes": "沿用自 5e-srd-v51-md-tc（已審）；匯入時未逐條複核 5.2 機制敘述是否變動，翻譯時如發現與 5.1 不同請更新本條。 分類：magic_items。"
   },
   "Potion of Speed": {
-    "zh": "疾速藥水",
+    "zh": "加速藥水",
     "status": "approved",
     "notes": "沿用自 5e-srd-v51-md-tc（已審）；匯入時未逐條複核 5.2 機制敘述是否變動，翻譯時如發現與 5.1 不同請更新本條。 分類：magic_items。"
   },
@@ -4783,112 +4783,112 @@
     "notes": "沿用自 5e-srd-v51-md-tc（已審）；匯入時未逐條複核 5.2 機制敘述是否變動，翻譯時如發現與 5.1 不同請更新本條。 分類：magic_items。"
   },
   "Ring of Animal Influence": {
-    "zh": "馭獸之戒",
+    "zh": "動物感應戒指",
     "status": "approved",
     "notes": "沿用自 5e-srd-v51-md-tc（已審）；匯入時未逐條複核 5.2 機制敘述是否變動，翻譯時如發現與 5.1 不同請更新本條。 分類：magic_items。"
   },
   "Ring of Djinni Summoning": {
-    "zh": "召喚巨靈之戒",
+    "zh": "鎮尼召喚戒指",
     "status": "approved",
     "notes": "沿用自 5e-srd-v51-md-tc（已審）；匯入時未逐條複核 5.2 機制敘述是否變動，翻譯時如發現與 5.1 不同請更新本條。 分類：magic_items。"
   },
   "Ring of Elemental Command": {
-    "zh": "元素號令之戒",
+    "zh": "元素統御戒指",
     "status": "approved",
     "notes": "沿用自 5e-srd-v51-md-tc（已審）；匯入時未逐條複核 5.2 機制敘述是否變動，翻譯時如發現與 5.1 不同請更新本條。 分類：magic_items。"
   },
   "Ring of Evasion": {
-    "zh": "迴避之戒",
+    "zh": "迴避戒指",
     "status": "approved",
     "notes": "沿用自 5e-srd-v51-md-tc（已審）；匯入時未逐條複核 5.2 機制敘述是否變動，翻譯時如發現與 5.1 不同請更新本條。 分類：magic_items。"
   },
   "Ring of Feather Falling": {
-    "zh": "羽落之戒",
+    "zh": "羽落戒指",
     "status": "approved",
     "notes": "沿用自 5e-srd-v51-md-tc（已審）；匯入時未逐條複核 5.2 機制敘述是否變動，翻譯時如發現與 5.1 不同請更新本條。 分類：magic_items。"
   },
   "Ring of Free Action": {
-    "zh": "自由行動之戒",
+    "zh": "自由行動戒指",
     "status": "approved",
     "notes": "沿用自 5e-srd-v51-md-tc（已審）；匯入時未逐條複核 5.2 機制敘述是否變動，翻譯時如發現與 5.1 不同請更新本條。 分類：magic_items。"
   },
   "Ring of Invisibility": {
-    "zh": "隱形之戒",
+    "zh": "隱形戒指",
     "status": "approved",
     "notes": "沿用自 5e-srd-v51-md-tc（已審）；匯入時未逐條複核 5.2 機制敘述是否變動，翻譯時如發現與 5.1 不同請更新本條。 分類：magic_items。"
   },
   "Ring of Jumping": {
-    "zh": "跳躍之戒",
+    "zh": "跳躍戒指",
     "status": "approved",
     "notes": "沿用自 5e-srd-v51-md-tc（已審）；匯入時未逐條複核 5.2 機制敘述是否變動，翻譯時如發現與 5.1 不同請更新本條。 分類：magic_items。"
   },
   "Ring of Mind Shielding": {
-    "zh": "心靈防護之戒",
+    "zh": "心靈防護戒指",
     "status": "approved",
     "notes": "沿用自 5e-srd-v51-md-tc（已審）；匯入時未逐條複核 5.2 機制敘述是否變動，翻譯時如發現與 5.1 不同請更新本條。 分類：magic_items。"
   },
   "Ring of Protection": {
-    "zh": "防護之戒",
+    "zh": "防護戒指",
     "status": "approved",
     "notes": "沿用自 5e-srd-v51-md-tc（已審）；匯入時未逐條複核 5.2 機制敘述是否變動，翻譯時如發現與 5.1 不同請更新本條。 分類：magic_items。"
   },
   "Ring of Regeneration": {
-    "zh": "再生之戒",
+    "zh": "再生戒指",
     "status": "approved",
     "notes": "沿用自 5e-srd-v51-md-tc（已審）；匯入時未逐條複核 5.2 機制敘述是否變動，翻譯時如發現與 5.1 不同請更新本條。 分類：magic_items。"
   },
   "Ring of Resistance": {
-    "zh": "抗性之戒",
+    "zh": "抗性戒指",
     "status": "approved",
     "notes": "沿用自 5e-srd-v51-md-tc（已審）；匯入時未逐條複核 5.2 機制敘述是否變動，翻譯時如發現與 5.1 不同請更新本條。 分類：magic_items。"
   },
   "Ring of Shooting Stars": {
-    "zh": "流星之戒",
+    "zh": "流星戒指",
     "status": "approved",
     "notes": "沿用自 5e-srd-v51-md-tc（已審）；匯入時未逐條複核 5.2 機制敘述是否變動，翻譯時如發現與 5.1 不同請更新本條。 分類：magic_items。"
   },
   "Ring of Spell Storing": {
-    "zh": "儲法之戒",
+    "zh": "法術儲存戒指",
     "status": "approved",
     "notes": "沿用自 5e-srd-v51-md-tc（已審）；匯入時未逐條複核 5.2 機制敘述是否變動，翻譯時如發現與 5.1 不同請更新本條。 分類：magic_items。"
   },
   "Ring of Spell Turning": {
-    "zh": "反法之戒",
+    "zh": "法術反射戒指",
     "status": "approved",
     "notes": "沿用自 5e-srd-v51-md-tc（已審）；匯入時未逐條複核 5.2 機制敘述是否變動，翻譯時如發現與 5.1 不同請更新本條。 分類：magic_items。"
   },
   "Ring of Swimming": {
-    "zh": "游泳之戒",
+    "zh": "游泳戒指",
     "status": "approved",
     "notes": "沿用自 5e-srd-v51-md-tc（已審）；匯入時未逐條複核 5.2 機制敘述是否變動，翻譯時如發現與 5.1 不同請更新本條。 分類：magic_items。"
   },
   "Ring of Telekinesis": {
-    "zh": "念力之戒",
+    "zh": "心靈遙控戒指",
     "status": "approved",
     "notes": "沿用自 5e-srd-v51-md-tc（已審）；匯入時未逐條複核 5.2 機制敘述是否變動，翻譯時如發現與 5.1 不同請更新本條。 分類：magic_items。"
   },
   "Ring of Three Wishes": {
-    "zh": "三願之戒",
+    "zh": "三願戒指",
     "status": "approved",
     "notes": "沿用自 5e-srd-v51-md-tc（已審）；匯入時未逐條複核 5.2 機制敘述是否變動，翻譯時如發現與 5.1 不同請更新本條。 分類：magic_items。"
   },
   "Ring of Warmth": {
-    "zh": "溫暖之戒",
+    "zh": "溫暖戒指",
     "status": "approved",
     "notes": "沿用自 5e-srd-v51-md-tc（已審）；匯入時未逐條複核 5.2 機制敘述是否變動，翻譯時如發現與 5.1 不同請更新本條。 分類：magic_items。"
   },
   "Ring of Water Walking": {
-    "zh": "水上行走之戒",
+    "zh": "水上行走戒指",
     "status": "approved",
     "notes": "沿用自 5e-srd-v51-md-tc（已審）；匯入時未逐條複核 5.2 機制敘述是否變動，翻譯時如發現與 5.1 不同請更新本條。 分類：magic_items。"
   },
   "Ring of X-ray Vision": {
-    "zh": "透視之戒",
+    "zh": "透視戒指",
     "status": "approved",
     "notes": "沿用自 5e-srd-v51-md-tc（已審）；匯入時未逐條複核 5.2 機制敘述是否變動，翻譯時如發現與 5.1 不同請更新本條。 分類：magic_items。"
   },
   "Ring of the Ram": {
-    "zh": "公羊之戒",
+    "zh": "公羊戒指",
     "status": "approved",
     "notes": "沿用自 5e-srd-v51-md-tc（已審）；匯入時未逐條複核 5.2 機制敘述是否變動，翻譯時如發現與 5.1 不同請更新本條。 分類：magic_items。"
   },
@@ -5034,17 +5034,17 @@
     "notes": "沿用自 5e-srd-v51-md-tc（已審）；匯入時未逐條複核 5.2 機制敘述是否變動，翻譯時如發現與 5.1 不同請更新本條。 分類：magic_items。"
   },
   "Staff of Thunder and Lightning": {
-    "zh": "雷電法杖",
+    "zh": "雷鳴閃電法杖",
     "status": "approved",
     "notes": "沿用自 5e-srd-v51-md-tc（已審）；匯入時未逐條複核 5.2 機制敘述是否變動，翻譯時如發現與 5.1 不同請更新本條。 分類：magic_items。"
   },
   "Staff of Withering": {
-    "zh": "凋朽法杖",
+    "zh": "凋萎法杖",
     "status": "approved",
     "notes": "沿用自 5e-srd-v51-md-tc（已審）；匯入時未逐條複核 5.2 機制敘述是否變動，翻譯時如發現與 5.1 不同請更新本條。 分類：magic_items。"
   },
   "Staff of the Magi": {
-    "zh": "大法師法杖",
+    "zh": "大魔導師法杖",
     "status": "approved",
     "notes": "沿用自 5e-srd-v51-md-tc（已審）；匯入時未逐條複核 5.2 機制敘述是否變動，翻譯時如發現與 5.1 不同請更新本條。 分類：magic_items。"
   },
@@ -5059,7 +5059,7 @@
     "notes": "沿用自 5e-srd-v51-md-tc（已審）；匯入時未逐條複核 5.2 機制敘述是否變動，翻譯時如發現與 5.1 不同請更新本條。 分類：magic_items。"
   },
   "Stone of Controlling Earth Elementals": {
-    "zh": "操控土元素之石",
+    "zh": "控制土元素石",
     "status": "approved",
     "notes": "沿用自 5e-srd-v51-md-tc（已審）；匯入時未逐條複核 5.2 機制敘述是否變動，翻譯時如發現與 5.1 不同請更新本條。 分類：magic_items。"
   },
@@ -5094,32 +5094,32 @@
     "notes": "沿用自 5e-srd-v51-md-tc（已審）；匯入時未逐條複核 5.2 機制敘述是否變動，翻譯時如發現與 5.1 不同請更新本條。 分類：magic_items。"
   },
   "Talisman of Ultimate Evil": {
-    "zh": "極惡護符",
+    "zh": "終極邪惡護符",
     "status": "approved",
     "notes": "沿用自 5e-srd-v51-md-tc（已審）；匯入時未逐條複核 5.2 機制敘述是否變動，翻譯時如發現與 5.1 不同請更新本條。 分類：magic_items。"
   },
   "Talisman of the Sphere": {
-    "zh": "領域護符",
+    "zh": "球體護符",
     "status": "approved",
     "notes": "沿用自 5e-srd-v51-md-tc（已審）；匯入時未逐條複核 5.2 機制敘述是否變動，翻譯時如發現與 5.1 不同請更新本條。 分類：magic_items。"
   },
   "Tome of Clear Thought": {
-    "zh": "明思之書",
+    "zh": "清明思維經典",
     "status": "approved",
     "notes": "沿用自 5e-srd-v51-md-tc（已審）；匯入時未逐條複核 5.2 機制敘述是否變動，翻譯時如發現與 5.1 不同請更新本條。 分類：magic_items。"
   },
   "Tome of Leadership and Influence": {
-    "zh": "統御威望之書",
+    "zh": "統御與感召經典",
     "status": "approved",
     "notes": "沿用自 5e-srd-v51-md-tc（已審）；匯入時未逐條複核 5.2 機制敘述是否變動，翻譯時如發現與 5.1 不同請更新本條。 分類：magic_items。"
   },
   "Tome of Understanding": {
-    "zh": "悟性之書",
+    "zh": "領悟經典",
     "status": "approved",
     "notes": "沿用自 5e-srd-v51-md-tc（已審）；匯入時未逐條複核 5.2 機制敘述是否變動，翻譯時如發現與 5.1 不同請更新本條。 分類：magic_items。"
   },
   "Trident of Fish Command": {
-    "zh": "號令魚群三叉戟",
+    "zh": "御魚三叉戟",
     "status": "approved",
     "notes": "沿用自 5e-srd-v51-md-tc（已審）；匯入時未逐條複核 5.2 機制敘述是否變動，翻譯時如發現與 5.1 不同請更新本條。 分類：magic_items。"
   },
@@ -5129,7 +5129,7 @@
     "notes": "沿用自 5e-srd-v51-md-tc（已審）；匯入時未逐條複核 5.2 機制敘述是否變動，翻譯時如發現與 5.1 不同請更新本條。 分類：magic_items。"
   },
   "Vicious Weapon": {
-    "zh": "兇殘武器",
+    "zh": "殘暴武器",
     "status": "approved",
     "notes": "沿用自 5e-srd-v51-md-tc（已審）；匯入時未逐條複核 5.2 機制敘述是否變動，翻譯時如發現與 5.1 不同請更新本條。 分類：magic_items。"
   },
@@ -5144,7 +5144,7 @@
     "notes": "沿用自 5e-srd-v51-md-tc（已審）；匯入時未逐條複核 5.2 機制敘述是否變動，翻譯時如發現與 5.1 不同請更新本條。 分類：magic_items。"
   },
   "Wand of Enemy Detection": {
-    "zh": "敵蹤魔杖",
+    "zh": "敵蹤探測魔杖",
     "status": "approved",
     "notes": "沿用自 5e-srd-v51-md-tc（已審）；匯入時未逐條複核 5.2 機制敘述是否變動，翻譯時如發現與 5.1 不同請更新本條。 分類：magic_items。"
   },
@@ -5159,7 +5159,7 @@
     "notes": "沿用自 5e-srd-v51-md-tc（已審）；匯入時未逐條複核 5.2 機制敘述是否變動，翻譯時如發現與 5.1 不同請更新本條。 分類：magic_items。"
   },
   "Wand of Lightning Bolts": {
-    "zh": "閃電魔杖",
+    "zh": "閃電束魔杖",
     "status": "approved",
     "notes": "沿用自 5e-srd-v51-md-tc（已審）；匯入時未逐條複核 5.2 機制敘述是否變動，翻譯時如發現與 5.1 不同請更新本條。 分類：magic_items。"
   },
@@ -5184,7 +5184,7 @@
     "notes": "沿用自 5e-srd-v51-md-tc（已審）；匯入時未逐條複核 5.2 機制敘述是否變動，翻譯時如發現與 5.1 不同請更新本條。 分類：magic_items。"
   },
   "Wand of Secrets": {
-    "zh": "探秘魔杖",
+    "zh": "秘密魔杖",
     "status": "approved",
     "notes": "沿用自 5e-srd-v51-md-tc（已審）；匯入時未逐條複核 5.2 機制敘述是否變動，翻譯時如發現與 5.1 不同請更新本條。 分類：magic_items。"
   },
@@ -5209,22 +5209,22 @@
     "notes": "沿用自 5e-srd-v51-md-tc（已審）；匯入時未逐條複核 5.2 機制敘述是否變動，翻譯時如發現與 5.1 不同請更新本條。 分類：magic_items。"
   },
   "Well of Many Worlds": {
-    "zh": "萬界之井",
+    "zh": "眾界之井",
     "status": "approved",
     "notes": "沿用自 5e-srd-v51-md-tc（已審）；匯入時未逐條複核 5.2 機制敘述是否變動，翻譯時如發現與 5.1 不同請更新本條。 分類：magic_items。"
   },
   "Wind Fan": {
-    "zh": "疾風扇",
+    "zh": "風扇",
     "status": "approved",
     "notes": "沿用自 5e-srd-v51-md-tc（已審）；匯入時未逐條複核 5.2 機制敘述是否變動，翻譯時如發現與 5.1 不同請更新本條。 分類：magic_items。"
   },
   "Winged Boots": {
-    "zh": "飛翼之靴",
+    "zh": "飛翼靴",
     "status": "approved",
     "notes": "沿用自 5e-srd-v51-md-tc（已審）；匯入時未逐條複核 5.2 機制敘述是否變動，翻譯時如發現與 5.1 不同請更新本條。 分類：magic_items。"
   },
   "Wings of Flying": {
-    "zh": "飛行之翼",
+    "zh": "飛翔之翼",
     "status": "approved",
     "notes": "沿用自 5e-srd-v51-md-tc（已審）；匯入時未逐條複核 5.2 機制敘述是否變動，翻譯時如發現與 5.1 不同請更新本條。 分類：magic_items。"
   },
@@ -5824,42 +5824,42 @@
     "notes": "沿用自 5e-srd-v51-md-tc（已審）；匯入時未逐條複核 5.2 機制敘述是否變動，翻譯時如發現與 5.1 不同請更新本條。 分類：monsters。"
   },
   "Giant Elk": {
-    "zh": "巨麋鹿",
+    "zh": "巨型麋鹿",
     "status": "approved",
     "notes": "沿用自 5e-srd-v51-md-tc（已審）；匯入時未逐條複核 5.2 機制敘述是否變動，翻譯時如發現與 5.1 不同請更新本條。 分類：monsters。"
   },
   "Giant Fire Beetle": {
-    "zh": "巨火甲蟲",
+    "zh": "巨型火焰甲蟲",
     "status": "approved",
     "notes": "沿用自 5e-srd-v51-md-tc（已審）；匯入時未逐條複核 5.2 機制敘述是否變動，翻譯時如發現與 5.1 不同請更新本條。 分類：monsters。"
   },
   "Giant Frog": {
-    "zh": "巨蛙",
+    "zh": "巨型青蛙",
     "status": "approved",
     "notes": "沿用自 5e-srd-v51-md-tc（已審）；匯入時未逐條複核 5.2 機制敘述是否變動，翻譯時如發現與 5.1 不同請更新本條。 分類：monsters。"
   },
   "Giant Goat": {
-    "zh": "巨山羊",
+    "zh": "巨型山羊",
     "status": "approved",
     "notes": "沿用自 5e-srd-v51-md-tc（已審）；匯入時未逐條複核 5.2 機制敘述是否變動，翻譯時如發現與 5.1 不同請更新本條。 分類：monsters。"
   },
   "Giant Hyena": {
-    "zh": "巨鬣狗",
+    "zh": "巨型鬣狗",
     "status": "approved",
     "notes": "沿用自 5e-srd-v51-md-tc（已審）；匯入時未逐條複核 5.2 機制敘述是否變動，翻譯時如發現與 5.1 不同請更新本條。 分類：monsters。"
   },
   "Giant Lizard": {
-    "zh": "巨蜥蜴",
+    "zh": "巨蜥",
     "status": "approved",
     "notes": "沿用自 5e-srd-v51-md-tc（已審）；匯入時未逐條複核 5.2 機制敘述是否變動，翻譯時如發現與 5.1 不同請更新本條。 分類：monsters。"
   },
   "Giant Octopus": {
-    "zh": "巨章魚",
+    "zh": "巨型章魚",
     "status": "approved",
     "notes": "沿用自 5e-srd-v51-md-tc（已審）；匯入時未逐條複核 5.2 機制敘述是否變動，翻譯時如發現與 5.1 不同請更新本條。 分類：monsters。"
   },
   "Giant Owl": {
-    "zh": "巨貓頭鷹",
+    "zh": "巨鴞",
     "status": "approved",
     "notes": "沿用自 5e-srd-v51-md-tc（已審）；匯入時未逐條複核 5.2 機制敘述是否變動，翻譯時如發現與 5.1 不同請更新本條。 分類：monsters。"
   },
@@ -5874,7 +5874,7 @@
     "notes": "沿用自 5e-srd-v51-md-tc（已審）；匯入時未逐條複核 5.2 機制敘述是否變動，翻譯時如發現與 5.1 不同請更新本條。 分類：monsters。"
   },
   "Giant Scorpion": {
-    "zh": "巨蠍",
+    "zh": "巨型蠍子",
     "status": "approved",
     "notes": "沿用自 5e-srd-v51-md-tc（已審）；匯入時未逐條複核 5.2 機制敘述是否變動，翻譯時如發現與 5.1 不同請更新本條。 分類：monsters。"
   },
@@ -6739,7 +6739,7 @@
     "notes": "沿用自 5e-srd-v51-md-tc（已審）；匯入時未逐條複核 5.2 機制敘述是否變動，翻譯時如發現與 5.1 不同請更新本條。 分類：monsters。"
   },
   "Wraith": {
-    "zh": "惡靈",
+    "zh": "幻影",
     "status": "approved",
     "notes": "沿用自 5e-srd-v51-md-tc（已審）；匯入時未逐條複核 5.2 機制敘述是否變動，翻譯時如發現與 5.1 不同請更新本條。 分類：monsters。"
   },
@@ -6892,10 +6892,10 @@
     "notes": "SRD 5.2 核心規則術語，掃描全書高頻詞後決定譯名。"
   },
   "turn": {
-    "zh": "輪次",
+    "zh": "回合",
     "status": "approved",
     "is_term": true,
-    "notes": "修正與 Round（回合）撞名：Round=回合（約 6 秒的完整循環），turn=輪次（其中每位參與者各自的行動）。"
+    "notes": "2026-12-02 使用者決定：turn＝回合、round＝輪（不用「輪次」）。"
   },
   "condition": {
     "zh": "狀態",
@@ -7066,7 +7066,7 @@
     "notes": "SRD 5.2 核心規則術語，掃描全書高頻詞後決定譯名。 傷害類型；Poisoned 條件另見專條。"
   },
   "charges": {
-    "zh": "充能次數",
+    "zh": "充能",
     "status": "approved",
     "is_term": true,
     "notes": "SRD 5.2 核心規則術語，掃描全書高頻詞後決定譯名。 魔法物品的 charges。"
@@ -8051,7 +8051,7 @@
     "notes": "SRD 5.2 核心規則術語，monsters.md 翻譯時新增。"
   },
   "Dragon": {
-    "zh": "龍類",
+    "zh": "龍",
     "status": "approved",
     "is_term": true,
     "notes": "SRD 5.2 核心規則術語，monsters.md 翻譯時新增。"
@@ -12094,13 +12094,13 @@
     "notes": "術士 7 級特性。"
   },
   "Arcane Apotheosis": {
-    "zh": "秘法飛昇",
+    "zh": "奧法飛昇",
     "status": "approved",
     "is_term": true,
     "notes": "術士 20 級特性。"
   },
   "Arcane Focus": {
-    "zh": "秘法法器",
+    "zh": "奧法法器",
     "status": "approved",
     "is_term": true,
     "notes": "施法媒介，與泛用的 Focus（法器）區分。"
@@ -12798,7 +12798,7 @@
     "is_term": true
   },
   "Young": {
-    "zh": "年輕",
+    "zh": "青年",
     "status": "approved",
     "is_term": true,
     "notes": "龍齡分類。"
@@ -13107,7 +13107,7 @@
     "notes": "狀態（Condition）。"
   },
   "Engulf": {
-    "zh": "吞噬",
+    "zh": "包覆",
     "status": "approved",
     "is_term": true,
     "notes": "泥怪類怪物常見動作名。"
@@ -13898,6 +13898,31 @@
   },
   "Undead Fortitude": {
     "zh": "不死韌性",
+    "status": "approved",
+    "is_term": true
+  },
+  "Eldritch Invocations": {
+    "zh": "秘法引導",
+    "status": "approved",
+    "is_term": true
+  },
+  "Travel Pace": {
+    "zh": "旅行步調",
+    "status": "approved",
+    "is_term": true
+  },
+  "Iron Spikes": {
+    "zh": "鐵釘",
+    "status": "approved",
+    "is_term": true
+  },
+  "Copper Dragon": {
+    "zh": "紅銅龍",
+    "status": "approved",
+    "is_term": true
+  },
+  "Charges": {
+    "zh": "充能",
     "status": "approved",
     "is_term": true
   }
