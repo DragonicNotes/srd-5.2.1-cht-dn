@@ -3,3 +3,8 @@ __pycache__/
 *.pyc
 .cache/
 .pytest_cache/
+# ttt: .ttt project settings
+!/.ttt/
+/.ttt/*
+.env
+# end ttt settings
