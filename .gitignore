@@ -8,3 +8,4 @@ __pycache__/
 /.ttt/*
 .env
 # end ttt settings
+dist/
