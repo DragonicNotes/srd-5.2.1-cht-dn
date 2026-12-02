@@ -5020,8 +5020,6 @@ _靈巧打擊（Dexterous Attacks）。_ 你可以用敏捷調整值取代力量
 
 **_疾風步（Step of the Wind）。_** 你可以花費一個附贈動作採取疾走動作。或者，你可以花費 1 個專注點數，以附贈動作同時採取脫離與疾走動作，且該回合你的跳躍距離加倍。
 
-<!-- 待確認：Step of the Wind｜疑點：「疾風步」同時是武僧特性 Step of the Wind 與 1 級法術 Expeditious Retreat 的譯名（glossary.json 兩者皆 approved），名稱撞名｜目前處理：kept as is -->
-
 #### 2 級：無甲機動（Unarmored Movement）
 
 只要你未穿著護甲或持用盾牌，你的速度就提升 10 呎。當你達到特定武僧等級時，此加值會提升，如「武僧特性」表所示。
@@ -6844,7 +6842,7 @@ _花費：1 點術法點數_
       <td>—</td>
     </tr>
     <tr>
-      <td>疾風步（Expeditious Retreat）</td>
+      <td>腳底抹油（Expeditious Retreat）</td>
       <td>變化系</td>
       <td>C</td>
     </tr>
@@ -8045,7 +8043,7 @@ _先決條件：15 級以上契術師_
       <td>C, R</td>
     </tr>
     <tr>
-      <td>疾風步（Expeditious Retreat）</td>
+      <td>腳底抹油（Expeditious Retreat）</td>
       <td>變化系</td>
       <td>C</td>
     </tr>
@@ -8852,7 +8850,7 @@ _施法法器。_ 你可以使用奧法法器或你的法術書，作為你法�
       <td>—</td>
     </tr>
     <tr>
-      <td>疾風步（Expeditious Retreat）</td>
+      <td>腳底抹油（Expeditious Retreat）</td>
       <td>變化系</td>
       <td>C</td>
     </tr>

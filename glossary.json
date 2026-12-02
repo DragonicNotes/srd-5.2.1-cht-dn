@@ -2957,9 +2957,9 @@
     "notes": "沿用自 5e-srd-v51-md-tc（已審）；匯入時未逐條複核 5.2 機制敘述是否變動，翻譯時如發現與 5.1 不同請更新本條。 分類：spells。"
   },
   "Expeditious Retreat": {
-    "zh": "疾風步",
+    "zh": "腳底抹油",
     "status": "approved",
-    "notes": "沿用自 5e-srd-v51-md-tc（已審）；匯入時未逐條複核 5.2 機制敘述是否變動，翻譯時如發現與 5.1 不同請更新本條。 分類：spells。"
+    "notes": "2026-12-02 使用者決定：改為「腳底抹油」，避免與武僧特性 Step of the Wind（疾風步）撞名。"
   },
   "Eyebite": {
     "zh": "惡眼之視",
