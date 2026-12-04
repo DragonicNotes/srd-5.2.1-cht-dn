@@ -37,13 +37,14 @@
 ## 製作 PDF
 
 `scripts/build_pdf.py` 會把全部章節排成一本 B5（176 × 250 公釐）的 PDF，附封面、目錄與頁碼。
+目錄與內文預設排成兩欄，較寬的表格會橫跨兩欄；加上 `--columns 1` 可以改回單欄。
 電腦要先裝好 [uv](https://docs.astral.sh/uv/) 以及 Noto Serif CJK TC、Noto Sans CJK TC 兩套字型。
 
 ```bash
 uv run --with weasyprint --with markdown scripts/build_pdf.py
 ```
 
-預設輸出到 `dist/dnd-srd-5.2-zh-TW-B5.pdf`。
+預設輸出到 `dist/srd-5.2.1-zh-TW-B5.pdf`。
 `dist/` 不會進版本控制。
 
 ## 術語工具
